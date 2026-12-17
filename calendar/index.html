@@ -47,7 +47,7 @@ h2{font-size:17px;margin:20px 0 8px}
 .item h3{margin:0;font-size:16px}
 .item .meta{font-size:13px;color:var(--mut)}
 .st{font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px;white-space:nowrap;align-self:start}
-.s-wait{background:#fff2c2;color:#7a5a00}.s-run{background:#d7f3dd;color:#17602b}.s-end{background:#e7e4e1;color:#5d5650}.s-cancel{background:#fde0dc;color:#9b2a1c}
+.s-wait{background:#fff2c2;color:#7a5a00}.s-run{background:#d7f3dd;color:#17602b}.s-end{background:#e7e4e1;color:#5d5650}.s-cancel{background:#fde0dc;color:#9b2a1c}.s-pause{background:#e3e8f2;color:#3b4a63}.chip.p{opacity:.45;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.35) 0 4px,transparent 4px 8px)}
 .empty{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:24px;text-align:center;color:var(--mut)}
 dialog{border:0;border-radius:14px;padding:0;max-width:520px;width:calc(100% - 24px);background:var(--card);color:var(--ink)}
 dialog::backdrop{background:rgba(0,0,0,.5)}
@@ -65,14 +65,14 @@ button:focus-visible,select:focus-visible,.item:focus-visible{outline:2px solid 
 <header><h1>온티드 광고 캘린더</h1><div class="upd" id="upd">불러오는 중…</div></header>
 <div class="kpis" id="kpis"></div>
 <div class="bar">
-  <button data-f="all" class="on">전체</button><button data-f="run">진행중</button><button data-f="wait">송출 대기</button><button data-f="end">종료</button>
+  <button data-f="all" class="on">전체</button><button data-f="run">진행중</button><button data-f="wait">송출 대기</button><button data-f="pause">중지</button><button data-f="end">종료</button>
   <select id="who" aria-label="담당자"><option value="">담당자 전체</option></select>
   <div class="mon"><button id="prev" aria-label="이전 달">‹</button><b id="ym"></b><button id="next" aria-label="다음 달">›</button></div>
 </div>
 <div class="cal"><div class="dow"><div>일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div>토</div></div><div class="grid" id="grid"></div></div>
 <h2 id="lt">광고 목록</h2>
 <div class="list" id="list"></div>
-<p class="upd" style="margin-top:16px">요청은 슬랙 #광고요청에 양식으로 올리면 1시간 안에 자동 반영돼요. 송출 시작은 관리자가 ✅, 변경·종료는 댓글로.</p>
+<p class="upd" style="margin-top:16px">요청은 슬랙 #광고요청에 양식으로 올리면 1시간 안에 자동 반영돼요. 송출 시작은 관리자가 ✅, 변경·중지·재개·종료는 댓글로.</p>
 </div>
 <dialog id="dlg"><div class="dlg" id="dlgb"></div></dialog>
 <script>
@@ -84,9 +84,9 @@ const ymd=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
 const pd=s=>{if(!s)return null;const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
 const TODAY=ymd(new Date());
 const COLORS=["#ed780a","#2f6fd6","#16a085","#8e44ad","#c0392b","#d4a106","#2c3e50","#e84393","#00838f","#6d4c41"];
-const SL={wait:"송출 대기",run:"진행중",end:"종료",cancel:"취소"};
+const SL={wait:"송출 대기",run:"진행중",pause:"중지",end:"종료",cancel:"취소"};
 let items=[],filt="all",who="",cur=new Date();cur.setDate(1);
-function status(it){if(it.status==="cancel")return"cancel";if(it.status==="end")return"end";
+function status(it){if(it.status==="cancel")return"cancel";if(it.status==="end")return"end";if(it.status==="pause"){if(it.end&&it.end<TODAY)return"end";return"pause"}
  if(it.status==="run"){if(it.end&&it.end<TODAY)return"end";return"run"}
  return"wait"}
 function color(it){let h=0;for(const c of it.site||"")h=(h*31+c.charCodeAt(0))>>>0;return COLORS[h%COLORS.length]}
@@ -106,17 +106,17 @@ function render(){
  const first=new Date(cur),start=new Date(first);start.setDate(1-first.getDay());
  let h="";for(let i=0;i<42;i++){const d=new Date(start);d.setDate(start.getDate()+i);const s=ymd(d);
   const on=vis.filter(it=>it.start&&it.start<=s&&(it.end?it.end>=s:s===it.start)&&status(it)!=="cancel");
-  const chips=on.slice(0,3).map(it=>`<span class="chip" style="background:${color(it)}" data-id="${esc(it.id)}">${esc(it.site)}</span>`).join("")+(on.length>3?`<span class="more">+${on.length-3}</span>`:"");
+  const chips=on.slice(0,3).map(it=>`<span class="chip${status(it)==="pause"?" p":""}" style="background:${color(it)}" data-id="${esc(it.id)}">${esc(it.site)}</span>`).join("")+(on.length>3?`<span class="more">+${on.length-3}</span>`:"");
   h+=`<div class="day${d.getMonth()!==cur.getMonth()?" out":""}${s===TODAY?" today":""}"><span class="dn">${d.getDate()}</span>${chips}</div>`;
   if(i>=34&&d.getMonth()!==cur.getMonth()&&d.getDay()===6)break}
  $("grid").innerHTML=h;
- const ord={run:0,wait:1,end:2,cancel:3};
+ const ord={run:0,pause:1,wait:2,end:3,cancel:4};
  const list=vis.map(it=>({...it,_s:status(it)})).sort((a,b)=>ord[a._s]-ord[b._s]||String(a.start||"9").localeCompare(String(b.start||"9")));
  $("lt").textContent=`광고 목록 (${list.length})`;
  $("list").innerHTML=list.length?list.map(it=>`<div class="item" tabindex="0" data-id="${esc(it.id)}"><div class="sw" style="background:${color(it)}"></div><div><h3>${esc(it.site)} · ${esc(it.media||"메타")}</h3><div class="meta">${esc(it.client||"")}${it.manager?" · 담당 "+esc(it.manager):""} · ${md(it.start)} ~ ${it.end?md(it.end):"미정"} · 예산 ${won(it.budget)}</div></div><span class="st s-${it._s}">${SL[it._s]}</span></div>`).join(""):`<div class="empty">아직 등록된 광고가 없어요.<br>슬랙 #광고요청에 [메타광고 요청] 양식으로 올리면 여기에 나타나요.</div>`;
 }
 function open(id){const it=items.find(x=>String(x.id)===String(id));if(!it)return;const s=status(it);
- const rows=[["상태",SL[s]],["광고주",it.client],["담당자",it.manager],["매체",it.media||"메타"],["송출",md(it.start)+" ~ "+(it.end?md(it.end):"미정")],["집행 예산",won(it.budget)],["지역",it.region],["연령",it.age],["관심사",it.interest],["광고 제목",it.title],["광고 문구",it.copy],["메모",it.memo]].filter(r=>r[1]);
+ const rows=[["상태",SL[s]+(s==="pause"&&it.paused_at?" ("+md(it.paused_at)+"~)":"")],["광고주",it.client],["담당자",it.manager],["매체",it.media||"메타"],["송출",md(it.start)+" ~ "+(it.end?md(it.end):"미정")],["집행 예산",won(it.budget)],["지역",it.region],["연령",it.age],["관심사",it.interest],["광고 제목",it.title],["광고 문구",it.copy],["메모",it.memo]].filter(r=>r[1]);
  $("dlgb").innerHTML=`<button class="x" id="dx">닫기</button><h3>${esc(it.site)}</h3><dl>${rows.map(r=>`<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl>${/^https:\/\//.test(it.slack_url||"")?`<a href="${esc(it.slack_url)}">슬랙 요청 글·첨부 자료 보기 →</a>`:""}`;
  $("dlg").showModal();$("dx").onclick=()=>$("dlg").close()}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-id]");if(t)open(t.dataset.id);const f=e.target.closest("[data-f]");if(f){filt=f.dataset.f;document.querySelectorAll("[data-f]").forEach(b=>b.classList.toggle("on",b===f));render()}});
