@@ -153,6 +153,10 @@ details summary{cursor:pointer;font-weight:700;font-size:14px}
 <div id="ov" hidden><div class="ovb"><div class="ovh"><b id="ovt">견적서 이미지</b><button id="ovx">닫기</button></div><p id="ovm"></p><img id="ovi" alt="견적서 이미지"></div></div>
 <section class="pv"><div class="pvbox" id="pvbox"><div id="wrap"><div id="sheet"></div></div></div></section>
 </main>
+<script>
+/* 카카오톡 안 브라우저로 열리면 저장·공유가 막혀서 외부 브라우저(사파리·크롬)로 자동 전환 */
+(function(){try{if(window.self!==window.top)return;if(/KAKAOTALK/i.test(navigator.userAgent)){location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href)}}catch(e){}})();
+</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js"></script>
