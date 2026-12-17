@@ -1,5 +1,25 @@
 {
-  "updated_at": "2026-12-17T22:00",
+  "updated_at": "2026-12-17T22:20",
   "last_summary_date": "",
-  "items": []
+  "items": [
+    {
+      "id": "sample-1",
+      "sample": true,
+      "site": "청라 아크원 푸르지오",
+      "media": "메타광고",
+      "client": "임수정 본부장",
+      "manager": "장정훈",
+      "start": "2026-12-06",
+      "end": "2026-12-20",
+      "budget": 200,
+      "status": "run",
+      "region": "인천 서구·청라",
+      "age": "30~65세",
+      "interest": "부동산·아파트 분양",
+      "title": "분양가상한제 44층 푸르지오",
+      "copy": "청라 10년 만의 대단지 분양, 1차 완판 후속 분양",
+      "memo": "예시 항목 — 확인 후 삭제해도 됩니다",
+      "slack_url": ""
+    }
+  ]
 }
