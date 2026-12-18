@@ -1,0 +1,71 @@
+{
+  "updated_at": "2026-12-18T14:30",
+  "last_summary_date": "",
+  "items": [
+    {
+      "id": "sample-1",
+      "sample": true,
+      "site": "예시 현장 A",
+      "media": "메타광고",
+      "client": "홍길동 본부장",
+      "manager": "장정훈",
+      "quote": 500,
+      "deposits": [
+        {
+          "date": "2026-12-10",
+          "amount": 500,
+          "account": "법인"
+        }
+      ],
+      "payback": {
+        "rate": 50
+      },
+      "memo": "예시 — 완납, 이번 달 말일 페이백",
+      "slack_url": ""
+    },
+    {
+      "id": "sample-2",
+      "sample": true,
+      "site": "예시 현장 B",
+      "media": "메타·디맨드젠",
+      "client": "김철수 팀장",
+      "manager": "장정훈",
+      "quote": 300,
+      "deposits": [
+        {
+          "date": "2026-12-15",
+          "amount": 150,
+          "account": "현금"
+        }
+      ],
+      "payback": {
+        "rate": 40
+      },
+      "memo": "예시 — 절반 입금, 페이백 40%",
+      "slack_url": ""
+    },
+    {
+      "id": "sample-3",
+      "sample": true,
+      "site": "예시 현장 C",
+      "media": "유튜브 검색광고",
+      "client": "이영희 부장",
+      "manager": "장정훈",
+      "quote": 200,
+      "deposits": [
+        {
+          "date": "2026-12-02",
+          "amount": 200,
+          "account": "현금"
+        }
+      ],
+      "payback": {
+        "rate": 50,
+        "due": "즉시",
+        "done_date": "2026-12-03"
+      },
+      "memo": "예시 — 바로 페이백, 지급 완료",
+      "slack_url": ""
+    }
+  ]
+}

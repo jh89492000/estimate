@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>온티드 입금·페이백 정리</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* VOICE: 사내 정산판, 받을 돈·줄 돈이 한눈에
+   IDEA: 경리 장부의 한 줄 = 한 건
+   PICTURE: 요약 숫자 → 필터 → 건별 카드(입금 막대 + 페이백 줄)
+   COLOUR and TYPE: 캘린더와 같은 온티드 오렌지, Noto Sans KR, 숫자는 tabular
+   LAYOUT: 모바일 한 줄씩, 데스크톱 넓게 */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4f1,#151210);--card:light-dark(#fff,#211b16);--ink:light-dark(#1c1916,#f1ebe5);--mut:light-dark(#71685f,#aea296);--line:light-dark(#e6dfd7,#362c24);--or:#ed780a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:16px max(3vw,14px) 40px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px;margin-bottom:12px}
+h1{margin:0;font-size:24px;line-height:1.15}
+.upd{font-size:13px;color:var(--mut)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+@media(max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kpi b{display:block;font-size:24px;line-height:1.2}
+.kpi span{font-size:13px;color:var(--mut)}
+.bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 10px}
+.bar button,.bar select{font:inherit;font-size:14px;min-height:40px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.bar button.on{background:var(--or);border-color:var(--or);color:#fff}
+.mon{display:flex;align-items:center;gap:6px;margin-left:auto}
+.mon b{min-width:90px;text-align:center}
+.cal{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.dow,.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.dow div{font-size:12px;color:var(--mut);text-align:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.day{min-height:92px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px}
+.day:nth-child(7n){border-right:0}
+.day.out{background:light-dark(#faf8f6,#1b1612);color:var(--mut)}
+.day.today .dn{background:var(--or);color:#fff;border-radius:999px;padding:0 6px}
+.dn{font-size:12px;display:inline-block;margin-bottom:2px}
+.chip{display:block;font-size:11px;line-height:1.35;border-radius:4px;padding:1px 4px;margin-top:2px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.more{font-size:11px;color:var(--mut)}
+@media(max-width:600px){.day{min-height:64px;padding:2px}.chip{font-size:10px;padding:0 3px}}
+h2{font-size:17px;margin:20px 0 8px}
+.list{display:grid;gap:8px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:6px minmax(0,1fr) auto;gap:12px;cursor:pointer}
+.item .sw{border-radius:3px}
+.item h3{margin:0;font-size:16px}
+.item .meta{font-size:13px;color:var(--mut)}
+.st{font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px;white-space:nowrap;align-self:start}
+.s-wait{background:#fff2c2;color:#7a5a00}.s-run{background:#d7f3dd;color:#17602b}.s-end{background:#e7e4e1;color:#5d5650}.s-cancel{background:#fde0dc;color:#9b2a1c}.s-pause{background:#e3e8f2;color:#3b4a63}.chip.p{opacity:.45;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.35) 0 4px,transparent 4px 8px)}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:24px;text-align:center;color:var(--mut)}
+dialog{border:0;border-radius:14px;padding:0;max-width:520px;width:calc(100% - 24px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+.dlg{padding:16px}
+.dlg h3{margin:0 0 4px;font-size:19px}
+.dlg dl{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:6px 10px;margin:12px 0;font-size:14px}
+.dlg dt{color:var(--mut)}.dlg dd{margin:0;white-space:pre-wrap}
+.dlg a{color:var(--or);font-weight:700}
+.dlg .x{float:right;font:inherit;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;min-height:36px;padding:4px 12px}
+button:focus-visible,select:focus-visible,.item:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.item{grid-template-columns:minmax(0,1fr) auto}
+.tags{display:flex;flex-direction:column;gap:4px;align-items:end}
+.prog{height:6px;border-radius:3px;background:var(--line);margin:8px 0 6px;overflow:hidden}.prog i{display:block;height:100%;background:var(--or)}
+.ln{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}.ln b{color:var(--ink);font-weight:700}
+.kpi b{font-variant-numeric:tabular-nums}
+.p-none{background:#fde0dc;color:#9b2a1c}.p-part{background:#fff2c2;color:#7a5a00}.p-full{background:#d7f3dd;color:#17602b}
+.b-wait{background:#e7e4e1;color:#5d5650}.b-due{background:#ffe1c4;color:#8a4300}.b-done{background:#d7f3dd;color:#17602b}.b-no{background:#eef0f3;color:#5b6472}
+.dlg table{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 12px;font-variant-numeric:tabular-nums}.dlg td{padding:4px 0;border-bottom:1px solid var(--line)}.dlg td:last-child{text-align:right}
+.dlg h4{margin:12px 0 2px;font-size:14px;color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>입금·페이백 정리</h1><div class="upd" id="upd">불러오는 중…</div></header>
+<div class="kpis" id="kpis"></div>
+<div class="bar">
+  <button data-f="all" class="on">전체</button><button data-f="recv">입금 대기</button><button data-f="due">페이백 예정</button><button data-f="month">이번 달 말일 지급</button><button data-f="done">정산 완료</button>
+  <select id="who" aria-label="담당자"><option value="">담당자 전체</option></select>
+</div>
+<h2 id="lt">건별 현황</h2>
+<div class="list" id="list"></div>
+<p class="upd" style="margin-top:16px">슬랙 #입금관리에 한 줄로 올리고, 입금·페이백 소식은 그 글 댓글로. 1시간 안에 자동 반영돼요. 페이백 실지급액은 기본 13.3%(3.3% + 10%) 공제 후 금액이에요.</p>
+</div>
+<dialog id="dlg"><div class="dlg" id="dlgb"></div></dialog>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const ymd=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const pd=s=>{if(!s||!/^\d{4}-\d{2}-\d{2}$/.test(s))return null;const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
+const TODAY=ymd(new Date()),MON=TODAY.slice(0,7);
+const md=s=>{const d=pd(s);return d?(d.getMonth()+1)+"/"+d.getDate():(s||"")};
+const man=n=>(+n||0).toLocaleString("ko-KR",{maximumFractionDigits:2})+"만원";
+const wonv=n=>Math.round((+n||0)*10000).toLocaleString("ko-KR")+"원";
+const eom=s=>{const d=pd(s);if(!d)return null;return ymd(new Date(d.getFullYear(),d.getMonth()+1,0))};
+let items=[],filt="all",who="";
+function calc(it){
+ const q=+it.quote||0,deps=Array.isArray(it.deposits)?it.deposits:[];
+ const paid=deps.reduce((s,d)=>s+(+d.amount||0),0);
+ const pay=paid<=0?"none":(q&&paid<q?"part":"full");
+ const accts=[...new Set(deps.map(d=>d.account).filter(Boolean))];
+ const fullDate=pay==="full"?deps.map(d=>d.date).filter(Boolean).sort().pop():null;
+ const pb=it.payback||{};const noPb=pb.none===true;
+ const rate=pb.rate??50,base=pb.base??q,amt=base*rate/100;
+ const ded=pb.deduct??13.3,dedAmt=Math.round(amt*ded*100)/10000,net=amt-dedAmt;
+ let due=pb.due||null;if(!due&&fullDate)due=eom(fullDate);
+ let pbs=noPb?"no":pb.done_date?"done":pay==="full"?"due":"wait";
+ return{q,paid,pay,accts,fullDate,noPb,rate,base,amt,ded,dedAmt,net,due,pbs,deps}}
+const PL={none:"미입금",part:"일부 입금",full:"입금 완료"};
+const BL={no:"페이백 없음",wait:"페이백 대기",due:"페이백 예정",done:"페이백 완료"};
+function dueTxt(c){if(c.due==="즉시")return"즉시";return c.due?md(c.due):"입금 완료 후 말일"}
+function match(it,c){if(it.status==="cancel")return filt==="all";
+ if(who&&it.manager!==who)return false;
+ if(filt==="recv")return c.pay!=="full";
+ if(filt==="due")return c.pbs==="due";
+ if(filt==="month")return c.pbs==="due"&&(c.due==="즉시"||(c.due&&c.due.slice(0,7)<=MON));
+ if(filt==="done")return c.pay==="full"&&(c.pbs==="done"||c.pbs==="no");
+ return true}
+function render(){
+ const all=items.filter(i=>i.status!=="cancel").map(i=>[i,calc(i)]);
+ const recv=all.filter(([i,c])=>c.pay!=="full"),rest=recv.reduce((s,[i,c])=>s+Math.max(0,c.q-c.paid),0);
+ const mdue=all.filter(([i,c])=>c.pbs==="due"&&(c.due==="즉시"||(c.due&&c.due.slice(0,7)<=MON)));
+ const mnet=mdue.reduce((s,[i,c])=>s+c.net,0);
+ const min=all.reduce((s,[i,c])=>s+c.deps.filter(d=>(d.date||"").slice(0,7)===MON).reduce((a,d)=>a+(+d.amount||0),0),0);
+ const m=+MON.slice(5);
+ $("kpis").innerHTML=[["입금 대기 "+recv.length+"건",man(rest),"받을 돈"],[m+"월 말일 페이백 "+mdue.length+"건",wonv(mnet),"공제 후 실지급"],[m+"월 입금 합계",man(min),""],["진행 건수",all.length+"건",""]].map(k=>`<div class="kpi"><b>${esc(k[1])}</b><span>${esc(k[0])}${k[2]?" · "+esc(k[2]):""}</span></div>`).join("");
+ const ord={none:0,part:1,full:2},bo={due:0,wait:1,done:2,no:3};
+ const list=items.map(i=>[i,calc(i)]).filter(([i,c])=>match(i,c)).sort((a,b)=>(a[0].status==="cancel")-(b[0].status==="cancel")||bo[a[1].pbs]-bo[b[1].pbs]||ord[a[1].pay]-ord[b[1].pay]||String(a[1].due||"9").localeCompare(String(b[1].due||"9")));
+ $("lt").textContent=`건별 현황 (${list.length})`;
+ $("list").innerHTML=list.length?list.map(([it,c])=>{const pct=c.q?Math.min(100,c.paid/c.q*100):0;
+  return `<div class="item" tabindex="0" data-id="${esc(it.id)}"><div>
+  <h3>${esc(it.site)}${it.media?" · "+esc(it.media):""}</h3>
+  <div class="meta">${esc(it.client||"")}${it.manager?" · 담당 "+esc(it.manager):""}${it.status==="cancel"?" · 취소됨":""}</div>
+  <div class="prog"><i style="width:${pct}%"></i></div>
+  <div class="ln">입금 <b>${man(c.paid)}</b> / ${man(c.q)}${c.accts.length?" · "+esc(c.accts.join("·"))+" 계좌":""}</div>
+  ${c.noPb?"":`<div class="ln">페이백 ${c.rate}% ${man(c.amt)} → 실지급 <b>${wonv(c.net)}</b> · ${c.pbs==="done"?md(it.payback.done_date)+" 지급":dueTxt(c)}</div>`}
+  </div><div class="tags"><span class="st p-${c.pay}">${PL[c.pay]}</span><span class="st b-${c.pbs}">${BL[c.pbs]}</span></div></div>`}).join(""):`<div class="empty">해당하는 건이 없어요.<br>슬랙 #입금관리에 "현장 광고주 금액" 한 줄로 올리면 여기에 나타나요.</div>`;
+}
+function open(id){const it=items.find(x=>String(x.id)===String(id));if(!it)return;const c=calc(it);
+ const rows=[["광고주",it.client],["담당자",it.manager],["매체",it.media],["입금 예정",man(c.q)],["입금 상태",PL[c.pay]+" ("+man(c.paid)+")"],["메모",it.memo]].filter(r=>r[1]);
+ const deps=c.deps.length?`<h4>입금 내역</h4><table>${c.deps.map(d=>`<tr><td>${esc(md(d.date))} · ${esc(d.account||"계좌 미확인")}</td><td>${man(d.amount)}</td></tr>`).join("")}</table>`:"";
+ const pb=c.noPb?`<h4>페이백</h4><p>페이백 없는 건이에요.</p>`:`<h4>페이백</h4><table>
+  <tr><td>기준 ${man(c.base)} × ${c.rate}%</td><td>${wonv(c.amt)}</td></tr>
+  <tr><td>공제 ${c.ded}%${c.ded==13.3?" (3.3% + 10%)":""}</td><td>− ${wonv(c.dedAmt)}</td></tr>
+  <tr><td><b>실지급액</b></td><td><b>${wonv(c.net)}</b></td></tr>
+  <tr><td>지급</td><td>${c.pbs==="done"?esc(md(it.payback.done_date))+" 지급 완료":esc(dueTxt(c))+" 예정"}</td></tr></table>`;
+ $("dlgb").innerHTML=`<button class="x" id="dx">닫기</button><h3>${esc(it.site)}</h3><dl>${rows.map(r=>`<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl>${deps}${pb}${/^https:\/\//.test(it.slack_url||"")?`<a href="${esc(it.slack_url)}">슬랙 글 보기 →</a>`:""}`;
+ $("dlg").showModal();$("dx").onclick=()=>$("dlg").close()}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-id]");if(t)open(t.dataset.id);const f=e.target.closest("[data-f]");if(f){filt=f.dataset.f;document.querySelectorAll("[data-f]").forEach(b=>b.classList.toggle("on",b===f));render()}});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.classList.contains("item"))open(e.target.dataset.id)});
+$("dlg").addEventListener("click",e=>{if(e.target.id==="dlg")$("dlg").close()});
+$("who").onchange=e=>{who=e.target.value;render()};
+fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{items=Array.isArray(d.items)?d.items:[];
+ $("upd").textContent="최근 업데이트 "+(d.updated_at?d.updated_at.replace("T"," ").slice(0,16):"-");
+ const ms=[...new Set(items.map(i=>i.manager).filter(Boolean))].sort();$("who").innerHTML+=ms.map(m=>`<option>${esc(m)}</option>`).join("");render()})
+ .catch(()=>{$("upd").textContent="데이터를 불러오지 못했어요. 새로고침해 주세요.";render()});
+}
+</script>
+</body>
+</html>
