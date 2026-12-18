@@ -1,1 +1,69 @@
-{"updated_at":"","items":[]}
+{
+ "updated_at": "2026-12-18T15:00",
+ "items": [
+  {
+   "id": "sample-1",
+   "sample": true,
+   "site": "예시 현장 가",
+   "client": "박영수 본부장",
+   "manager": "장정훈",
+   "stage": "견적 발송",
+   "media": "메타·디맨드젠 500만원",
+   "memo": "예시 — 견적 받고 내부 검토 중, 다음 주 결정",
+   "next_action": "견적 회신 확인 전화",
+   "next_date": "2026-12-18",
+   "created": "2026-12-12",
+   "hot": true,
+   "feedback": [
+    {
+     "by": "관리자 김부장",
+     "at": "2026-12-13T10:20",
+     "text": "예산 500이면 GFA 끼워서 패키지로 다시 제안해봐요"
+    },
+    {
+     "by": "장정훈",
+     "at": "2026-12-15T17:02",
+     "text": "GFA 포함 견적 재발송",
+     "self": true
+    }
+   ],
+   "slack_url": ""
+  },
+  {
+   "id": "sample-2",
+   "sample": true,
+   "site": "예시 현장 나",
+   "client": "최지은 팀장",
+   "manager": "장정훈",
+   "stage": "첫 미팅",
+   "media": "메타 200만원",
+   "memo": "예시 — 모델하우스 오픈 전, 1월 초 집행 희망",
+   "next_action": "제안서 발송",
+   "next_date": "2026-12-22",
+   "created": "2026-12-14",
+   "feedback": [],
+   "slack_url": ""
+  },
+  {
+   "id": "sample-3",
+   "sample": true,
+   "site": "예시 현장 다",
+   "client": "오태호 부장",
+   "manager": "강혜지",
+   "stage": "계약 임박",
+   "media": "아나운서 촬영 300만원",
+   "memo": "예시 — 촬영 날짜만 조율 남음",
+   "next_action": "촬영일 확정",
+   "next_date": "2026-12-16",
+   "created": "2026-12-08",
+   "feedback": [
+    {
+     "by": "관리자 김부장",
+     "at": "2026-12-10T09:00",
+     "text": "촬영 일정 이번 주 안에 확정 짓고 계약서 같이 보내기"
+    }
+   ],
+   "slack_url": ""
+  }
+ ]
+}
