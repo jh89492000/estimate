@@ -19,7 +19,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Noto Sans KR"
 header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px;margin-bottom:12px}
 h1{margin:0;font-size:24px;line-height:1.15}
 .upd{font-size:13px;color:var(--mut)}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
 @media(max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
 .kpi b{display:block;font-size:24px;line-height:1.2}
@@ -82,6 +82,20 @@ button:focus-visible,select:focus-visible,.item:focus-visible{outline:2px solid 
 .g1{background:#e7e4e1;color:#5d5650}.g2{background:#e3e8f2;color:#3b4a63}.g3{background:#fff2c2;color:#7a5a00}.g4{background:#ffe1c4;color:#8a4300}.gw{background:#d7f3dd;color:#17602b}.gd{background:#fde0dc;color:#9b2a1c}
 .fbl{list-style:none;padding:0;margin:6px 0}.fbl li{background:light-dark(#fff6ec,#2a2018);border-radius:8px;padding:6px 9px;margin-bottom:6px;font-size:14px;white-space:pre-wrap}.fbl li b{font-size:12px}.fbl li small{color:var(--mut);margin-left:4px}
 .fbl li.self{background:light-dark(#f1f3f6,#1f2228)}
+.mg{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.mg-h{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.mg-h b{font-size:18px}.mg-h span{font-size:13px;color:var(--mut)}
+.row{padding:12px 16px;border-bottom:1px solid var(--line);cursor:pointer}.row:last-child{border-bottom:0}
+.row:hover{background:light-dark(#faf8f6,#1b1612)}
+.r1{display:flex;align-items:center;gap:8px}
+.r1 .nm{font-size:16px;font-weight:700;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.r1 .cl{font-size:13px;color:var(--mut);white-space:nowrap}
+.fbx{margin-top:6px;font-size:13px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fbx b{color:var(--ink);font-weight:500}
+.wt{font-size:12px;font-weight:700;color:#9b2a1c;background:#fde0dc;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px;margin-top:12px;align-items:start}
+.row.done{opacity:.55}
+@media(max-width:640px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.r1 .cl{display:none}}
 </style>
 </head>
 <body>
@@ -89,7 +103,7 @@ button:focus-visible,select:focus-visible,.item:focus-visible{outline:2px solid 
 <header><h1>가망고객 · 담당자별</h1><div class="upd" id="upd">불러오는 중…</div></header>
 <div class="kpis" id="kpis"></div>
 <div class="bar">
-  <button data-f="open" class="on">진행 중</button><button data-f="wait">피드백 대기</button><button data-f="hot">🔥 집중</button><button data-f="act">액션 지남·오늘</button><button data-f="won">계약</button><button data-f="all">전체</button>
+  <button data-f="open" class="on">진행 중</button><button data-f="wait">피드백 대기</button><button data-f="hot">🔥 집중</button><button data-f="won">계약</button><button data-f="all">전체</button>
   <select id="who" aria-label="담당자"><option value="">담당자 전체</option></select>
 </div>
 <div id="board"></div>
@@ -116,36 +130,31 @@ function match(it){if(who&&it.manager!==who)return false;
  if(filt==="open")return!it.status;
  if(filt==="wait")return!it.status&&!mgrFb(it).length;
  if(filt==="hot")return!it.status&&it.hot;
- if(filt==="act")return!it.status&&it.next_date&&it.next_date<=TODAY;
  if(filt==="won")return it.status==="won";
  return true}
-function card(it){const last=mgrFb(it).slice(-1)[0];
- const ac=it.next_date?(it.next_date<TODAY?"late":it.next_date===TODAY?"today":""):"";
- return `<div class="pc${it.hot&&!it.status?" hot":""}${it.status?" "+it.status:""}" tabindex="0" data-id="${esc(it.id)}">
- <h3><span>${it.hot&&!it.status?"🔥 ":""}${esc(it.site)}</span><span class="st ${gcls(it)}">${esc(glab(it))}</span></h3>
- <div class="meta">${esc(it.client||"")}${it.media?" · "+esc(it.media):""}${it.created?" · 등록 "+md(it.created):""}</div>
- ${it.next_action||it.next_date?`<div class="act ${ac}">▶ ${esc(it.next_action||"다음 액션")}${it.next_date?" · "+md(it.next_date)+(ac==="late"?" (지남)":ac==="today"?" (오늘)":""):""}</div>`:""}
- ${it.memo?`<div class="memo">${esc(it.memo)}</div>`:""}
- ${last?`<div class="fb"><b>💬 ${esc(last.by||"관리자")}</b><small>${md(last.at)}</small><br>${esc(last.text||"")}</div>`:(!it.status?`<div class="fb none">💬 피드백 대기${waiting(it)?" · "+days(it.created)+"일째":""}</div>`:"")}
+function row(it){const last=mgrFb(it).slice(-1)[0];
+ return `<div class="row${it.status?" done":""}" tabindex="0" data-id="${esc(it.id)}">
+ <div class="r1"><span class="nm">${it.hot&&!it.status?"🔥 ":""}${esc(it.site)}</span><span class="cl">${esc(it.client||"")}</span><span class="st ${gcls(it)}">${esc(glab(it))}</span></div>
+ ${last?`<div class="fbx">💬 <b>${esc(last.text||"")}</b></div>`:(!it.status?`<div class="fbx"><span class="wt">피드백 대기</span></div>`:"")}
  </div>`}
 function render(){
  const open=items.filter(i=>!i.status);
- $("kpis").innerHTML=[["진행 중",open.length+"건"],["피드백 대기",open.filter(i=>!mgrFb(i).length).length+"건"],["🔥 집중",open.filter(i=>i.hot).length+"건"],["액션 지남·오늘",open.filter(i=>i.next_date&&i.next_date<=TODAY).length+"건"]].map(k=>`<div class="kpi"><b>${esc(k[1])}</b><span>${esc(k[0])}</span></div>`).join("");
+ $("kpis").innerHTML=[["진행 중",open.length],["피드백 대기",open.filter(i=>!mgrFb(i).length).length],["🔥 집중",open.filter(i=>i.hot).length]].map(k=>`<div class="kpi"><b>${esc(k[1])}</b><span>${esc(k[0])}</span></div>`).join("");
  const vis=items.filter(match);const groups={};vis.forEach(i=>{(groups[i.manager||"미지정"]??=[]).push(i)});
- const ord=i=>(i.hot?0:1)*10+(i.next_date&&i.next_date<=TODAY?0:1)*5+(4-(STG.indexOf(i.stage)+1));
+ const ord=i=>(i.status?100:0)+(i.hot?0:10)+(4-(STG.indexOf(i.stage)+1));
  const names=Object.keys(groups).sort((a,b)=>groups[b].length-groups[a].length||a.localeCompare(b));
- $("board").innerHTML=names.length?names.map(n=>{const g=groups[n].sort((a,b)=>ord(a)-ord(b));const cnt=STG.map(s=>[s,g.filter(i=>!i.status&&(i.stage||"첫 미팅")===s).length]).filter(x=>x[1]);
-  return `<div class="who"><h2>${esc(n)} <span>${g.length}건</span></h2><span>${cnt.map(c=>esc(c[0])+" "+c[1]).join(" · ")}</span></div><div class="grid2">${g.map(card).join("")}</div>`}).join(""):`<div class="empty" style="margin-top:12px">해당하는 가망고객이 없어요.<br>슬랙 #가망고객에 [가망고객 등록] 양식으로 올리면 여기에 나타나요.</div>`;
+ $("board").innerHTML=names.length?`<div class="cols">${names.map(n=>{const g=groups[n].sort((a,b)=>ord(a)-ord(b));const w=g.filter(i=>!i.status&&!mgrFb(i).length).length;
+  return `<div class="mg"><div class="mg-h"><b>${esc(n)}</b><span>${g.length}건${w?` · 피드백 대기 ${w}`:""}</span></div>${g.map(row).join("")}</div>`}).join("")}</div>`:`<div class="empty" style="margin-top:12px">해당하는 가망고객이 없어요.<br>슬랙 #가망고객에 [가망고객 등록] 양식으로 올리면 여기에 나타나요.</div>`;
 }
 function open(id){const it=items.find(x=>String(x.id)===String(id));if(!it)return;
- const rows=[["담당자",it.manager],["고객",it.client],["진행 단계",glab(it)+(it.hot&&!it.status?" · 🔥 집중":"")],["예상 매체·예산",it.media],["다음 액션",[it.next_action,it.next_date&&md(it.next_date)].filter(Boolean).join(" · ")],["등록",md(it.created)],["메모",it.memo]].filter(r=>r[1]);
+ const rows=[["담당자",it.manager],["고객",it.client],["진행 단계",glab(it)+(it.hot&&!it.status?" · 🔥 집중":"")],["예상 매체·예산",it.media],["등록",md(it.created)],["메모",it.memo]].filter(r=>r[1]);
  const fl=fbs(it);
  $("dlgb").innerHTML=`<button class="x" id="dx">닫기</button><h3>${esc(it.site)}</h3><dl>${rows.map(r=>`<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl>
  <h4>피드백·진행 기록 (${fl.length})</h4>${fl.length?`<ul class="fbl">${fl.map(f=>`<li class="${f.self?"self":""}"><b>${esc(f.by||"")}</b><small>${md(f.at)}</small>\n${esc(f.text||"")}</li>`).join("")}</ul>`:"<p>아직 피드백이 없어요.</p>"}
  ${/^https:\/\//.test(it.slack_url||"")?`<a href="${esc(it.slack_url)}">슬랙 글에서 피드백 달기 →</a>`:""}`;
  $("dlg").showModal();$("dx").onclick=()=>$("dlg").close()}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-id]");if(t)open(t.dataset.id);const f=e.target.closest("[data-f]");if(f){filt=f.dataset.f;document.querySelectorAll("[data-f]").forEach(b=>b.classList.toggle("on",b===f));render()}});
-document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.classList.contains("pc"))open(e.target.dataset.id)});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.classList.contains("row"))open(e.target.dataset.id)});
 $("dlg").addEventListener("click",e=>{if(e.target.id==="dlg")$("dlg").close()});
 $("who").onchange=e=>{who=e.target.value;render()};
 fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{items=Array.isArray(d.items)?d.items:[];
