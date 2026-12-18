@@ -40,4 +40,4 @@ with sync_playwright() as p:
         n=re.sub(r'[^\w가-힣 .\-()]','',n)
         path=os.path.join(a.out,n); open(os.path.join(ROOT,path),'wb').write(base64.b64decode(d.split(',')[1])); files.append(path)
     b.close()
-print(json.dumps({'files':files,'summary':summary,'errors':errs,'state':{k:st.get(k) for k in ('clabel','client','proj','region','items','bankOn')}},ensure_ascii=False,indent=1))
+print(json.dumps({'files':files,'summary':summary,'errors':errs,'state':{k:v for k,v in st.items() if k not in ('stamp','logo')}},ensure_ascii=False,indent=1))
