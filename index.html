@@ -130,6 +130,7 @@ details summary{cursor:pointer;font-weight:700;font-size:14px}
     <h2>입금 계좌</h2>
     <label style="display:flex;gap:8px;align-items:center;color:var(--ink);font-size:14px;margin:0"><input type="checkbox" id="f-bankOn" style="width:20px;min-height:20px;height:20px"> 견적서 아래에 계좌번호 넣기</label>
     <label for="f-bank">계좌 정보</label><input id="f-bank">
+    <label for="f-vat">부가세율 (%) <span style="color:var(--mut);font-weight:400">— 기본 10</span></label><input id="f-vat" inputmode="decimal" style="max-width:120px">
   </div>
   <div class="panel">
     <details><summary>회사·담당자 정보</summary>
@@ -178,7 +179,7 @@ const MEDIA={
  "홈페이지 제작":{name:"홈페이지 제작",ad:0,prod:"home"},
  "직접입력":{name:"",ad:0,free:1}
 };
-const DEF={mgr:"장정훈",tel:"010-9444-4827",mail:"jh342527@naver.com",term:"계약 광고 종료시 까지",due:"계약 세팅 후 30일 내",valid:"견적 후 1주일이내",pay:"계약 시 100% (협의 가능)",age:"만 30~59세",pool:"약 30만~50만 명",region:"",clabel:"광고주명",bankOn:true,bank:"하나은행 332-910075-82904 (예금주 : 주식회사 온티드)"};
+const DEF={mgr:"장정훈",tel:"010-9444-4827",mail:"jh342527@naver.com",term:"계약 광고 종료시 까지",due:"계약 세팅 후 30일 내",valid:"견적 후 1주일이내",pay:"계약 시 100% (협의 가능)",age:"만 30~59세",pool:"약 30만~50만 명",region:"",clabel:"광고주명",bankOn:true,bank:"하나은행 332-910075-82904 (예금주 : 주식회사 온티드)",vat:"10"};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pad=n=>String(n).padStart(2,"0");
@@ -239,7 +240,7 @@ function infoRows(){
 const qtyN=it=>{const m=String(it.qty||"").replace(/,/g,"").match(/([\d.]+)\s*(만)?/);return m?(+m[1])*(m[2]?1e4:1)||1:1};
 const unitShow=it=>{if(/서비스/.test(it.amt||""))return"서비스";const a=parseAmt(it.amt);return a?won(Math.round(a/qtyN(it))):"-"};
 function renderSheet(){
- const its=st.items,sum=its.reduce((s,i)=>s+parseAmt(i.amt),0),vat=Math.floor(sum*0.1);
+ const its=st.items,sum=its.reduce((s,i)=>s+parseAmt(i.amt),0),VR=vatRate(),vat=Math.floor(sum*VR/100);
  const detHtml=it=>{const t=it.dirty?it.det:autoDet(it);return t.split("\n").map(l=>l.startsWith("[red]")?`<span class="red">${esc(l.slice(5))}</span>`:esc(l)).join("\n")};
  const ad=its.map((it,i)=>`<tr>${i===0?`<td class="k" rowspan="${its.length}">온라인광고</td>`:""}<td class="c">${esc(itemName(it))}</td><td class="c">${esc(periodText(it))}</td><td class="r">${esc(it.qty)}</td><td class="r">${unitShow(it)}</td><td class="c" colspan="2">${amtShow(it)}</td></tr>`).join("");
  const dt=its.map((it,i)=>`<tr>${i===0?`<td class="c" rowspan="${its.length}">온라인광고</td>`:""}<td class="c" colspan="2">${esc(detName(it))}</td><td class="det" colspan="4">${detHtml(it)}</td></tr>`).join("");
@@ -253,7 +254,7 @@ function renderSheet(){
  ${ad}
  <tr class="pe"><td class="b c" colspan="2">소계</td><td style="background:#fff"></td><td></td><td></td><td class="b c" colspan="2">${won(sum)}</td></tr>
  <tr class="pe"><td colspan="6" class="b r">총 공급가액</td><td class="b r">${won(sum)}</td></tr>
- <tr class="pe"><td colspan="6" class="b r">부가세 (VAT 10%)</td><td class="b r">${won(vat)}</td></tr>
+ <tr class="pe"><td colspan="6" class="b r">부가세 (VAT ${VR}%)</td><td class="b r">${won(vat)}</td></tr>
  <tr class="tot"><td colspan="6" class="r">총 합계금액 (VAT 포함)</td><td class="r">${won(sum+vat)}</td></tr></table>
  <table style="margin-top:22px"><colgroup><col style="width:14%"><col style="width:14%"><col style="width:14%"><col style="width:15%"><col style="width:14%"><col style="width:13%"><col style="width:16%"></colgroup>
  <tr><td class="k" colspan="7">광고 집행 상세 내용</td></tr>
@@ -264,7 +265,8 @@ function renderSheet(){
  fit()}
 function fit(){const w=$("pvbox").clientWidth,s=Math.min(1,w/794);$("wrap").style.transform=`scale(${s})`;$("pvbox").style.height=($("sheet").offsetHeight*s)+"px"}
 const ro=new ResizeObserver(fit);ro.observe($("pvbox"));
-const TOP=["date","client","dept","clabel","proj","bank","region","age","pool","mgr","tel","mail","term","due","valid","pay"];
+const vatRate=()=>{const v=parseFloat(String(st.vat??"10").replace(/[^\d.]/g,""));return isFinite(v)&&v>=0&&v<=100?v:10};
+const TOP=["date","client","dept","clabel","proj","bank","vat","region","age","pool","mgr","tel","mail","term","due","valid","pay"];
 function bindTop(){const cb=$("f-bankOn");cb.checked=!!st.bankOn;cb.addEventListener("change",()=>{st.bankOn=cb.checked;renderSheet();save()});TOP.forEach(k=>{const el=$("f-"+k);el.value=st[k]??"";el.addEventListener("input",()=>{st[k]=el.value;syncAutos();renderSheet();save()})})}
 function syncAutos(){document.querySelectorAll(".item").forEach(d=>{const it=st.items.find(x=>x.id==d.dataset.id);if(it&&!it.dirty)d.querySelector('[data-k="det"]').value=autoDet(it).replace("[red]","")})}
 $("items").addEventListener("input",e=>{const d=e.target.closest(".item"),k=e.target.dataset.k;if(!d||!k)return;const it=st.items.find(x=>x.id==d.dataset.id);
@@ -276,11 +278,11 @@ $("items").addEventListener("click",e=>{const b=e.target.closest("[data-act]");i
  if(b.dataset.act==="del")st.items=st.items.filter(x=>x.id!=id);else{const it=st.items.find(x=>x.id==id);it.dirty=false;it.det=""}
  renderItems();renderSheet();save()});
 $("add").onclick=()=>{const p=st.items[st.items.length-1],n=blankItem();if(p){n.period=p.period;n.useDates=p.useDates;n.start=p.start;n.end=p.end;n.endSet=p.endSet}st.items.push(n);renderItems();renderSheet();save()};
-$("reset").onclick=()=>{const keep={bankOn:true,age:DEF.age,pool:DEF.pool,region:""};["bank","mgr","tel","mail","term","due","valid","pay"].forEach(k=>keep[k]=st[k]);st={v:3,date:today(),client:"",dept:"",clabel:DEF.clabel,proj:"",...keep,items:[blankItem()]};TOP.forEach(k=>$("f-"+k).value=st[k]??"");$("f-bankOn").checked=!!st.bankOn;renderItems();renderSheet();save();$("msg").textContent="새 견적서를 시작했어요."};
-const KW="(견적\\s*담당자?|담당자|연락처|전화\\s*번호|직통\\s*전화|전화|휴대폰|핸드폰|이메일|메일|전자\\s*우편|광고주\\s*소속|소속|부서|광고\\s*시작일?|시작일|광고주명?|공급받는\\s*자|현장명?|프로젝트명?|사업장|송출\\s*지역|지역|타겟\\s*연령|연령|타겟\\s*모수|모수|견적일|입금\\s*계좌|계좌(?:번호)?)",MW="(아나운서(?:\\s*촬영)?(?:\\s*광고)?|meta|메타(?:광고)?|페이스북|facebook|페북|인스타(?:그램)?|instagram|sns|유튜브\\s*쇼츠|쇼츠|shorts|유튜브(?:\\s*검색(?:광고)?)?|youtube|네이버\\s*gfa|gfa|네이버\\s*파워\\s*링크|파워\\s*링크|구글\\s*gdn|gdn|구글\\s*디[맨멘]드\\s*젠|디[맨멘]드\\s*젠|demand\\s*gen|카카오(?:\\s*모먼트)?|모먼트|lms(?:\\s*문자(?:광고)?)?|문자\\s*광고|문자|숏폼\\s*(?:영상\\s*)?제작|영상\\s*제작|홈페이지(?:\\s*제작)?|랜딩\\s*페이지)";
+$("reset").onclick=()=>{const keep={bankOn:true,age:DEF.age,pool:DEF.pool,region:"",vat:"10"};["bank","mgr","tel","mail","term","due","valid","pay"].forEach(k=>keep[k]=st[k]);st={v:3,date:today(),client:"",dept:"",clabel:DEF.clabel,proj:"",...keep,items:[blankItem()]};TOP.forEach(k=>$("f-"+k).value=st[k]??"");$("f-bankOn").checked=!!st.bankOn;renderItems();renderSheet();save();$("msg").textContent="새 견적서를 시작했어요."};
+const KW="(견적\\s*담당자?|담당자|연락처|전화\\s*번호|직통\\s*전화|전화|휴대폰|핸드폰|이메일|메일|전자\\s*우편|광고주\\s*소속|소속|부서|광고\\s*시작일?|시작일|광고주명?|공급받는\\s*자|현장명?|프로젝트명?|사업장|송출\\s*지역|지역|타겟\\s*연령|연령|타겟\\s*모수|모수|견적일|입금\\s*계좌|계좌(?:번호)?|부가세율?|vat)",MW="(아나운서(?:\\s*촬영)?(?:\\s*광고)?|meta|메타(?:광고)?|페이스북|facebook|페북|인스타(?:그램)?|instagram|sns|유튜브\\s*쇼츠|쇼츠|shorts|유튜브(?:\\s*검색(?:광고)?)?|youtube|네이버\\s*gfa|gfa|네이버\\s*파워\\s*링크|파워\\s*링크|구글\\s*gdn|gdn|구글\\s*디[맨멘]드\\s*젠|디[맨멘]드\\s*젠|demand\\s*gen|카카오(?:\\s*모먼트)?|모먼트|lms(?:\\s*문자(?:광고)?)?|문자\\s*광고|문자|숏폼\\s*(?:영상\\s*)?제작|영상\\s*제작|홈페이지(?:\\s*제작)?|랜딩\\s*페이지)";
 const SEG=new RegExp(KW+"\\s*[:：=]?|"+MW,"gi");
 const ALIAS=[[/아나운서/,"아나운서 촬영"],[/유튜브\s*쇼츠|쇼츠|shorts/i,"유튜브 쇼츠"],[/유튜브|youtube/i,"유튜브 검색광고"],[/gdn/i,"구글 GDN"],[/디[맨멘]드\s*젠|demand/i,"구글 디맨드젠"],[/gfa/i,"네이버 GFA"],[/파워\s*링크/,"네이버 파워링크"],[/카카오|모먼트/,"카카오 모먼트"],[/lms|문자/i,"LMS 문자광고"],[/숏폼|영상\s*제작/,"숏폼 영상제작"],[/홈페이지|랜딩/,"홈페이지 제작"],[/메타|meta|페이스북|facebook|페북|인스타|instagram|sns/i,"메타광고"]];
-const KEYS=[[/^(견적\s*)?담당자?$/,"mgr"],[/^(직통\s*전화|전화(\s*번호)?|연락처|휴대폰|핸드폰)$/,"tel"],[/^(이메일|메일|전자\s*우편|e-?mail)$/i,"mail"],[/^(광고주\s*)?소속$|^부서$/,"dept"],[/^(광고주\s*칸\s*이름|칸\s*이름|라벨)$/,"clabel"],[/^(광고주명?|클라이언트|고객사?)$/,"client"],[/^공급받는\s*자$/,"supplied"],[/^(현장명?|프로젝트명?|사업장)$/,"proj"],[/^(송출\s*)?지역$/,"region"],[/^(타겟\s*)?연령$/,"age"],[/^(타겟\s*)?모수$/,"pool"],[/^(견적일|날짜|일자)$/,"date"],[/^(광고\s*)?시작일?$/,"start"],[/^(입금\s*)?계좌(번호)?$/,"bank"],[/^(품목|매체|광고)$/,"item"]];
+const KEYS=[[/^(견적\s*)?담당자?$/,"mgr"],[/^(직통\s*전화|전화(\s*번호)?|연락처|휴대폰|핸드폰)$/,"tel"],[/^(이메일|메일|전자\s*우편|e-?mail)$/i,"mail"],[/^(광고주\s*)?소속$|^부서$/,"dept"],[/^(광고주\s*칸\s*이름|칸\s*이름|라벨)$/,"clabel"],[/^(광고주명?|클라이언트|고객사?)$/,"client"],[/^공급받는\s*자$/,"supplied"],[/^(현장명?|프로젝트명?|사업장)$/,"proj"],[/^(송출\s*)?지역$/,"region"],[/^(타겟\s*)?연령$/,"age"],[/^(타겟\s*)?모수$/,"pool"],[/^(견적일|날짜|일자)$/,"date"],[/^(광고\s*)?시작일?$/,"start"],[/^(입금\s*)?계좌(번호)?$/,"bank"],[/^(부가세율?|vat)$/i,"vat"],[/^(품목|매체|광고)$/,"item"]];
 function ymd(y,m,d){return y+"-"+pad(m)+"-"+pad(d)}
 function parseItem(s,yr){let it=null;for(const[re,k]of ALIAS)if(re.test(s)){it=blankItem();it.media=k;break}
  if(!it)return null;let r=s;
@@ -298,7 +300,7 @@ function contacts(){try{return{...SEEDC,...JSON.parse(localStorage.getItem("onti
 function getContact(m){return contacts()[ckey(m)]||null}
 function saveContact(m,tel,mail){const k=ckey(m);if(!k||!tel||!mail)return;try{const c=JSON.parse(localStorage.getItem("ontid-contacts")||"{}");c[k]={tel,mail};localStorage.setItem("ontid-contacts",JSON.stringify(c))}catch(e){}}
 function quickFill(txt,opt){
- const keep={bankOn:true,age:DEF.age,pool:DEF.pool,region:""};["bank","mgr","tel","mail","term","due","valid","pay"].forEach(k=>keep[k]=st[k]);
+ const keep={bankOn:true,age:DEF.age,pool:DEF.pool,region:"",vat:"10"};["bank","mgr","tel","mail","term","due","valid","pay"].forEach(k=>keep[k]=st[k]);
  const n={v:3,date:today(),client:"",dept:"",clabel:DEF.clabel,proj:"",...keep,items:[]};const yr=+n.date.slice(0,4),miss=[],got=[];
  const lines=txt.split(/\n|,\s+|\s\/\s|\|/).map(l=>l.trim()).filter(Boolean);
  let gStart=null;
@@ -308,6 +310,7 @@ function quickFill(txt,opt){
    else if(key==="date"){const m=val.match(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})/);if(m)n.date=ymd(+m[1],+m[2],+m[3]);else miss.push(raw)}
    else if(key==="start"){const m=val.match(/(?:(\d{4})\D+)?(\d{1,2})\D+(\d{1,2})/);if(m)gStart=ymd(+(m[1]||yr),+m[2],+m[3]);else miss.push(raw)}
    else if(key==="bank"){if(/없|빼|제외|x|no|안/i.test(val))n.bankOn=false;else{n.bankOn=true;if(/\d{3,}/.test(val))n.bank=val}}
+   else if(key==="vat"){const m=val.match(/(\d+(?:\.\d+)?)\s*%/)||val.match(/^(\d+(?:\.\d+)?)$/);if(m)n.vat=m[1];else miss.push(raw)}
    else if(key!=="item")n[key]=val};
  const keyOf=s=>{s=s.trim();for(const[re,k]of KEYS)if(re.test(s))return k;return null};
  const clean=s=>s.replace(/^[\s,，.:：=·\-~]+|[\s,，.·/~]+$/g,"").replace(/\s*(이고|이며|이랑|하고|입니다|이요|이에요|예요)$/,"").trim();
@@ -445,11 +448,11 @@ async function buildXlsx(){
  const its=st.items,s0=R0+4,s1=s0+its.length-1;
  its.forEach((it,i)=>{const r=s0+i;H(r,27.75);cell("B"+r,itemName(it));cell("C"+r,periodText(it));cell("D"+r,it.qty,{h:"right"});const a=parseAmt(it.amt),sv=/서비스/.test(it.amt);cell("E"+r,sv?"서비스":(a?Math.round(a/qtyN(it)):"-"),{h:"right",nf:"#,##0"});box(`F${r}:G${r}`,sv?"서비스":(a||"-"),{nf:"#,##0"})});
  box(`A${s0}:A${s1}`,"온라인광고",{sz:10,b:1,fill:PE});
- const sum=its.reduce((s,i)=>s+parseAmt(i.amt),0),vat=Math.floor(sum*.1),sr=s1+1;
+ const sum=its.reduce((s,i)=>s+parseAmt(i.amt),0),VR=vatRate(),vat=Math.floor(sum*VR/100),sr=s1+1;
  box(`A${sr}:B${sr}`,"소계",{sz:10,b:1,fill:PE});cell("C"+sr,"",{});cell("D"+sr,"",{fill:PE});cell("E"+sr,"",{fill:PE});box(`F${sr}:G${sr}`,{formula:`SUM(F${s0}:F${s1})`,result:sum},{sz:10,b:1,fill:PE,nf:"#,##0"});H(sr,18.75);
  const t1=sr+1,t2=sr+2,t3=sr+3;
  box(`A${t1}:F${t1}`,"총 공급가액",{sz:10,b:1,fill:PE,h:"right"});cell("G"+t1,{formula:`F${sr}`,result:sum},{sz:10,b:1,fill:PE,h:"right",nf:"#,##0"});H(t1,18.75);
- box(`A${t2}:F${t2}`,"부가세 (VAT 10%)",{sz:10,b:1,fill:PE,h:"right"});cell("G"+t2,{formula:`INT(G${t1}*0.1)`,result:vat},{sz:10,b:1,fill:PE,h:"right",nf:"#,##0"});H(t2,18.75);
+ box(`A${t2}:F${t2}`,`부가세 (VAT ${VR}%)`,{sz:10,b:1,fill:PE,h:"right"});cell("G"+t2,{formula:`INT(G${t1}*${VR/100})`,result:vat},{sz:10,b:1,fill:PE,h:"right",nf:"#,##0"});H(t2,18.75);
  box(`A${t3}:F${t3}`,"총 합계금액 (VAT 포함)",{sz:11,b:1,fill:OR,h:"right"});cell("G"+t3,{formula:`G${t1}+G${t2}`,result:sum+vat},{sz:11,b:1,fill:OR,h:"right",nf:"#,##0"});H(t3,24);
  const g=t3+1;H(g,9);const dh=g+1;box(`A${dh}:G${dh}`,"광고 집행 상세 내용",{sz:11,b:1,fill:PE});H(dh,19.5);
  cell("A"+(dh+1),"구분",{sz:10,b:1,fill:PE});box(`B${dh+1}:C${dh+1}`,"품목",{sz:10,b:1,fill:PE});box(`D${dh+1}:G${dh+1}`,"상세내용",{sz:10,b:1,fill:PE});H(dh+1,18);
