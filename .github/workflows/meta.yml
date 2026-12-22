@@ -1,0 +1,28 @@
+name: 메타 광고 성과 가져오기
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: meta-fetch
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 메타 성과 가져오기
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          META_AD_ACCOUNTS: ${{ vars.META_AD_ACCOUNTS }}
+        run: python3 tools/meta_fetch.py
+      - name: 바뀐 내용 저장
+        run: |
+          if git diff --quiet -- meta/data.json && git ls-files --error-unmatch meta/data.json >/dev/null 2>&1; then echo "변경 없음"; exit 0; fi
+          git config user.name "ontid-bot"
+          git config user.email "ontid-bot@users.noreply.github.com"
+          git add meta/data.json
+          git commit -m "메타 성과 업데이트 ($(TZ=Asia/Seoul date '+%m-%d %H:%M') KST)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

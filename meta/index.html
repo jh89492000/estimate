@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>온티드 메타 광고 성과</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* VOICE: 현장별 메타 성과 전광판, 숫자만 크게
+   IDEA: 현장 카드 한 장 = 결과·도달·노출 큰 숫자 + 일별 막대
+   PICTURE: 진행중 먼저, 카드마다 5개 숫자와 30일 막대 그래프
+   COLOUR and TYPE: 다른 사내 페이지와 같은 온티드 오렌지, Noto Sans KR
+   LAYOUT: 모바일 한 장씩, 데스크톱 2열 */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4f1,#151210);--card:light-dark(#fff,#211b16);--ink:light-dark(#1c1916,#f1ebe5);--mut:light-dark(#71685f,#aea296);--line:light-dark(#e6dfd7,#362c24);--or:#ed780a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:16px max(3vw,14px) 40px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px;margin-bottom:12px}
+h1{margin:0;font-size:24px;line-height:1.15}
+.upd{font-size:13px;color:var(--mut)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+@media(max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kpi b{display:block;font-size:24px;line-height:1.2}
+.kpi span{font-size:13px;color:var(--mut)}
+.bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 10px}
+.bar button,.bar select{font:inherit;font-size:14px;min-height:40px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.bar button.on{background:var(--or);border-color:var(--or);color:#fff}
+.mon{display:flex;align-items:center;gap:6px;margin-left:auto}
+.mon b{min-width:90px;text-align:center}
+.cal{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.dow,.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.dow div{font-size:12px;color:var(--mut);text-align:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.day{min-height:92px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px}
+.day:nth-child(7n){border-right:0}
+.day.out{background:light-dark(#faf8f6,#1b1612);color:var(--mut)}
+.day.today .dn{background:var(--or);color:#fff;border-radius:999px;padding:0 6px}
+.dn{font-size:12px;display:inline-block;margin-bottom:2px}
+.chip{display:block;font-size:11px;line-height:1.35;border-radius:4px;padding:1px 4px;margin-top:2px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.more{font-size:11px;color:var(--mut)}
+@media(max-width:600px){.day{min-height:64px;padding:2px}.chip{font-size:10px;padding:0 3px}}
+h2{font-size:17px;margin:20px 0 8px}
+.list{display:grid;gap:8px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:6px minmax(0,1fr) auto;gap:12px;cursor:pointer}
+.item .sw{border-radius:3px}
+.item h3{margin:0;font-size:16px}
+.item .meta{font-size:13px;color:var(--mut)}
+.st{font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px;white-space:nowrap;align-self:start}
+.s-wait{background:#fff2c2;color:#7a5a00}.s-run{background:#d7f3dd;color:#17602b}.s-end{background:#e7e4e1;color:#5d5650}.s-cancel{background:#fde0dc;color:#9b2a1c}.s-pause{background:#e3e8f2;color:#3b4a63}.chip.p{opacity:.45;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.35) 0 4px,transparent 4px 8px)}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:24px;text-align:center;color:var(--mut)}
+dialog{border:0;border-radius:14px;padding:0;max-width:520px;width:calc(100% - 24px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+.dlg{padding:16px}
+.dlg h3{margin:0 0 4px;font-size:19px}
+.dlg dl{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:6px 10px;margin:12px 0;font-size:14px}
+.dlg dt{color:var(--mut)}.dlg dd{margin:0;white-space:pre-wrap}
+.dlg a{color:var(--or);font-weight:700}
+.dlg .x{float:right;font:inherit;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;min-height:36px;padding:4px 12px}
+button:focus-visible,select:focus-visible,.item:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.item{grid-template-columns:minmax(0,1fr) auto}
+.tags{display:flex;flex-direction:column;gap:4px;align-items:end}
+.prog{height:6px;border-radius:3px;background:var(--line);margin:8px 0 6px;overflow:hidden}.prog i{display:block;height:100%;background:var(--or)}
+.ln{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}.ln b{color:var(--ink);font-weight:700}
+.kpi b{font-variant-numeric:tabular-nums}
+.p-none{background:#fde0dc;color:#9b2a1c}.p-part{background:#fff2c2;color:#7a5a00}.p-full{background:#d7f3dd;color:#17602b}
+.b-wait{background:#e7e4e1;color:#5d5650}.b-due{background:#ffe1c4;color:#8a4300}.b-done{background:#d7f3dd;color:#17602b}.b-no{background:#eef0f3;color:#5b6472}
+.dlg table{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 12px;font-variant-numeric:tabular-nums}.dlg td{padding:4px 0;border-bottom:1px solid var(--line)}.dlg td:last-child{text-align:right}
+.dlg h4{margin:12px 0 2px;font-size:14px;color:var(--mut)}
+.mc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer}
+.mc h3{margin:0;font-size:17px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.mc .meta{font-size:13px;color:var(--mut);margin-top:2px}
+.nums{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:6px;margin-top:10px}
+.nums div{background:light-dark(#f6f3ef,#1d1915);border-radius:10px;padding:8px 10px}
+.nums div.k{background:var(--ink);color:light-dark(#fff,#111)}
+.nums b{display:block;font-size:20px;font-variant-numeric:tabular-nums;line-height:1.2}
+.nums span{font-size:12px;opacity:.75}
+.sub2{font-size:13px;color:var(--mut);margin-top:8px;font-variant-numeric:tabular-nums}
+.spark{display:flex;align-items:end;gap:2px;height:34px;margin-top:8px}.spark i{flex:1;background:var(--or);border-radius:2px 2px 0 0;min-height:1px;opacity:.85}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:10px;margin-top:12px}
+.s-active{background:#d7f3dd;color:#17602b}.s-paused,.s-campaign_paused,.s-adset_paused{background:#e3e8f2;color:#3b4a63}.s-other{background:#e7e4e1;color:#5d5650}
+#q{width:100%;max-width:320px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;font:inherit;background:var(--card);color:var(--ink)}
+.dlg table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}.dlg th,.dlg td{padding:5px 4px;border-bottom:1px solid var(--line);text-align:right}.dlg th:first-child,.dlg td:first-child{text-align:left}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>메타 광고 성과</h1><div class="upd" id="upd">불러오는 중…</div></header>
+<div class="bar">
+  <button data-f="active" class="on">진행중</button><button data-f="all">전체</button>
+  <input id="q" type="search" placeholder="현장·광고주 검색 (예: 청라)" aria-label="검색">
+</div>
+<div class="mgrid" id="list"></div>
+<p class="upd" style="margin-top:16px">메타 광고관리자에서 30분마다 자동으로 가져와요. 기간은 캠페인 시작일부터 오늘까지예요. 금액 항목은 가져오지 않아요.</p>
+</div>
+<dialog id="dlg"><div class="dlg" id="dlgb"></div></dialog>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const n=v=>(+v||0).toLocaleString("ko-KR");
+const md=s=>{const m=String(s||"").match(/^\d{4}-(\d{2})-(\d{2})/);return m?(+m[1])+"/"+(+m[2]):""};
+const SL={active:"진행중",paused:"중지",campaign_paused:"중지",adset_paused:"중지",completed:"종료"};
+let items=[],filt="active",q="";
+const scls=s=>SL[s]?(s==="active"?"s-active":s==="completed"?"s-other":"s-paused"):"s-other";
+const days=c=>{const a=new Date(c.start),b=new Date(c.last_day);return Math.max(1,Math.round((b-a)/864e5)+1)};
+function card(c){const d=(c.daily||[]).slice(-21),mx=Math.max(1,...d.map(x=>x.reach));
+ return `<div class="mc" tabindex="0" data-id="${esc(c.id)}"><h3><span>${esc(c.name)}</span><span class="st ${scls(c.status)}">${esc(SL[c.status]||"종료")}</span></h3>
+ <div class="meta">${md(c.start)} ~ ${md(c.last_day)} · ${days(c)}일${c.account?" · "+esc(c.account):""}</div>
+ <div class="nums"><div class="k"><b>${n(c.results)}</b><span>${esc(c.result_label||"결과")}</span></div><div><b>${n(c.reach)}</b><span>도달</span></div><div><b>${n(c.impressions)}</b><span>노출</span></div></div>
+ <div class="sub2">링크 클릭 ${n(c.clicks)} · CTR ${c.ctr}% · 빈도 ${c.frequency}</div>
+ ${d.length?`<div class="spark" title="일별 도달">${d.map(x=>`<i style="height:${Math.round(x.reach/mx*100)}%" title="${md(x.date)} 도달 ${n(x.reach)}"></i>`).join("")}</div>`:""}</div>`}
+function render(){const t=q.trim().toLowerCase();
+ const v=items.filter(c=>(filt==="all"||c.status==="active")&&(!t||String(c.name).toLowerCase().includes(t)));
+ $("list").innerHTML=v.length?v.map(card).join(""):`<div class="empty">${items.length?"해당하는 캠페인이 없어요.":"아직 가져온 데이터가 없어요. 연결이 끝나면 30분 안에 나타나요."}</div>`}
+function open(id){const c=items.find(x=>String(x.id)===String(id));if(!c)return;
+ const ads=c.ads||[],d=c.daily||[];
+ $("dlgb").innerHTML=`<button class="x" id="dx">닫기</button><h3>${esc(c.name)}</h3>
+ <p class="meta">${esc(c.start)} ~ ${esc(c.last_day)} 기준 · ${esc(SL[c.status]||"종료")}</p>
+ ${ads.length?`<h4>광고별</h4><table><tr><th>광고</th><th>${esc(c.result_label||"결과")}</th><th>도달</th><th>노출</th><th>CTR</th></tr>${ads.map(a=>`<tr><td>${esc(a.name)}</td><td>${n(a.results)}</td><td>${n(a.reach)}</td><td>${n(a.impressions)}</td><td>${a.ctr}%</td></tr>`).join("")}</table>`:""}
+ ${d.length?`<h4>일별 (최근 30일)</h4><table><tr><th>날짜</th><th>${esc(c.result_label||"결과")}</th><th>도달</th><th>노출</th></tr>${d.slice().reverse().map(x=>`<tr><td>${md(x.date)}</td><td>${n(x.results)}</td><td>${n(x.reach)}</td><td>${n(x.impressions)}</td></tr>`).join("")}</table>`:""}`;
+ $("dlg").showModal();$("dx").onclick=()=>$("dlg").close()}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-id]");if(t)open(t.dataset.id);const f=e.target.closest("[data-f]");if(f){filt=f.dataset.f;document.querySelectorAll("[data-f]").forEach(b=>b.classList.toggle("on",b===f));render()}});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.classList.contains("mc"))open(e.target.dataset.id)});
+$("dlg").addEventListener("click",e=>{if(e.target.id==="dlg")$("dlg").close()});
+$("q").oninput=e=>{q=e.target.value;render()};
+fetch("data.json?t="+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{items=Array.isArray(d.campaigns)?d.campaigns:[];
+ $("upd").textContent="최근 업데이트 "+(d.updated_at?d.updated_at.replace("T"," ").slice(0,16):"-");render()})
+ .catch(()=>{$("upd").textContent="아직 데이터가 없어요";render()});
+}
+</script>
+</body>
+</html>
