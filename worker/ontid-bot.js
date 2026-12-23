@@ -40,7 +40,7 @@ const results = row => {
 async function accounts(env) {
   const list = (env.META_AD_ACCOUNTS || "").split(",").map(s => s.trim()).filter(Boolean);
   if (list.length) return list.map(a => a.startsWith("act_") ? a : "act_" + a);
-  return (await meta(env, "me/adaccounts", { fields: "id", limit: 100 })).map(a => a.id);
+  return ["act_460966095767035"];
 }
 async function lookup(env, query) {
   const want = norm(query), today = kstToday(), lines = [];
