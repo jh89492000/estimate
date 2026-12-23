@@ -8,6 +8,7 @@ const STOP = /(메타|meta|광고|성과|결과|숫자|수치|알려\s*줘|알�
 const n = v => Number(v || 0).toLocaleString("ko-KR");
 const md = s => { const m = String(s || "").match(/^\d{4}-(\d{2})-(\d{2})/); return m ? `${+m[1]}/${+m[2]}` : ""; };
 const kstToday = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+const clean = t => String(t || "").replace(/\*?(다음을 사용하여 보냄|Sent using)\*?[\s\S]*$/, "").trim();
 const norm = s => String(s || "").toLowerCase().replace(/[\s·_\-()[\]]/g, "");
 
 async function verify(req, body, secret) {
@@ -64,7 +65,7 @@ async function slack(env, method, body) {
   return r.json();
 }
 async function handle(env, ev) {
-  const raw = String(ev.text || "").replace(/<[^>]+>/g, " ");
+  const raw = clean(ev.text).replace(/<[^>]+>/g, " ");
   const query = raw.replace(STOP, " ").replace(/\s+/g, " ").trim();
   let text;
   try {
@@ -81,7 +82,7 @@ const MEDIA = /(아나운서|meta|메타|페이스북|인스타|sns|유튜브|yo
 async function dispatch(env, type, ev, extra = {}) {
   const r = await fetch("https://api.github.com/repos/jh89492000/estimate/dispatches", { method: "POST",
     headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github+json", "user-agent": "ontid-bot", "content-type": "application/json" },
-    body: JSON.stringify({ event_type: type, client_payload: { channel: ev.channel, ts: ev.ts, thread_ts: ev.thread_ts || "", user: ev.user, text: String(ev.text || "").slice(0, 3000), ...extra } }) });
+    body: JSON.stringify({ event_type: type, client_payload: { channel: ev.channel, ts: ev.ts, thread_ts: ev.thread_ts || "", user: ev.user, text: clean(ev.text).slice(0, 3000), ...extra } }) });
   const label = type === "estimate" ? "📄 견적서 만드는 중이에요… (1분 정도)" : "📊 리포트 만드는 중이에요… (1~2분)";
   await slack(env, "chat.postMessage", { channel: ev.channel, thread_ts: ev.thread_ts || ev.ts, text: r.ok ? label : `⚠️ 자동 생성을 시작하지 못했어요 (${r.status}). Claude가 1시간 안에 처리해요.` });
 }
@@ -96,7 +97,7 @@ export default {
     const ev = p.event || {};
     const isMsg = ev.type === "message" && !ev.subtype && !ev.bot_id;
     const isMention = ev.type === "app_mention";
-    const txt = String(ev.text || "");
+    const txt = clean(ev.text);
     const fileShare = ev.type === "message" && ev.subtype === "file_share" && !ev.bot_id;
     const auto = /^[📊📄🔔📅💰⏳📌📝⚠️]/u.test(txt.trim());
     const top = !ev.thread_ts || ev.thread_ts === ev.ts;
