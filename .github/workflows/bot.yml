@@ -1,0 +1,36 @@
+name: 슬랙 봇 작업 (견적서·리포트)
+on:
+  repository_dispatch:
+    types: [estimate, report]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+      - name: 준비
+        run: |
+          sudo apt-get install -y -qq fonts-noto-cjk >/dev/null
+          pip install -q -r tools/requirements.txt
+          python -m playwright install chromium --with-deps >/dev/null
+      - name: 견적서
+        if: github.event.action == 'estimate'
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          EVENT_JSON: ${{ toJSON(github.event.client_payload) }}
+        run: python tools/bot_estimate.py
+      - name: 리포트
+        if: github.event.action == 'report'
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          META_AD_ACCOUNTS: ${{ vars.META_AD_ACCOUNTS }}
+          EVENT_JSON: ${{ toJSON(github.event.client_payload) }}
+        run: python tools/bot_report.py

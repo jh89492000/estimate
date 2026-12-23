@@ -1,5 +1,6 @@
 // 온티드 슬랙 봇 (Cloudflare Worker) — 슬랙에 "○○ 결과/성과"라고 쓰면 메타 성과를 바로 답합니다.
-// 비밀값: SLACK_SIGNING_SECRET, SLACK_BOT_TOKEN, META_TOKEN / 변수(선택): META_AD_ACCOUNTS, ALERT_CHANNEL
+// 비밀값: SLACK_SIGNING_SECRET, SLACK_BOT_TOKEN, META_TOKEN, GH_TOKEN / 변수(선택): META_AD_ACCOUNTS, ALERT_CHANNEL
+// #견적서 한 줄 요청, #광고리포트 "○○ 리포트"는 GitHub Actions(bot.yml)로 넘겨 파일을 만들어 스레드에 올립니다.
 // 금액(지출·단가·예산)은 요청하지 않습니다.
 const V = "v26.0";
 const LEAD = ["onsite_conversion.lead_grouped", "lead", "leadgen_grouped", "offsite_conversion.fb_pixel_lead"];
@@ -75,6 +76,15 @@ async function handle(env, ev) {
   }
   await slack(env, "chat.postMessage", { channel: ev.channel, thread_ts: ev.thread_ts || ev.ts, text, unfurl_links: false });
 }
+const CH_EST = "C0CT0PR6NH5", CH_REP = "C0CT0PR7R8F";
+const MEDIA = /(아나운서|meta|메타|페이스북|인스타|sns|유튜브|youtube|쇼츠|gfa|파워\s*링크|gdn|디[맨멘]드\s*젠|카카오|모먼트|lms|문자|숏폼|영상\s*제작|홈페이지|랜딩)/i;
+async function dispatch(env, type, ev, extra = {}) {
+  const r = await fetch("https://api.github.com/repos/jh89492000/estimate/dispatches", { method: "POST",
+    headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github+json", "user-agent": "ontid-bot", "content-type": "application/json" },
+    body: JSON.stringify({ event_type: type, client_payload: { channel: ev.channel, ts: ev.ts, thread_ts: ev.thread_ts || "", user: ev.user, text: String(ev.text || "").slice(0, 3000), ...extra } }) });
+  const label = type === "estimate" ? "📄 견적서 만드는 중이에요… (1분 정도)" : "📊 리포트 만드는 중이에요… (1~2분)";
+  await slack(env, "chat.postMessage", { channel: ev.channel, thread_ts: ev.thread_ts || ev.ts, text: r.ok ? label : `⚠️ 자동 생성을 시작하지 못했어요 (${r.status}). Claude가 1시간 안에 처리해요.` });
+}
 export default {
   async fetch(req, env, ctx) {
     if (req.method !== "POST") return new Response("ontid bot ok");
@@ -87,7 +97,14 @@ export default {
     const isMsg = ev.type === "message" && !ev.subtype && !ev.bot_id;
     const isMention = ev.type === "app_mention";
     const txt = String(ev.text || "");
-    if ((isMsg || isMention) && /(결과|성과)/.test(txt) && !/^[📊📄🔔📅💰⏳📌📝]/u.test(txt.trim()) && !/리포트|보고서/.test(txt))
+    const fileShare = ev.type === "message" && ev.subtype === "file_share" && !ev.bot_id;
+    const auto = /^[📊📄🔔📅💰⏳📌📝⚠️]/u.test(txt.trim());
+    const top = !ev.thread_ts || ev.thread_ts === ev.ts;
+    if (!auto && (isMsg || fileShare) && top && ev.channel === CH_EST && MEDIA.test(txt) && /\d|서비스/.test(txt))
+      ctx.waitUntil(dispatch(env, "estimate", ev));
+    else if (!auto && (isMsg || fileShare) && top && ev.channel === CH_REP && /리포트|보고서/.test(txt))
+      ctx.waitUntil(dispatch(env, "report", ev, { files: (ev.files || []).map(f => ({ url: f.url_private_download || f.url_private, name: f.name, mimetype: f.mimetype })) }));
+    else if ((isMsg || isMention) && /(결과|성과)/.test(txt) && !auto && !/리포트|보고서/.test(txt))
       ctx.waitUntil(handle(env, ev));
     return new Response("ok");
   },

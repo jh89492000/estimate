@@ -39,11 +39,12 @@ media=[x for x in [('메타' if M else None),('아나운서 유튜브' if Y else
 _sp=S['site'].rsplit(' ',1)
 site_h=e(_sp[0])+'<br>'+e(_sp[1]) if len(S['site'])>8 and len(_sp)==2 else e(S['site'])
 pl=(M or {}).get('placements',[])
-phones=''.join(f'<div class="ph ph{i+1}"><img src="{img(p["img"])}"></div>' for i,p in enumerate([x for x in pl if 'Facebook' in x.get('platform','') or '피드' in x.get('label','')][:2][::-1]))
+_fe=[x for x in pl if 'Facebook' in x.get('platform','') or '피드' in x.get('label','')] or pl
+phones=''.join(f'<div class="ph ph{i+1}"><img src="{img(p["img"])}"></div>' for i,p in enumerate(_fe[:2][::-1]))
 pages=[f'''<section class="pg cv"><div class="l"><div class="k">ONTID · AD REPORT</div><div class="tag"><i></i>{tag}</div>
 <h1>{site_h}</h1><div class="sub">광고 집행 결과 보고서</div><div class="line"></div>
 <div class="per">송출 기간<b>{dot(S['start'])} — {dot(S['base'])}</b></div></div>{phones}
-<div class="meta"><div><span>광고주</span><b>{e(S.get('client'))}님</b></div><div><span>집행 매체</span><b>{e(' · '.join(media))}</b></div><div><span>보고</span><b>{e(S.get('reporter','온티드'))}</b></div></div></section>''']
+<div class="meta">{f"<div><span>광고주</span><b>{e(S['client'])}님</b></div>" if S.get('client') else ''}<div><span>집행 매체</span><b>{e(' · '.join(media))}</b></div><div><span>보고</span><b>{e(S.get('reporter','온티드'))}</b></div></div></section>''']
 boxes=''
 if M: boxes+=f'''<div class="box"><div class="h"><span><i class="dot" style="background:#1877f2"></i>Meta</span><span style="color:#3b4a63">■ {days}일간 송출</span></div>
 <h3>메타 광고</h3><p>Facebook · Instagram {e(M.get('result_label','잠재고객'))} 광고</p><div class="kp"><div class="d"><span>{e(M.get('result_label','잠재고객'))}</span><b>{num(M['results'])}</b><small>건</small></div><div><span>도달</span><b>{num(M['reach'])}</b></div><div><span>노출</span><b>{num(M['impressions'])}</b></div></div></div>'''
