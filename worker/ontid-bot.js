@@ -8,7 +8,7 @@ const STOP = /(메타|meta|광고|성과|결과|숫자|수치|알려\s*줘|알�
 const n = v => Number(v || 0).toLocaleString("ko-KR");
 const md = s => { const m = String(s || "").match(/^\d{4}-(\d{2})-(\d{2})/); return m ? `${+m[1]}/${+m[2]}` : ""; };
 const kstToday = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
-const clean = t => String(t || "").replace(/\*?(다음을 사용하여 보냄|Sent using)\*?[\s\S]*$/, "").trim();
+const clean = t => { let x = String(t || "").normalize("NFC"); const i = x.search(/다음을\s*사용하여|사용하여\s*보냄|Sent\s+using/i); if (i >= 0) x = x.slice(0, i); return x.replace(/[\s*_>]+$/, "").trim(); };
 const norm = s => String(s || "").toLowerCase().replace(/[\s·_\-()[\]]/g, "");
 
 async function verify(req, body, secret) {
