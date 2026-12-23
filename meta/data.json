@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T23:42",
+ "updated_at": "2026-12-24T00:38",
  "note": "금액 항목은 수집하지 않음",
  "campaigns": [
   {
@@ -9,8 +9,8 @@
    "status": "active",
    "start": "2026-07-29",
    "stop": "2026-12-19",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 324,
    "reach": 37204,
@@ -19,12 +19,6 @@
    "clicks": 2942,
    "ctr": 3.41,
    "daily": [
-    {
-     "date": "2026-11-23",
-     "reach": 395,
-     "impressions": 448,
-     "results": 1
-    },
     {
      "date": "2026-11-24",
      "reach": 407,
@@ -240,8 +234,8 @@
    "status": "active",
    "start": "2026-08-14",
    "stop": "2026-09-12",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 19,
    "reach": 4530,
@@ -268,8 +262,8 @@
    "status": "active",
    "start": "2026-08-15",
    "stop": "2026-09-20",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 57,
    "reach": 11460,
@@ -304,8 +298,8 @@
    "status": "active",
    "start": "2026-08-21",
    "stop": "2026-09-21",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 13,
    "reach": 2794,
@@ -332,8 +326,8 @@
    "status": "active",
    "start": "2026-08-21",
    "stop": "2026-09-18",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 16,
    "reach": 3509,
@@ -360,8 +354,8 @@
    "status": "active",
    "start": "2026-09-01",
    "stop": "2026-09-26",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 59,
    "reach": 13731,
@@ -388,8 +382,8 @@
    "status": "active",
    "start": "2026-09-01",
    "stop": "2026-09-14",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 1,
    "reach": 117892,
@@ -416,8 +410,8 @@
    "status": "active",
    "start": "2026-09-02",
    "stop": "2026-09-30",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 11,
    "reach": 2134,
@@ -444,8 +438,8 @@
    "status": "active",
    "start": "2026-09-04",
    "stop": "2026-09-20",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 56,
    "reach": 14326,
@@ -472,8 +466,8 @@
    "status": "active",
    "start": "2026-09-09",
    "stop": "2026-10-05",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 35,
    "reach": 13766,
@@ -500,8 +494,8 @@
    "status": "active",
    "start": "2026-09-09",
    "stop": "2026-10-12",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 62,
    "reach": 19697,
@@ -528,8 +522,8 @@
    "status": "active",
    "start": "2026-09-11",
    "stop": "2026-10-11",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 23,
    "reach": 4943,
@@ -556,8 +550,8 @@
    "status": "active",
    "start": "2026-09-18",
    "stop": "2026-10-13",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 16,
    "reach": 2756,
@@ -584,8 +578,8 @@
    "status": "active",
    "start": "2026-09-21",
    "stop": "2026-10-16",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 31,
    "reach": 4951,
@@ -612,12 +606,12 @@
    "status": "active",
    "start": "2026-09-22",
    "stop": "2027-01-18",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 174,
    "reach": 20186,
-   "impressions": 46451,
+   "impressions": 46458,
    "frequency": 2.3,
    "clicks": 1685,
    "ctr": 3.63,
@@ -702,9 +696,15 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 287,
-     "impressions": 309,
+     "reach": 291,
+     "impressions": 313,
      "results": 3
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 3,
+     "impressions": 3,
+     "results": 0
     }
    ],
    "ads": [
@@ -712,7 +712,7 @@
      "name": "하남 베라시떼 김한나팀장",
      "results": 174,
      "reach": 20186,
-     "impressions": 46451,
+     "impressions": 46458,
      "clicks": 1685,
      "ctr": 3.63
     }
@@ -725,8 +725,8 @@
    "status": "active",
    "start": "2026-09-23",
    "stop": "2026-10-09",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 17,
    "reach": 3969,
@@ -753,8 +753,8 @@
    "status": "active",
    "start": "2026-09-23",
    "stop": "2026-10-02",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 7,
    "reach": 2633,
@@ -781,8 +781,8 @@
    "status": "active",
    "start": "2026-09-29",
    "stop": "2026-10-09",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 13,
    "reach": 5361,
@@ -809,8 +809,8 @@
    "status": "active",
    "start": "2026-10-12",
    "stop": "2026-11-02",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 20,
    "reach": 10482,
@@ -837,8 +837,8 @@
    "status": "active",
    "start": "2026-10-12",
    "stop": "2026-11-11",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 14,
    "reach": 2494,
@@ -865,8 +865,8 @@
    "status": "active",
    "start": "2026-10-15",
    "stop": "2026-11-05",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 21,
    "reach": 17622,
@@ -893,8 +893,8 @@
    "status": "active",
    "start": "2026-10-15",
    "stop": "2026-10-30",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 9,
    "reach": 21364,
@@ -921,8 +921,8 @@
    "status": "active",
    "start": "2026-10-19",
    "stop": "2026-10-27",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 10,
    "reach": 2359,
@@ -949,8 +949,8 @@
    "status": "active",
    "start": "2026-10-20",
    "stop": "2026-10-31",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 6,
    "reach": 3381,
@@ -977,8 +977,8 @@
    "status": "active",
    "start": "2026-10-26",
    "stop": "2026-11-14",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 36,
    "reach": 9338,
@@ -1005,8 +1005,8 @@
    "status": "active",
    "start": "2026-10-28",
    "stop": "2026-11-27",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 28,
    "reach": 15174,
@@ -1015,12 +1015,6 @@
    "clicks": 298,
    "ctr": 1.24,
    "daily": [
-    {
-     "date": "2026-11-23",
-     "reach": 483,
-     "impressions": 531,
-     "results": 1
-    },
     {
      "date": "2026-11-24",
      "reach": 455,
@@ -1064,8 +1058,8 @@
    "status": "active",
    "start": "2026-10-30",
    "stop": "2026-11-15",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 6,
    "reach": 1988,
@@ -1092,8 +1086,8 @@
    "status": "active",
    "start": "2026-10-31",
    "stop": "2026-11-20",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 10,
    "reach": 16653,
@@ -1120,8 +1114,8 @@
    "status": "active",
    "start": "2026-11-02",
    "stop": "2026-11-26",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 14,
    "reach": 19544,
@@ -1130,12 +1124,6 @@
    "clicks": 889,
    "ctr": 2.77,
    "daily": [
-    {
-     "date": "2026-11-23",
-     "reach": 1178,
-     "impressions": 1237,
-     "results": 41
-    },
     {
      "date": "2026-11-24",
      "reach": 1024,
@@ -1173,8 +1161,8 @@
    "status": "active",
    "start": "2026-11-10",
    "stop": "2026-12-10",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 27,
    "reach": 7393,
@@ -1183,12 +1171,6 @@
    "clicks": 226,
    "ctr": 1.63,
    "daily": [
-    {
-     "date": "2026-11-23",
-     "reach": 344,
-     "impressions": 388,
-     "results": 1
-    },
     {
      "date": "2026-11-24",
      "reach": 360,
@@ -1310,8 +1292,8 @@
    "status": "active",
    "start": "2026-11-12",
    "stop": "2026-11-25",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 43,
    "reach": 13682,
@@ -1320,12 +1302,6 @@
    "clicks": 414,
    "ctr": 1.89,
    "daily": [
-    {
-     "date": "2026-11-23",
-     "reach": 979,
-     "impressions": 1120,
-     "results": 1
-    },
     {
      "date": "2026-11-24",
      "reach": 779,
@@ -1357,8 +1333,8 @@
    "status": "active",
    "start": "2026-11-16",
    "stop": "2026-11-22",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 10,
    "reach": 5605,
@@ -1385,22 +1361,16 @@
    "status": "active",
    "start": "2026-11-18",
    "stop": "2026-12-31",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 54,
-   "reach": 32719,
-   "impressions": 51718,
+   "reach": 32740,
+   "impressions": 51739,
    "frequency": 1.58,
    "clicks": 1521,
    "ctr": 2.94,
    "daily": [
-    {
-     "date": "2026-11-23",
-     "reach": 4331,
-     "impressions": 5087,
-     "results": 4
-    },
     {
      "date": "2026-11-24",
      "reach": 3583,
@@ -1505,17 +1475,23 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 407,
-     "impressions": 514,
+     "reach": 422,
+     "impressions": 526,
      "results": 1
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 5,
+     "impressions": 9,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "부천 두산위브 더 제니스",
      "results": 54,
-     "reach": 32719,
-     "impressions": 51718,
+     "reach": 32740,
+     "impressions": 51739,
      "clicks": 1521,
      "ctr": 2.94
     }
@@ -1528,8 +1504,8 @@
    "status": "active",
    "start": "2026-11-25",
    "stop": "2026-12-12",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 53,
    "reach": 15113,
@@ -1665,12 +1641,12 @@
    "status": "active",
    "start": "2026-11-27",
    "stop": "2026-12-27",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 50,
-   "reach": 9376,
-   "impressions": 14815,
+   "reach": 9382,
+   "impressions": 14821,
    "frequency": 1.58,
    "clicks": 412,
    "ctr": 2.78,
@@ -1833,17 +1809,23 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 152,
-     "impressions": 165,
+     "reach": 155,
+     "impressions": 166,
      "results": 1
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 5,
+     "impressions": 5,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "양주옥적중앙역디에트르 조미순팀장",
      "results": 50,
-     "reach": 9376,
-     "impressions": 14815,
+     "reach": 9382,
+     "impressions": 14821,
      "clicks": 412,
      "ctr": 2.78
     }
@@ -1856,12 +1838,12 @@
    "status": "active",
    "start": "2026-11-27",
    "stop": "2026-12-31",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 34,
    "reach": 4941,
-   "impressions": 9838,
+   "impressions": 9846,
    "frequency": 1.99,
    "clicks": 208,
    "ctr": 2.11,
@@ -2027,6 +2009,12 @@
      "reach": 95,
      "impressions": 101,
      "results": 0
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 7,
+     "impressions": 8,
+     "results": 0
     }
    ],
    "ads": [
@@ -2034,7 +2022,7 @@
      "name": "음성자이센트럴시티 박종숙",
      "results": 34,
      "reach": 4941,
-     "impressions": 9838,
+     "impressions": 9846,
      "clicks": 208,
      "ctr": 2.11
     }
@@ -2047,14 +2035,14 @@
    "status": "active",
    "start": "2026-11-27",
    "stop": "2026-12-31",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 15,
-   "reach": 23495,
-   "impressions": 34884,
-   "frequency": 1.48,
-   "clicks": 1192,
+   "reach": 23501,
+   "impressions": 34911,
+   "frequency": 1.49,
+   "clicks": 1193,
    "ctr": 3.42,
    "daily": [
     {
@@ -2215,18 +2203,24 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 849,
-     "impressions": 911,
-     "results": 22
+     "reach": 861,
+     "impressions": 919,
+     "results": 23
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 14,
+     "impressions": 19,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "음성자이센트럴시티 박영숙",
      "results": 15,
-     "reach": 23495,
-     "impressions": 34884,
-     "clicks": 1192,
+     "reach": 23501,
+     "impressions": 34911,
+     "clicks": 1193,
      "ctr": 3.42
     }
    ]
@@ -2238,15 +2232,15 @@
    "status": "active",
    "start": "2026-11-29",
    "stop": "2026-12-31",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 13,
-   "reach": 15569,
-   "impressions": 25604,
-   "frequency": 1.64,
+   "reach": 15583,
+   "impressions": 25640,
+   "frequency": 1.65,
    "clicks": 811,
-   "ctr": 3.17,
+   "ctr": 3.16,
    "daily": [
     {
      "date": "2026-11-29",
@@ -2394,18 +2388,24 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 678,
-     "impressions": 782,
+     "reach": 700,
+     "impressions": 797,
      "results": 3
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 15,
+     "impressions": 21,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "음성자이센트럴시티 최효원",
      "results": 13,
-     "reach": 15569,
-     "impressions": 25604,
-     "clicks": 808,
+     "reach": 15583,
+     "impressions": 25640,
+     "clicks": 811,
      "ctr": 3.16
     }
    ]
@@ -2417,15 +2417,15 @@
    "status": "active",
    "start": "2026-11-30",
    "stop": "2026-12-25",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 45,
-   "reach": 46939,
-   "impressions": 113903,
-   "frequency": 2.43,
-   "clicks": 5121,
-   "ctr": 4.5,
+   "reach": 47133,
+   "impressions": 114153,
+   "frequency": 2.42,
+   "clicks": 5131,
+   "ctr": 4.49,
    "daily": [
     {
      "date": "2026-11-30",
@@ -2567,19 +2567,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 4296,
-     "impressions": 4914,
+     "reach": 4458,
+     "impressions": 5021,
      "results": 1
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 96,
+     "impressions": 143,
+     "results": 5
     }
    ],
    "ads": [
     {
      "name": "청라아크원 김송수",
      "results": 45,
-     "reach": 46939,
-     "impressions": 113903,
-     "clicks": 5121,
-     "ctr": 4.5
+     "reach": 47133,
+     "impressions": 114153,
+     "clicks": 5131,
+     "ctr": 4.49
     }
    ]
   },
@@ -2590,14 +2596,14 @@
    "status": "active",
    "start": "2026-11-30",
    "stop": "2026-12-25",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 39,
-   "reach": 39138,
-   "impressions": 90220,
+   "reach": 39201,
+   "impressions": 90457,
    "frequency": 2.31,
-   "clicks": 3768,
+   "clicks": 3779,
    "ctr": 4.18,
    "daily": [
     {
@@ -2740,18 +2746,24 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 3484,
-     "impressions": 4081,
+     "reach": 3582,
+     "impressions": 4184,
      "results": 1
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 79,
+     "impressions": 134,
+     "results": 3
     }
    ],
    "ads": [
     {
      "name": "청라아크원 김재근",
      "results": 39,
-     "reach": 39138,
-     "impressions": 90220,
-     "clicks": 3768,
+     "reach": 39201,
+     "impressions": 90457,
+     "clicks": 3779,
      "ctr": 4.18
     }
    ]
@@ -2763,15 +2775,15 @@
    "status": "active",
    "start": "2026-12-03",
    "stop": "2026-12-27",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 38,
-   "reach": 10315,
-   "impressions": 16611,
+   "reach": 10316,
+   "impressions": 16634,
    "frequency": 1.61,
    "clicks": 410,
-   "ctr": 2.47,
+   "ctr": 2.46,
    "daily": [
     {
      "date": "2026-12-03",
@@ -2895,17 +2907,23 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 280,
-     "impressions": 315,
+     "reach": 286,
+     "impressions": 319,
      "results": 2
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 16,
+     "impressions": 19,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "한소희2_소재A",
      "results": 38,
-     "reach": 9653,
-     "impressions": 15566,
+     "reach": 9654,
+     "impressions": 15589,
      "clicks": 383,
      "ctr": 2.46
     },
@@ -2934,15 +2952,15 @@
    "status": "active",
    "start": "2026-12-04",
    "stop": "2026-12-27",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 11,
-   "reach": 15227,
-   "impressions": 19583,
-   "frequency": 1.29,
-   "clicks": 541,
-   "ctr": 2.76,
+   "reach": 15369,
+   "impressions": 19745,
+   "frequency": 1.28,
+   "clicks": 548,
+   "ctr": 2.78,
    "daily": [
     {
      "date": "2026-12-04",
@@ -3048,8 +3066,14 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 3535,
-     "impressions": 4054,
+     "reach": 3630,
+     "impressions": 4137,
+     "results": 1
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 64,
+     "impressions": 79,
      "results": 1
     }
    ],
@@ -3057,10 +3081,10 @@
     {
      "name": "향남롯데캐슬 박덕숙",
      "results": 11,
-     "reach": 15227,
-     "impressions": 19583,
-     "clicks": 541,
-     "ctr": 2.76
+     "reach": 15369,
+     "impressions": 19745,
+     "clicks": 548,
+     "ctr": 2.78
     }
    ]
   },
@@ -3071,14 +3095,14 @@
    "status": "active",
    "start": "2026-12-10",
    "stop": "2026-12-25",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 15,
-   "reach": 9654,
-   "impressions": 13827,
-   "frequency": 1.43,
-   "clicks": 326,
+   "reach": 9699,
+   "impressions": 13922,
+   "frequency": 1.44,
+   "clicks": 328,
    "ctr": 2.36,
    "daily": [
     {
@@ -3161,19 +3185,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 1312,
-     "impressions": 1505,
+     "reach": 1360,
+     "impressions": 1541,
      "results": 2
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 50,
+     "impressions": 59,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "GD메트로타워 이상돈",
      "results": 9,
-     "reach": 6703,
-     "impressions": 9553,
-     "clicks": 247,
-     "ctr": 2.59
+     "reach": 6786,
+     "impressions": 9648,
+     "clicks": 249,
+     "ctr": 2.58
     },
     {
      "name": "GD메트로타워 이상돈",
@@ -3192,15 +3222,15 @@
    "status": "active",
    "start": "2026-12-10",
    "stop": "2026-12-31",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 17,
-   "reach": 3867,
-   "impressions": 6861,
-   "frequency": 1.77,
+   "reach": 3872,
+   "impressions": 6885,
+   "frequency": 1.78,
    "clicks": 129,
-   "ctr": 1.88,
+   "ctr": 1.87,
    "daily": [
     {
      "date": "2026-12-10",
@@ -3282,19 +3312,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 307,
-     "impressions": 356,
+     "reach": 316,
+     "impressions": 364,
      "results": 2
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 8,
+     "impressions": 16,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "새 잠재 고객 광고",
      "results": 17,
-     "reach": 3867,
-     "impressions": 6861,
+     "reach": 3872,
+     "impressions": 6885,
      "clicks": 129,
-     "ctr": 1.88
+     "ctr": 1.87
     }
    ]
   },
@@ -3305,15 +3341,15 @@
    "status": "active",
    "start": "2026-12-11",
    "stop": "2027-01-10",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 14,
-   "reach": 13783,
-   "impressions": 19274,
+   "reach": 13852,
+   "impressions": 19345,
    "frequency": 1.4,
-   "clicks": 588,
-   "ctr": 3.05,
+   "clicks": 589,
+   "ctr": 3.04,
    "daily": [
     {
      "date": "2026-12-11",
@@ -3389,19 +3425,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 1664,
-     "impressions": 1841,
+     "reach": 1688,
+     "impressions": 1870,
      "results": 62
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 34,
+     "impressions": 42,
+     "results": 1
     }
    ],
    "ads": [
     {
      "name": "마석역더리브센트럴 오승현",
      "results": 14,
-     "reach": 13772,
-     "impressions": 19274,
-     "clicks": 588,
-     "ctr": 3.05
+     "reach": 13852,
+     "impressions": 19345,
+     "clicks": 589,
+     "ctr": 3.04
     }
    ]
   },
@@ -3412,14 +3454,14 @@
    "status": "active",
    "start": "2026-12-11",
    "stop": "2026-12-26",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 11,
-   "reach": 11983,
-   "impressions": 16182,
+   "reach": 12014,
+   "impressions": 16244,
    "frequency": 1.35,
-   "clicks": 483,
+   "clicks": 484,
    "ctr": 2.98,
    "daily": [
     {
@@ -3496,18 +3538,24 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 1331,
-     "impressions": 1417,
+     "reach": 1362,
+     "impressions": 1450,
      "results": 1
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 26,
+     "impressions": 29,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "제일풍경채 광주 포에듀 김정은",
      "results": 11,
-     "reach": 11983,
-     "impressions": 16182,
-     "clicks": 483,
+     "reach": 12014,
+     "impressions": 16244,
+     "clicks": 484,
      "ctr": 2.98
     }
    ]
@@ -3519,15 +3567,15 @@
    "status": "active",
    "start": "2026-12-13",
    "stop": "2027-01-15",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 6,
-   "reach": 6623,
-   "impressions": 8854,
-   "frequency": 1.34,
+   "reach": 6688,
+   "impressions": 8906,
+   "frequency": 1.33,
    "clicks": 170,
-   "ctr": 1.92,
+   "ctr": 1.91,
    "daily": [
     {
      "date": "2026-12-15",
@@ -3579,19 +3627,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 706,
-     "impressions": 768,
+     "reach": 741,
+     "impressions": 792,
      "results": 1
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 20,
+     "impressions": 28,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "경기광주 제일풍경채 조미순",
      "results": 6,
-     "reach": 6623,
-     "impressions": 8854,
+     "reach": 6696,
+     "impressions": 8906,
      "clicks": 170,
-     "ctr": 1.92
+     "ctr": 1.91
     }
    ]
   },
@@ -3602,14 +3656,14 @@
    "status": "active",
    "start": "2026-12-15",
    "stop": "2026-12-28",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 5,
-   "reach": 7064,
-   "impressions": 10440,
+   "reach": 7076,
+   "impressions": 10476,
    "frequency": 1.48,
-   "clicks": 224,
+   "clicks": 225,
    "ctr": 2.15,
    "daily": [
     {
@@ -3662,19 +3716,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 366,
-     "impressions": 422,
+     "reach": 367,
+     "impressions": 423,
      "results": 12
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 20,
+     "impressions": 35,
+     "results": 1
     }
    ],
    "ads": [
     {
      "name": "양주옥정디에트르2 윤정빈",
      "results": 5,
-     "reach": 7064,
-     "impressions": 10440,
+     "reach": 7086,
+     "impressions": 10476,
      "clicks": 224,
-     "ctr": 2.15
+     "ctr": 2.14
     }
    ]
   },
@@ -3685,15 +3745,15 @@
    "status": "active",
    "start": "2026-12-16",
    "stop": "2026-12-26",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 10,
-   "reach": 14577,
-   "impressions": 21996,
+   "reach": 14617,
+   "impressions": 22090,
    "frequency": 1.51,
-   "clicks": 416,
-   "ctr": 1.89,
+   "clicks": 419,
+   "ctr": 1.9,
    "daily": [
     {
      "date": "2026-12-16",
@@ -3739,19 +3799,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 1693,
-     "impressions": 1972,
+     "reach": 1779,
+     "impressions": 2022,
      "results": 2
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 32,
+     "impressions": 44,
+     "results": 1
     }
    ],
    "ads": [
     {
      "name": "경기광주 제일풍경채 김태석 2",
      "results": 10,
-     "reach": 14577,
-     "impressions": 21996,
-     "clicks": 416,
-     "ctr": 1.89
+     "reach": 14617,
+     "impressions": 22090,
+     "clicks": 419,
+     "ctr": 1.9
     }
    ]
   },
@@ -3762,15 +3828,15 @@
    "status": "active",
    "start": "2026-12-16",
    "stop": "2027-01-16",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 1,
-   "reach": 2014,
-   "impressions": 2664,
+   "reach": 2035,
+   "impressions": 2682,
    "frequency": 1.32,
-   "clicks": 51,
-   "ctr": 1.91,
+   "clicks": 52,
+   "ctr": 1.94,
    "daily": [
     {
      "date": "2026-12-16",
@@ -3816,19 +3882,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 385,
-     "impressions": 426,
-     "results": 4
+     "reach": 406,
+     "impressions": 436,
+     "results": 5
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 4,
+     "impressions": 8,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "첨단3지구 제일풍경채 사이드 김태영",
      "results": 1,
-     "reach": 2018,
-     "impressions": 2664,
-     "clicks": 51,
-     "ctr": 1.91
+     "reach": 2035,
+     "impressions": 2682,
+     "clicks": 52,
+     "ctr": 1.94
     }
    ]
   },
@@ -3839,15 +3911,15 @@
    "status": "active",
    "start": "2026-12-18",
    "stop": "2027-01-17",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
-   "results": 2,
-   "reach": 8735,
-   "impressions": 12483,
+   "results": 3,
+   "reach": 8776,
+   "impressions": 12563,
    "frequency": 1.43,
-   "clicks": 402,
-   "ctr": 3.22,
+   "clicks": 407,
+   "ctr": 3.24,
    "daily": [
     {
      "date": "2026-12-19",
@@ -3875,19 +3947,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 2501,
-     "impressions": 3015,
-     "results": 108
+     "reach": 2555,
+     "impressions": 3061,
+     "results": 1
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 25,
+     "impressions": 34,
+     "results": 2
     }
    ],
    "ads": [
     {
      "name": "펜타힐즈 하은수실장",
-     "results": 2,
-     "reach": 8735,
-     "impressions": 12483,
-     "clicks": 402,
-     "ctr": 3.22
+     "results": 3,
+     "reach": 8776,
+     "impressions": 12563,
+     "clicks": 407,
+     "ctr": 3.24
     }
    ]
   },
@@ -3898,15 +3976,15 @@
    "status": "active",
    "start": "2026-12-20",
    "stop": "2026-12-31",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 2,
-   "reach": 996,
-   "impressions": 1545,
+   "reach": 1003,
+   "impressions": 1555,
    "frequency": 1.55,
    "clicks": 22,
-   "ctr": 1.42,
+   "ctr": 1.41,
    "daily": [
     {
      "date": "2026-12-20",
@@ -3928,19 +4006,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 258,
-     "impressions": 321,
+     "reach": 263,
+     "impressions": 326,
      "results": 6
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 5,
+     "impressions": 5,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "청라아크원 임수정 2",
      "results": 2,
-     "reach": 996,
-     "impressions": 1545,
+     "reach": 1003,
+     "impressions": 1555,
      "clicks": 22,
-     "ctr": 1.42
+     "ctr": 1.41
     }
    ]
   },
@@ -3951,15 +4035,15 @@
    "status": "active",
    "start": "2026-12-21",
    "stop": "2027-01-17",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 2,
-   "reach": 760,
-   "impressions": 1027,
-   "frequency": 1.35,
+   "reach": 786,
+   "impressions": 1050,
+   "frequency": 1.34,
    "clicks": 14,
-   "ctr": 1.36,
+   "ctr": 1.33,
    "daily": [
     {
      "date": "2026-12-21",
@@ -3975,19 +4059,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 356,
-     "impressions": 408,
+     "reach": 377,
+     "impressions": 425,
      "results": 1
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 6,
+     "impressions": 6,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "가야역 롯데캐슬 스카이엘 임정서 부장",
      "results": 2,
-     "reach": 760,
-     "impressions": 1027,
+     "reach": 785,
+     "impressions": 1050,
      "clicks": 14,
-     "ctr": 1.36
+     "ctr": 1.33
     }
    ]
   },
@@ -3998,15 +4088,15 @@
    "status": "active",
    "start": "2026-12-21",
    "stop": "2027-01-14",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 3,
-   "reach": 4482,
-   "impressions": 5487,
-   "frequency": 1.22,
-   "clicks": 135,
-   "ctr": 2.46,
+   "reach": 4561,
+   "impressions": 5611,
+   "frequency": 1.23,
+   "clicks": 139,
+   "ctr": 2.48,
    "daily": [
     {
      "date": "2026-12-21",
@@ -4022,19 +4112,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 2535,
-     "impressions": 2872,
-     "results": 72
+     "reach": 2626,
+     "impressions": 2944,
+     "results": 74
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 39,
+     "impressions": 52,
+     "results": 2
     }
    ],
    "ads": [
     {
      "name": "검단 엘리프 포레듀 유영대 팀장 2",
      "results": 3,
-     "reach": 4482,
-     "impressions": 5487,
-     "clicks": 135,
-     "ctr": 2.46
+     "reach": 4557,
+     "impressions": 5611,
+     "clicks": 139,
+     "ctr": 2.48
     }
    ]
   },
@@ -4045,15 +4141,15 @@
    "status": "active",
    "start": "2026-12-22",
    "stop": "2027-01-21",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 4,
-   "reach": 2847,
-   "impressions": 3301,
-   "frequency": 1.16,
-   "clicks": 111,
-   "ctr": 3.36,
+   "reach": 3023,
+   "impressions": 3462,
+   "frequency": 1.15,
+   "clicks": 115,
+   "ctr": 3.32,
    "daily": [
     {
      "date": "2026-12-22",
@@ -4063,19 +4159,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 1975,
-     "impressions": 2118,
+     "reach": 2087,
+     "impressions": 2201,
      "results": 2
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 72,
+     "impressions": 78,
+     "results": 1
     }
    ],
    "ads": [
     {
      "name": "송도대광로제비앙모아엘가 김현건 2",
      "results": 4,
-     "reach": 2847,
-     "impressions": 3301,
-     "clicks": 111,
-     "ctr": 3.36
+     "reach": 3010,
+     "impressions": 3462,
+     "clicks": 115,
+     "ctr": 3.32
     }
    ]
   },
@@ -4086,15 +4188,15 @@
    "status": "active",
    "start": "2026-12-22",
    "stop": "2027-01-04",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 14,
-   "reach": 1392,
-   "impressions": 1793,
-   "frequency": 1.29,
+   "reach": 1422,
+   "impressions": 1822,
+   "frequency": 1.28,
    "clicks": 14,
-   "ctr": 0.78,
+   "ctr": 0.77,
    "daily": [
     {
      "date": "2026-12-22",
@@ -4104,19 +4206,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 847,
-     "impressions": 1079,
+     "reach": 872,
+     "impressions": 1097,
      "results": 10
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 10,
+     "impressions": 11,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "김별과장 챔피언스-최권호 대표",
      "results": 14,
-     "reach": 1392,
-     "impressions": 1793,
+     "reach": 1422,
+     "impressions": 1822,
      "clicks": 14,
-     "ctr": 0.78
+     "ctr": 0.77
     }
    ]
   },
@@ -4127,15 +4235,15 @@
    "status": "active",
    "start": "2026-12-22",
    "stop": "2027-01-11",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 1,
-   "reach": 814,
-   "impressions": 967,
+   "reach": 834,
+   "impressions": 993,
    "frequency": 1.19,
-   "clicks": 9,
-   "ctr": 0.93,
+   "clicks": 10,
+   "ctr": 1.01,
    "daily": [
     {
      "date": "2026-12-22",
@@ -4145,19 +4253,25 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 393,
-     "impressions": 461,
-     "results": 5
+     "reach": 413,
+     "impressions": 485,
+     "results": 6
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 2,
+     "impressions": 2,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "산곡역 자이 힐스테이트 허수경 팀장님",
      "results": 1,
-     "reach": 814,
-     "impressions": 967,
-     "clicks": 9,
-     "ctr": 0.93
+     "reach": 834,
+     "impressions": 993,
+     "clicks": 10,
+     "ctr": 1.01
     }
    ]
   },
@@ -4168,15 +4282,15 @@
    "status": "active",
    "start": "2026-12-22",
    "stop": "2027-01-21",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 1,
-   "reach": 2382,
-   "impressions": 2646,
-   "frequency": 1.11,
-   "clicks": 69,
-   "ctr": 2.61,
+   "reach": 2499,
+   "impressions": 2750,
+   "frequency": 1.1,
+   "clicks": 71,
+   "ctr": 2.58,
    "daily": [
     {
      "date": "2026-12-22",
@@ -4186,8 +4300,14 @@
     },
     {
      "date": "2026-12-23",
-     "reach": 1818,
-     "impressions": 1948,
+     "reach": 1909,
+     "impressions": 2013,
+     "results": 1
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 25,
+     "impressions": 39,
      "results": 1
     }
    ],
@@ -4195,10 +4315,10 @@
     {
      "name": "송도 대광로제비앙 김현건 기존영상 2",
      "results": 1,
-     "reach": 2382,
-     "impressions": 2646,
-     "clicks": 69,
-     "ctr": 2.61
+     "reach": 2499,
+     "impressions": 2750,
+     "clicks": 71,
+     "ctr": 2.58
     }
    ]
   },
@@ -4209,15 +4329,15 @@
    "status": "active",
    "start": "2026-12-22",
    "stop": "2027-01-17",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 1,
-   "reach": 242,
-   "impressions": 321,
+   "reach": 245,
+   "impressions": 325,
    "frequency": 1.33,
    "clicks": 19,
-   "ctr": 5.92,
+   "ctr": 5.85,
    "daily": [
     {
      "date": "2026-12-22",
@@ -4230,16 +4350,22 @@
      "reach": 159,
      "impressions": 210,
      "results": 1
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 3,
+     "impressions": 4,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "권호 자사광고",
      "results": 1,
-     "reach": 242,
-     "impressions": 321,
+     "reach": 245,
+     "impressions": 325,
      "clicks": 19,
-     "ctr": 5.92
+     "ctr": 5.85
     }
    ]
   },
@@ -4250,31 +4376,37 @@
    "status": "active",
    "start": "2026-12-23",
    "stop": "2027-01-10",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 2,
-   "reach": 252,
-   "impressions": 281,
-   "frequency": 1.12,
-   "clicks": 3,
-   "ctr": 1.07,
+   "reach": 285,
+   "impressions": 308,
+   "frequency": 1.08,
+   "clicks": 4,
+   "ctr": 1.3,
    "daily": [
     {
      "date": "2026-12-23",
-     "reach": 252,
-     "impressions": 281,
+     "reach": 272,
+     "impressions": 292,
      "results": 2
+    },
+    {
+     "date": "2026-12-24",
+     "reach": 13,
+     "impressions": 16,
+     "results": 0
     }
    ],
    "ads": [
     {
      "name": "동탄 아크메르",
      "results": 2,
-     "reach": 255,
-     "impressions": 281,
-     "clicks": 3,
-     "ctr": 1.07
+     "reach": 285,
+     "impressions": 308,
+     "clicks": 4,
+     "ctr": 1.3
     }
    ]
   },
@@ -4285,8 +4417,8 @@
    "status": "paused",
    "start": "2026-06-18",
    "stop": "2026-07-30",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 5,
    "reach": 1586,
@@ -4313,8 +4445,8 @@
    "status": "paused",
    "start": "2026-07-08",
    "stop": "2026-08-07",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 13,
    "reach": 1630,
@@ -4341,8 +4473,8 @@
    "status": "paused",
    "start": "2026-07-30",
    "stop": "2026-08-08",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 78,
    "reach": 4368,
@@ -4369,8 +4501,8 @@
    "status": "paused",
    "start": "2026-08-01",
    "stop": "2026-09-01",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 3,
    "reach": 2225,
@@ -4397,8 +4529,8 @@
    "status": "paused",
    "start": "2026-08-03",
    "stop": "2026-09-01",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 82,
    "reach": 17296,
@@ -4425,8 +4557,8 @@
    "status": "paused",
    "start": "2026-08-05",
    "stop": "2026-08-11",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 5,
    "reach": 1495,
@@ -4453,8 +4585,8 @@
    "status": "paused",
    "start": "2026-08-12",
    "stop": "2026-09-12",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 1,
    "reach": 1324,
@@ -4481,8 +4613,8 @@
    "status": "paused",
    "start": "2026-08-14",
    "stop": "2026-08-21",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 2,
    "reach": 1944,
@@ -4509,8 +4641,8 @@
    "status": "paused",
    "start": "2026-08-14",
    "stop": "2026-09-14",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 1,
    "reach": 27,
@@ -4537,8 +4669,8 @@
    "status": "paused",
    "start": "2026-08-14",
    "stop": "2026-09-14",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 1,
    "reach": 762,
@@ -4565,8 +4697,8 @@
    "status": "paused",
    "start": "2026-08-15",
    "stop": "2026-08-21",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 26,
    "reach": 16306,
@@ -4593,8 +4725,8 @@
    "status": "paused",
    "start": "2026-08-18",
    "stop": "2026-08-23",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 510,
    "reach": 24326,
@@ -4621,8 +4753,8 @@
    "status": "paused",
    "start": "2026-08-28",
    "stop": "2026-09-28",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 20,
    "reach": 9951,
@@ -4649,8 +4781,8 @@
    "status": "paused",
    "start": "2026-08-28",
    "stop": "2026-09-28",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 12,
    "reach": 3843,
@@ -4675,10 +4807,10 @@
    "account": "온티드",
    "name": "양주 옥정 라피네트 캠페인 1번",
    "status": "",
-   "start": "2026-07-26",
+   "start": "2026-07-27",
    "stop": "",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 6,
    "reach": 699,
@@ -4703,10 +4835,10 @@
    "account": "온티드",
    "name": "양주 옥정 라피네트 2",
    "status": "",
-   "start": "2026-07-26",
+   "start": "2026-07-27",
    "stop": "",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 43,
    "reach": 1751,
@@ -4731,10 +4863,10 @@
    "account": "온티드",
    "name": "하남 베라시떼",
    "status": "",
-   "start": "2026-07-26",
+   "start": "2026-07-27",
    "stop": "",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 83,
    "reach": 12386,
@@ -4759,10 +4891,10 @@
    "account": "온티드",
    "name": "설악 디엘본 인지도",
    "status": "",
-   "start": "2026-07-26",
+   "start": "2026-07-27",
    "stop": "",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 12,
    "reach": 25245,
@@ -4789,8 +4921,8 @@
    "status": "paused",
    "start": "2026-09-02",
    "stop": "2026-11-10",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 23,
    "reach": 5658,
@@ -4817,8 +4949,8 @@
    "status": "paused",
    "start": "2026-09-02",
    "stop": "2026-11-10",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 15,
    "reach": 10616,
@@ -4845,8 +4977,8 @@
    "status": "paused",
    "start": "2026-09-02",
    "stop": "2026-09-28",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 1,
    "reach": 607,
@@ -4873,8 +5005,8 @@
    "status": "paused",
    "start": "2026-09-13",
    "stop": "2026-09-19",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 10,
    "reach": 3890,
@@ -4899,10 +5031,10 @@
    "account": "온티드",
    "name": "수원 아너스빌 타임원 박새록팀장 재송출2",
    "status": "",
-   "start": "2026-07-26",
+   "start": "2026-07-27",
    "stop": "",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 12,
    "reach": 469,
@@ -4929,8 +5061,8 @@
    "status": "paused",
    "start": "2026-09-18",
    "stop": "2026-10-02",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 2,
    "reach": 2015,
@@ -4957,8 +5089,8 @@
    "status": "paused",
    "start": "2026-09-21",
    "stop": "2026-10-16",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 1,
    "reach": 811,
@@ -4985,8 +5117,8 @@
    "status": "paused",
    "start": "2026-09-23",
    "stop": "2026-10-12",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 20,
    "reach": 3721,
@@ -5013,8 +5145,8 @@
    "status": "paused",
    "start": "2026-09-26",
    "stop": "2026-10-25",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 8,
    "reach": 3318,
@@ -5041,8 +5173,8 @@
    "status": "paused",
    "start": "2026-09-27",
    "stop": "2026-10-11",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 2,
    "reach": 2989,
@@ -5069,8 +5201,8 @@
    "status": "paused",
    "start": "2026-10-04",
    "stop": "2026-10-24",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 11,
    "reach": 18864,
@@ -5097,8 +5229,8 @@
    "status": "paused",
    "start": "2026-10-08",
    "stop": "2026-10-15",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 1,
    "reach": 158,
@@ -5125,8 +5257,8 @@
    "status": "paused",
    "start": "2026-10-12",
    "stop": "2026-10-27",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 12,
    "reach": 3231,
@@ -5153,8 +5285,8 @@
    "status": "paused",
    "start": "2026-10-12",
    "stop": "2026-11-06",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 24,
    "reach": 12927,
@@ -5181,8 +5313,8 @@
    "status": "paused",
    "start": "2026-10-15",
    "stop": "2026-12-05",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 47,
    "reach": 1309,
@@ -5209,8 +5341,8 @@
    "status": "paused",
    "start": "2026-10-19",
    "stop": "2026-11-19",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 1,
    "reach": 1887,
@@ -5237,8 +5369,8 @@
    "status": "paused",
    "start": "2026-10-20",
    "stop": "2026-11-10",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 25,
    "reach": 5869,
@@ -5265,8 +5397,8 @@
    "status": "paused",
    "start": "2026-10-20",
    "stop": "2026-10-30",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 28,
    "reach": 847,
@@ -5293,8 +5425,8 @@
    "status": "paused",
    "start": "2026-10-23",
    "stop": "2026-11-15",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 32,
    "reach": 1702,
@@ -5321,8 +5453,8 @@
    "status": "paused",
    "start": "2026-10-27",
    "stop": "2026-11-26",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 4,
    "reach": 2647,
@@ -5349,8 +5481,8 @@
    "status": "paused",
    "start": "2026-10-29",
    "stop": "2026-11-29",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 74,
    "reach": 335,
@@ -5377,8 +5509,8 @@
    "status": "paused",
    "start": "2026-10-30",
    "stop": "2026-11-14",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 31,
    "reach": 2849,
@@ -5405,8 +5537,8 @@
    "status": "paused",
    "start": "2026-10-30",
    "stop": "2026-11-14",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 2,
    "reach": 6254,
@@ -5433,8 +5565,8 @@
    "status": "paused",
    "start": "2026-11-02",
    "stop": "2026-11-26",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 94,
    "reach": 4121,
@@ -5461,8 +5593,8 @@
    "status": "paused",
    "start": "2026-11-09",
    "stop": "2026-12-09",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 16,
    "reach": 7355,
@@ -5471,12 +5603,6 @@
    "clicks": 277,
    "ctr": 2.66,
    "daily": [
-    {
-     "date": "2026-11-23",
-     "reach": 378,
-     "impressions": 417,
-     "results": 1
-    },
     {
      "date": "2026-11-24",
      "reach": 328,
@@ -5502,8 +5628,8 @@
    "status": "paused",
    "start": "2026-11-20",
    "stop": "2026-12-15",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 84,
    "reach": 11545,
@@ -5512,12 +5638,6 @@
    "clicks": 708,
    "ctr": 3.38,
    "daily": [
-    {
-     "date": "2026-11-23",
-     "reach": 1169,
-     "impressions": 1459,
-     "results": 7
-    },
     {
      "date": "2026-11-24",
      "reach": 2000,
@@ -5597,8 +5717,8 @@
    "status": "paused",
    "start": "2026-11-24",
    "stop": "2026-12-31",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 1,
    "reach": 8689,
@@ -5672,10 +5792,10 @@
    "account": "온티드",
    "name": "옥정중앙역디에트르 한소희팀장",
    "status": "",
-   "start": "2026-07-26",
+   "start": "2026-07-27",
    "stop": "",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 4,
    "reach": 1260,
@@ -5739,8 +5859,8 @@
    "status": "paused",
    "start": "2026-11-27",
    "stop": "2026-12-22",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 11,
    "reach": 3179,
@@ -5810,8 +5930,8 @@
    "status": "paused",
    "start": "2026-11-27",
    "stop": "2026-12-12",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 9,
    "reach": 10525,
@@ -5897,10 +6017,10 @@
    "account": "온티드",
    "name": "양주옥정디에트르 한소희2",
    "status": "",
-   "start": "2026-07-26",
+   "start": "2026-07-27",
    "stop": "",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 4,
    "reach": 1203,
@@ -5940,8 +6060,8 @@
    "status": "paused",
    "start": "2026-12-04",
    "stop": "2026-12-18",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 5,
    "reach": 4029,
@@ -6023,8 +6143,8 @@
    "status": "paused",
    "start": "2026-12-06",
    "stop": "2026-12-31",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 25,
    "reach": 37524,
@@ -6158,8 +6278,8 @@
    "status": "paused",
    "start": "2026-12-08",
    "stop": "2027-01-07",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 9,
    "reach": 6373,
@@ -6247,8 +6367,8 @@
    "status": "paused",
    "start": "2026-12-08",
    "stop": "2027-01-22",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 4,
    "reach": 3268,
@@ -6348,8 +6468,8 @@
    "status": "paused",
    "start": "2026-12-08",
    "stop": "2026-12-24",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 6,
    "reach": 3364,
@@ -6419,8 +6539,8 @@
    "status": "paused",
    "start": "2026-12-11",
    "stop": "2026-12-25",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 8,
    "reach": 4213,
@@ -6520,8 +6640,8 @@
    "status": "paused",
    "start": "2026-12-11",
    "stop": "2026-12-25",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 11,
    "reach": 3961,
@@ -6621,8 +6741,8 @@
    "status": "paused",
    "start": "2026-12-12",
    "stop": "2027-01-12",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "링크 클릭",
    "results": 2,
    "reach": 424,
@@ -6668,8 +6788,8 @@
    "status": "paused",
    "start": "2026-12-19",
    "stop": "2027-01-17",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 3,
    "reach": 387,
@@ -6721,8 +6841,8 @@
    "status": "paused",
    "start": "2026-12-19",
    "stop": "2027-01-18",
-   "first_day": "2026-07-26",
-   "last_day": "2026-12-23",
+   "first_day": "2026-07-27",
+   "last_day": "2026-12-24",
    "result_label": "잠재고객",
    "results": 1,
    "reach": 4027,
