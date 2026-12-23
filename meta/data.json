@@ -1,0 +1,6736 @@
+{
+ "updated_at": "2026-12-23T11:41",
+ "note": "금액 항목은 수집하지 않음",
+ "campaigns": [
+  {
+   "id": "120251134039600520",
+   "account": "온티드",
+   "name": "별내자이더스타 허수경팀장",
+   "status": "active",
+   "start": "2026-07-29",
+   "stop": "2026-12-19",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 324,
+   "reach": 37204,
+   "impressions": 86221,
+   "frequency": 2.32,
+   "clicks": 2942,
+   "ctr": 3.41,
+   "daily": [
+    {
+     "date": "2026-11-23",
+     "reach": 395,
+     "impressions": 448,
+     "results": 1
+    },
+    {
+     "date": "2026-11-24",
+     "reach": 407,
+     "impressions": 484,
+     "results": 3
+    },
+    {
+     "date": "2026-11-25",
+     "reach": 466,
+     "impressions": 528,
+     "results": 4
+    },
+    {
+     "date": "2026-11-26",
+     "reach": 378,
+     "impressions": 413,
+     "results": 1
+    },
+    {
+     "date": "2026-11-27",
+     "reach": 259,
+     "impressions": 293,
+     "results": 3
+    },
+    {
+     "date": "2026-11-28",
+     "reach": 275,
+     "impressions": 294,
+     "results": 2
+    },
+    {
+     "date": "2026-11-29",
+     "reach": 344,
+     "impressions": 391,
+     "results": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reach": 208,
+     "impressions": 231,
+     "results": 2
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 196,
+     "impressions": 222,
+     "results": 4
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 114,
+     "impressions": 123,
+     "results": 1
+    },
+    {
+     "date": "2026-12-03",
+     "reach": 72,
+     "impressions": 80,
+     "results": 1
+    },
+    {
+     "date": "2026-12-04",
+     "reach": 71,
+     "impressions": 78,
+     "results": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reach": 50,
+     "impressions": 53,
+     "results": 1
+    },
+    {
+     "date": "2026-12-06",
+     "reach": 403,
+     "impressions": 524,
+     "results": 3
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 483,
+     "impressions": 628,
+     "results": 5
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 398,
+     "impressions": 508,
+     "results": 1
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 225,
+     "impressions": 260,
+     "results": 1
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 295,
+     "impressions": 337,
+     "results": 1
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 253,
+     "impressions": 315,
+     "results": 5
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 377,
+     "impressions": 468,
+     "results": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 320,
+     "impressions": 391,
+     "results": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 247,
+     "impressions": 300,
+     "results": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 235,
+     "impressions": 289,
+     "results": 2
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 178,
+     "impressions": 217,
+     "results": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 157,
+     "impressions": 199,
+     "results": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 69,
+     "impressions": 75,
+     "results": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 2,
+     "impressions": 2,
+     "results": 0
+    }
+   ],
+   "ads": [
+    {
+     "name": "별내자이더스타 허수경팀장 5",
+     "results": 321,
+     "reach": 37038,
+     "impressions": 85673,
+     "clicks": 2922,
+     "ctr": 3.41
+    },
+    {
+     "name": "별내자이더스타 허수경팀장 2",
+     "results": 2,
+     "reach": 56,
+     "impressions": 67,
+     "clicks": 2,
+     "ctr": 2.99
+    },
+    {
+     "name": "별내자이더스타 허수경팀장 4",
+     "results": 1,
+     "reach": 30,
+     "impressions": 38,
+     "clicks": 2,
+     "ctr": 5.26
+    },
+    {
+     "name": "별내자이더스타 허수경팀장 1",
+     "results": 1,
+     "reach": 326,
+     "impressions": 389,
+     "clicks": 14,
+     "ctr": 3.6
+    },
+    {
+     "name": "별내자이더스타 허수경팀장 3",
+     "results": 1,
+     "reach": 41,
+     "impressions": 50,
+     "clicks": 2,
+     "ctr": 4.0
+    },
+    {
+     "name": "오남역 서희스타힐스 신규영상",
+     "results": 0,
+     "reach": 3,
+     "impressions": 4,
+     "clicks": 0,
+     "ctr": 0.0
+    }
+   ]
+  },
+  {
+   "id": "120251556406210520",
+   "account": "온티드",
+   "name": "신검단 로얄 파크시티 2",
+   "status": "active",
+   "start": "2026-08-14",
+   "stop": "2026-09-12",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 19,
+   "reach": 4530,
+   "impressions": 7702,
+   "frequency": 1.7,
+   "clicks": 160,
+   "ctr": 2.08,
+   "daily": [],
+   "ads": [
+    {
+     "name": "신검단 로얄 파크시티2",
+     "results": 19,
+     "reach": 4530,
+     "impressions": 7702,
+     "clicks": 160,
+     "ctr": 2.08
+    }
+   ]
+  },
+  {
+   "id": "120251588646790520",
+   "account": "온티드",
+   "name": "덕소역 더블뷰 한강 재송출",
+   "status": "active",
+   "start": "2026-08-15",
+   "stop": "2026-09-20",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 57,
+   "reach": 11460,
+   "impressions": 17681,
+   "frequency": 1.54,
+   "clicks": 466,
+   "ctr": 2.64,
+   "daily": [],
+   "ads": [
+    {
+     "name": "덕소역 더블뷰 한강 재송출",
+     "results": 57,
+     "reach": 11396,
+     "impressions": 17526,
+     "clicks": 464,
+     "ctr": 2.65
+    },
+    {
+     "name": "덕소역 더블뷰 한강 이미지2",
+     "results": 2,
+     "reach": 108,
+     "impressions": 155,
+     "clicks": 2,
+     "ctr": 1.29
+    }
+   ]
+  },
+  {
+   "id": "120251716360390520",
+   "account": "온티드",
+   "name": "숭의역 라온프라이빗",
+   "status": "active",
+   "start": "2026-08-21",
+   "stop": "2026-09-21",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 13,
+   "reach": 2794,
+   "impressions": 5232,
+   "frequency": 1.87,
+   "clicks": 103,
+   "ctr": 1.97,
+   "daily": [],
+   "ads": [
+    {
+     "name": "숭의역 라온프라이빗",
+     "results": 13,
+     "reach": 2794,
+     "impressions": 5232,
+     "clicks": 103,
+     "ctr": 1.97
+    }
+   ]
+  },
+  {
+   "id": "120251716850120520",
+   "account": "온티드",
+   "name": "동탄역 헤리움",
+   "status": "active",
+   "start": "2026-08-21",
+   "stop": "2026-09-18",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 16,
+   "reach": 3509,
+   "impressions": 5573,
+   "frequency": 1.59,
+   "clicks": 123,
+   "ctr": 2.21,
+   "daily": [],
+   "ads": [
+    {
+     "name": "동탄역 헤리움",
+     "results": 16,
+     "reach": 3509,
+     "impressions": 5573,
+     "clicks": 123,
+     "ctr": 2.21
+    }
+   ]
+  },
+  {
+   "id": "120251861193450520",
+   "account": "온티드",
+   "name": "설악 디엘본 잠재고객",
+   "status": "active",
+   "start": "2026-09-01",
+   "stop": "2026-09-26",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 59,
+   "reach": 13731,
+   "impressions": 30539,
+   "frequency": 2.22,
+   "clicks": 470,
+   "ctr": 1.54,
+   "daily": [],
+   "ads": [
+    {
+     "name": "설악 디엘본 잠재고객",
+     "results": 59,
+     "reach": 13731,
+     "impressions": 30539,
+     "clicks": 470,
+     "ctr": 1.54
+    }
+   ]
+  },
+  {
+   "id": "120251861539600520",
+   "account": "온티드",
+   "name": "온티드 인스타광고",
+   "status": "active",
+   "start": "2026-09-01",
+   "stop": "2026-09-14",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 1,
+   "reach": 117892,
+   "impressions": 205303,
+   "frequency": 1.74,
+   "clicks": 1,
+   "ctr": 0.0,
+   "daily": [],
+   "ads": [
+    {
+     "name": "온티드 인스타광고",
+     "results": 1,
+     "reach": 117892,
+     "impressions": 205303,
+     "clicks": 1,
+     "ctr": 0.0
+    }
+   ]
+  },
+  {
+   "id": "120251880403760520",
+   "account": "온티드",
+   "name": "신대방역 더하이브 퍼스트",
+   "status": "active",
+   "start": "2026-09-02",
+   "stop": "2026-09-30",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 11,
+   "reach": 2134,
+   "impressions": 3427,
+   "frequency": 1.61,
+   "clicks": 55,
+   "ctr": 1.6,
+   "daily": [],
+   "ads": [
+    {
+     "name": "신대방역 더하이브 퍼스트",
+     "results": 11,
+     "reach": 2134,
+     "impressions": 3427,
+     "clicks": 55,
+     "ctr": 1.6
+    }
+   ]
+  },
+  {
+   "id": "120251907565360520",
+   "account": "온티드",
+   "name": "북수원 디에트르 조은지팀장",
+   "status": "active",
+   "start": "2026-09-04",
+   "stop": "2026-09-20",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 56,
+   "reach": 14326,
+   "impressions": 23694,
+   "frequency": 1.65,
+   "clicks": 426,
+   "ctr": 1.8,
+   "daily": [],
+   "ads": [
+    {
+     "name": "북수원 데이트르 조은지팀장",
+     "results": 56,
+     "reach": 14326,
+     "impressions": 23694,
+     "clicks": 426,
+     "ctr": 1.8
+    }
+   ]
+  },
+  {
+   "id": "120251983863840520",
+   "account": "온티드",
+   "name": "동탄역 디에트르 퍼스티지",
+   "status": "active",
+   "start": "2026-09-09",
+   "stop": "2026-10-05",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 35,
+   "reach": 13766,
+   "impressions": 19600,
+   "frequency": 1.42,
+   "clicks": 405,
+   "ctr": 2.07,
+   "daily": [],
+   "ads": [
+    {
+     "name": "동탄역 디에트르 퍼스티지",
+     "results": 35,
+     "reach": 13766,
+     "impressions": 19600,
+     "clicks": 405,
+     "ctr": 2.07
+    }
+   ]
+  },
+  {
+   "id": "120251984355110520",
+   "account": "온티드",
+   "name": "오산헤리티지자이 재송출 강성열",
+   "status": "active",
+   "start": "2026-09-09",
+   "stop": "2026-10-12",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 62,
+   "reach": 19697,
+   "impressions": 27411,
+   "frequency": 1.39,
+   "clicks": 944,
+   "ctr": 3.44,
+   "daily": [],
+   "ads": [
+    {
+     "name": "오산헤리티지자이 재송출",
+     "results": 62,
+     "reach": 19697,
+     "impressions": 27411,
+     "clicks": 944,
+     "ctr": 3.44
+    }
+   ]
+  },
+  {
+   "id": "120252025648600520",
+   "account": "온티드",
+   "name": "수원 아너스빌 타임원 박새록팀장",
+   "status": "active",
+   "start": "2026-09-11",
+   "stop": "2026-10-11",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 23,
+   "reach": 4943,
+   "impressions": 7428,
+   "frequency": 1.5,
+   "clicks": 160,
+   "ctr": 2.15,
+   "daily": [],
+   "ads": [
+    {
+     "name": "수원 아너스빌 타임원 박새록팀장",
+     "results": 23,
+     "reach": 4943,
+     "impressions": 7428,
+     "clicks": 160,
+     "ctr": 2.15
+    }
+   ]
+  },
+  {
+   "id": "120252130252890520",
+   "account": "온티드",
+   "name": "신검단 로얄파크시티 9월 18일",
+   "status": "active",
+   "start": "2026-09-18",
+   "stop": "2026-10-13",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 16,
+   "reach": 2756,
+   "impressions": 4381,
+   "frequency": 1.59,
+   "clicks": 81,
+   "ctr": 1.85,
+   "daily": [],
+   "ads": [
+    {
+     "name": "신검단 로얄파크시티 9월 18일",
+     "results": 16,
+     "reach": 2756,
+     "impressions": 4381,
+     "clicks": 81,
+     "ctr": 1.85
+    }
+   ]
+  },
+  {
+   "id": "120252169074920520",
+   "account": "온티드",
+   "name": "야목역 서희스타힐스 나민지",
+   "status": "active",
+   "start": "2026-09-21",
+   "stop": "2026-10-16",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 31,
+   "reach": 4951,
+   "impressions": 9892,
+   "frequency": 2.0,
+   "clicks": 214,
+   "ctr": 2.16,
+   "daily": [],
+   "ads": [
+    {
+     "name": "야목역 서희스타힐스 나민지",
+     "results": 31,
+     "reach": 4951,
+     "impressions": 9892,
+     "clicks": 214,
+     "ctr": 2.16
+    }
+   ]
+  },
+  {
+   "id": "120252185541130520",
+   "account": "온티드",
+   "name": "하남 베라시떼 김한나팀장",
+   "status": "active",
+   "start": "2026-09-22",
+   "stop": "2027-01-18",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 174,
+   "reach": 20144,
+   "impressions": 46251,
+   "frequency": 2.3,
+   "clicks": 1677,
+   "ctr": 3.63,
+   "daily": [
+    {
+     "date": "2026-12-10",
+     "reach": 1180,
+     "impressions": 1359,
+     "results": 3
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 1232,
+     "impressions": 1417,
+     "results": 6
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 1279,
+     "impressions": 1481,
+     "results": 5
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 1033,
+     "impressions": 1228,
+     "results": 2
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 841,
+     "impressions": 969,
+     "results": 3
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 717,
+     "impressions": 850,
+     "results": 4
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 676,
+     "impressions": 784,
+     "results": 19
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 397,
+     "impressions": 442,
+     "results": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 298,
+     "impressions": 319,
+     "results": 10
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 290,
+     "impressions": 310,
+     "results": 2
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 283,
+     "impressions": 349,
+     "results": 2
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 336,
+     "impressions": 402,
+     "results": 1
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 301,
+     "impressions": 337,
+     "results": 2
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 106,
+     "impressions": 110,
+     "results": 3
+    }
+   ],
+   "ads": [
+    {
+     "name": "하남 베라시떼 김한나팀장",
+     "results": 174,
+     "reach": 20144,
+     "impressions": 46251,
+     "clicks": 1677,
+     "ctr": 3.63
+    }
+   ]
+  },
+  {
+   "id": "120252199732150520",
+   "account": "온티드",
+   "name": "오산 헤리티지자이 윤지윤 2",
+   "status": "active",
+   "start": "2026-09-23",
+   "stop": "2026-10-09",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 17,
+   "reach": 3969,
+   "impressions": 6595,
+   "frequency": 1.66,
+   "clicks": 109,
+   "ctr": 1.65,
+   "daily": [],
+   "ads": [
+    {
+     "name": "오산 헤리티지자이 윤지윤 2",
+     "results": 17,
+     "reach": 3969,
+     "impressions": 6595,
+     "clicks": 109,
+     "ctr": 1.65
+    }
+   ]
+  },
+  {
+   "id": "120252199845890520",
+   "account": "온티드",
+   "name": "울산 더샵 시에르네 2",
+   "status": "active",
+   "start": "2026-09-23",
+   "stop": "2026-10-02",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 7,
+   "reach": 2633,
+   "impressions": 3628,
+   "frequency": 1.38,
+   "clicks": 105,
+   "ctr": 2.89,
+   "daily": [],
+   "ads": [
+    {
+     "name": "울산 더샵 시에르네 2",
+     "results": 7,
+     "reach": 2633,
+     "impressions": 3628,
+     "clicks": 105,
+     "ctr": 2.89
+    }
+   ]
+  },
+  {
+   "id": "120252295993260520",
+   "account": "온티드",
+   "name": "오산헤리티지자이 이수성",
+   "status": "active",
+   "start": "2026-09-29",
+   "stop": "2026-10-09",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 13,
+   "reach": 5361,
+   "impressions": 8343,
+   "frequency": 1.56,
+   "clicks": 219,
+   "ctr": 2.62,
+   "daily": [],
+   "ads": [
+    {
+     "name": "오산헤리티지자이 이수성",
+     "results": 13,
+     "reach": 5361,
+     "impressions": 8343,
+     "clicks": 219,
+     "ctr": 2.62
+    }
+   ]
+  },
+  {
+   "id": "120252490076550520",
+   "account": "온티드",
+   "name": "영종디에트르 신철호",
+   "status": "active",
+   "start": "2026-10-12",
+   "stop": "2026-11-02",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 20,
+   "reach": 10482,
+   "impressions": 17611,
+   "frequency": 1.68,
+   "clicks": 404,
+   "ctr": 2.29,
+   "daily": [],
+   "ads": [
+    {
+     "name": "영종디에트르 신철호",
+     "results": 20,
+     "reach": 10482,
+     "impressions": 17611,
+     "clicks": 404,
+     "ctr": 2.29
+    }
+   ]
+  },
+  {
+   "id": "120252490237680520",
+   "account": "온티드",
+   "name": "서초지젤라이프그라피 이진선팀장",
+   "status": "active",
+   "start": "2026-10-12",
+   "stop": "2026-11-11",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 14,
+   "reach": 2494,
+   "impressions": 5038,
+   "frequency": 2.02,
+   "clicks": 156,
+   "ctr": 3.1,
+   "daily": [],
+   "ads": [
+    {
+     "name": "서초지젤라이프그라피 이진선팀장",
+     "results": 14,
+     "reach": 2494,
+     "impressions": 5038,
+     "clicks": 156,
+     "ctr": 3.1
+    }
+   ]
+  },
+  {
+   "id": "120252537653270520",
+   "account": "온티드",
+   "name": "천안업성푸르지오레이크시티 홍성란",
+   "status": "active",
+   "start": "2026-10-15",
+   "stop": "2026-11-05",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 21,
+   "reach": 17622,
+   "impressions": 25511,
+   "frequency": 1.45,
+   "clicks": 775,
+   "ctr": 3.04,
+   "daily": [],
+   "ads": [
+    {
+     "name": "천안업성푸르지오레이크시티 홍성란",
+     "results": 21,
+     "reach": 17622,
+     "impressions": 25511,
+     "clicks": 775,
+     "ctr": 3.04
+    }
+   ]
+  },
+  {
+   "id": "120252539247190520",
+   "account": "온티드",
+   "name": "천안휴먼빌 퍼스트시티 이소라실장1  재송출",
+   "status": "active",
+   "start": "2026-10-15",
+   "stop": "2026-10-30",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 9,
+   "reach": 21364,
+   "impressions": 31535,
+   "frequency": 1.48,
+   "clicks": 327,
+   "ctr": 1.04,
+   "daily": [],
+   "ads": [
+    {
+     "name": "천안휴먼빌 퍼스트시티 이소라실장1 재송출",
+     "results": 9,
+     "reach": 21364,
+     "impressions": 31535,
+     "clicks": 327,
+     "ctr": 1.04
+    }
+   ]
+  },
+  {
+   "id": "120252596207580520",
+   "account": "온티드",
+   "name": "오산헤리티지자이 고재화 재송출",
+   "status": "active",
+   "start": "2026-10-19",
+   "stop": "2026-10-27",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 10,
+   "reach": 2359,
+   "impressions": 3637,
+   "frequency": 1.54,
+   "clicks": 103,
+   "ctr": 2.83,
+   "daily": [],
+   "ads": [
+    {
+     "name": "오산헤리티지자이 고재화 재송출",
+     "results": 10,
+     "reach": 2359,
+     "impressions": 3637,
+     "clicks": 103,
+     "ctr": 2.83
+    }
+   ]
+  },
+  {
+   "id": "120252615600460520",
+   "account": "온티드",
+   "name": "온티드 상담사",
+   "status": "active",
+   "start": "2026-10-20",
+   "stop": "2026-10-31",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 6,
+   "reach": 3381,
+   "impressions": 7095,
+   "frequency": 2.1,
+   "clicks": 101,
+   "ctr": 1.42,
+   "daily": [],
+   "ads": [
+    {
+     "name": "온티드 상담사",
+     "results": 6,
+     "reach": 3381,
+     "impressions": 7095,
+     "clicks": 101,
+     "ctr": 1.42
+    }
+   ]
+  },
+  {
+   "id": "120252705968340520",
+   "account": "온티드",
+   "name": "의정부 센트럴 아이파크 한소희팀장님",
+   "status": "active",
+   "start": "2026-10-26",
+   "stop": "2026-11-14",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 36,
+   "reach": 9338,
+   "impressions": 17044,
+   "frequency": 1.83,
+   "clicks": 326,
+   "ctr": 1.91,
+   "daily": [],
+   "ads": [
+    {
+     "name": "의정부 센트럴 아이파크 한소희팀장",
+     "results": 36,
+     "reach": 9338,
+     "impressions": 17044,
+     "clicks": 326,
+     "ctr": 1.91
+    }
+   ]
+  },
+  {
+   "id": "120252742281410520",
+   "account": "온티드",
+   "name": "구월아트파크오연택대표",
+   "status": "active",
+   "start": "2026-10-28",
+   "stop": "2026-11-27",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 28,
+   "reach": 15174,
+   "impressions": 24023,
+   "frequency": 1.58,
+   "clicks": 298,
+   "ctr": 1.24,
+   "daily": [
+    {
+     "date": "2026-11-23",
+     "reach": 483,
+     "impressions": 531,
+     "results": 1
+    },
+    {
+     "date": "2026-11-24",
+     "reach": 455,
+     "impressions": 485,
+     "results": 3
+    },
+    {
+     "date": "2026-11-25",
+     "reach": 392,
+     "impressions": 413,
+     "results": 1
+    },
+    {
+     "date": "2026-11-26",
+     "reach": 293,
+     "impressions": 297,
+     "results": 3
+    },
+    {
+     "date": "2026-11-27",
+     "reach": 105,
+     "impressions": 106,
+     "results": 0
+    }
+   ],
+   "ads": [
+    {
+     "name": "구월아트파크오연택대표",
+     "results": 28,
+     "reach": 15174,
+     "impressions": 24023,
+     "clicks": 298,
+     "ctr": 1.24
+    }
+   ]
+  },
+  {
+   "id": "120252779066130520",
+   "account": "온티드",
+   "name": "천안 휴먼빌 이소라 신규 영상 재송출1",
+   "status": "active",
+   "start": "2026-10-30",
+   "stop": "2026-11-15",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 6,
+   "reach": 1988,
+   "impressions": 4155,
+   "frequency": 2.09,
+   "clicks": 24,
+   "ctr": 0.58,
+   "daily": [],
+   "ads": [
+    {
+     "name": "천안 휴먼빌 이소라 신규",
+     "results": 6,
+     "reach": 1988,
+     "impressions": 4155,
+     "clicks": 24,
+     "ctr": 0.58
+    }
+   ]
+  },
+  {
+   "id": "120252803677600520",
+   "account": "온티드",
+   "name": "첨단 3지구 호반써밋",
+   "status": "active",
+   "start": "2026-10-31",
+   "stop": "2026-11-20",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 10,
+   "reach": 16653,
+   "impressions": 25796,
+   "frequency": 1.55,
+   "clicks": 726,
+   "ctr": 2.81,
+   "daily": [],
+   "ads": [
+    {
+     "name": "첨단 3지구 호반써밋",
+     "results": 10,
+     "reach": 16653,
+     "impressions": 25796,
+     "clicks": 726,
+     "ctr": 2.81
+    }
+   ]
+  },
+  {
+   "id": "120252829926770520",
+   "account": "온티드",
+   "name": "송도 한내들 68803912 시간설정",
+   "status": "active",
+   "start": "2026-11-02",
+   "stop": "2026-11-26",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 14,
+   "reach": 19544,
+   "impressions": 32098,
+   "frequency": 1.64,
+   "clicks": 889,
+   "ctr": 2.77,
+   "daily": [
+    {
+     "date": "2026-11-23",
+     "reach": 1178,
+     "impressions": 1237,
+     "results": 41
+    },
+    {
+     "date": "2026-11-24",
+     "reach": 1024,
+     "impressions": 1096,
+     "results": 42
+    },
+    {
+     "date": "2026-11-25",
+     "reach": 1044,
+     "impressions": 1116,
+     "results": 38
+    },
+    {
+     "date": "2026-11-26",
+     "reach": 628,
+     "impressions": 671,
+     "results": 1
+    }
+   ],
+   "ads": [
+    {
+     "name": "송도 한내들  68803912 시간설정",
+     "results": 14,
+     "reach": 19544,
+     "impressions": 32098,
+     "clicks": 889,
+     "ctr": 2.77
+    }
+   ]
+  },
+  {
+   "id": "120252970786160520",
+   "account": "온티드",
+   "name": "춘천동문디이스트 이현정실장",
+   "status": "active",
+   "start": "2026-11-10",
+   "stop": "2026-12-10",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 27,
+   "reach": 7393,
+   "impressions": 13906,
+   "frequency": 1.88,
+   "clicks": 226,
+   "ctr": 1.63,
+   "daily": [
+    {
+     "date": "2026-11-23",
+     "reach": 344,
+     "impressions": 388,
+     "results": 1
+    },
+    {
+     "date": "2026-11-24",
+     "reach": 360,
+     "impressions": 423,
+     "results": 2
+    },
+    {
+     "date": "2026-11-25",
+     "reach": 389,
+     "impressions": 432,
+     "results": 7
+    },
+    {
+     "date": "2026-11-26",
+     "reach": 385,
+     "impressions": 465,
+     "results": 6
+    },
+    {
+     "date": "2026-11-27",
+     "reach": 334,
+     "impressions": 416,
+     "results": 6
+    },
+    {
+     "date": "2026-11-28",
+     "reach": 436,
+     "impressions": 524,
+     "results": 1
+    },
+    {
+     "date": "2026-11-29",
+     "reach": 411,
+     "impressions": 477,
+     "results": 5
+    },
+    {
+     "date": "2026-11-30",
+     "reach": 373,
+     "impressions": 432,
+     "results": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 319,
+     "impressions": 381,
+     "results": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 330,
+     "impressions": 394,
+     "results": 11
+    },
+    {
+     "date": "2026-12-03",
+     "reach": 249,
+     "impressions": 291,
+     "results": 1
+    },
+    {
+     "date": "2026-12-04",
+     "reach": 284,
+     "impressions": 332,
+     "results": 3
+    },
+    {
+     "date": "2026-12-05",
+     "reach": 248,
+     "impressions": 284,
+     "results": 2
+    },
+    {
+     "date": "2026-12-06",
+     "reach": 177,
+     "impressions": 213,
+     "results": 4
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 183,
+     "impressions": 204,
+     "results": 1
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 168,
+     "impressions": 190,
+     "results": 3
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 64,
+     "impressions": 66,
+     "results": 0
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 13,
+     "impressions": 13,
+     "results": 0
+    }
+   ],
+   "ads": [
+    {
+     "name": "춘천동문디이스트 이현정실장",
+     "results": 27,
+     "reach": 7393,
+     "impressions": 13906,
+     "clicks": 226,
+     "ctr": 1.63
+    }
+   ]
+  },
+  {
+   "id": "120253007465320520",
+   "account": "온티드",
+   "name": "청라 더리브 티아모까사 강은규부장",
+   "status": "active",
+   "start": "2026-11-12",
+   "stop": "2026-11-25",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 43,
+   "reach": 13682,
+   "impressions": 21958,
+   "frequency": 1.6,
+   "clicks": 414,
+   "ctr": 1.89,
+   "daily": [
+    {
+     "date": "2026-11-23",
+     "reach": 979,
+     "impressions": 1120,
+     "results": 1
+    },
+    {
+     "date": "2026-11-24",
+     "reach": 779,
+     "impressions": 921,
+     "results": 1
+    },
+    {
+     "date": "2026-11-25",
+     "reach": 357,
+     "impressions": 370,
+     "results": 3
+    }
+   ],
+   "ads": [
+    {
+     "name": "청라 더리브 티아모까사 강은규부장",
+     "results": 43,
+     "reach": 13682,
+     "impressions": 21958,
+     "clicks": 414,
+     "ctr": 1.89
+    }
+   ]
+  },
+  {
+   "id": "120253067671860520",
+   "account": "온티드",
+   "name": "오산헤리티지자이 김정은팀장님 2",
+   "status": "active",
+   "start": "2026-11-16",
+   "stop": "2026-11-22",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 10,
+   "reach": 5605,
+   "impressions": 7104,
+   "frequency": 1.27,
+   "clicks": 210,
+   "ctr": 2.96,
+   "daily": [],
+   "ads": [
+    {
+     "name": "오산헤리티지자이 김정은팀장님 2",
+     "results": 10,
+     "reach": 5605,
+     "impressions": 7104,
+     "clicks": 210,
+     "ctr": 2.96
+    }
+   ]
+  },
+  {
+   "id": "120253102271530520",
+   "account": "온티드",
+   "name": "부천 두산위브 더 제니스 박세훈",
+   "status": "active",
+   "start": "2026-11-18",
+   "stop": "2026-12-31",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 54,
+   "reach": 32571,
+   "impressions": 51421,
+   "frequency": 1.58,
+   "clicks": 1518,
+   "ctr": 2.95,
+   "daily": [
+    {
+     "date": "2026-11-23",
+     "reach": 4331,
+     "impressions": 5087,
+     "results": 4
+    },
+    {
+     "date": "2026-11-24",
+     "reach": 3583,
+     "impressions": 4279,
+     "results": 4
+    },
+    {
+     "date": "2026-11-25",
+     "reach": 3193,
+     "impressions": 3473,
+     "results": 2
+    },
+    {
+     "date": "2026-11-26",
+     "reach": 2966,
+     "impressions": 3312,
+     "results": 3
+    },
+    {
+     "date": "2026-11-27",
+     "reach": 1763,
+     "impressions": 1943,
+     "results": 2
+    },
+    {
+     "date": "2026-11-28",
+     "reach": 1098,
+     "impressions": 1256,
+     "results": 8
+    },
+    {
+     "date": "2026-11-29",
+     "reach": 831,
+     "impressions": 973,
+     "results": 3
+    },
+    {
+     "date": "2026-11-30",
+     "reach": 814,
+     "impressions": 920,
+     "results": 2
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 889,
+     "impressions": 1009,
+     "results": 2
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 331,
+     "impressions": 361,
+     "results": 9
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 706,
+     "impressions": 843,
+     "results": 3
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 727,
+     "impressions": 925,
+     "results": 12
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 575,
+     "impressions": 705,
+     "results": 2
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 508,
+     "impressions": 619,
+     "results": 2
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 441,
+     "impressions": 564,
+     "results": 3
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 317,
+     "impressions": 402,
+     "results": 4
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 122,
+     "impressions": 129,
+     "results": 1
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 439,
+     "impressions": 544,
+     "results": 2
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 179,
+     "impressions": 217,
+     "results": 1
+    }
+   ],
+   "ads": [
+    {
+     "name": "부천 두산위브 더 제니스",
+     "results": 54,
+     "reach": 32571,
+     "impressions": 51421,
+     "clicks": 1518,
+     "ctr": 2.95
+    }
+   ]
+  },
+  {
+   "id": "120253201266620520",
+   "account": "온티드",
+   "name": "산곡역 자이 힐스테이트 _온티드",
+   "status": "active",
+   "start": "2026-11-25",
+   "stop": "2026-12-12",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 53,
+   "reach": 15113,
+   "impressions": 24036,
+   "frequency": 1.59,
+   "clicks": 598,
+   "ctr": 2.49,
+   "daily": [
+    {
+     "date": "2026-11-25",
+     "reach": 1353,
+     "impressions": 1523,
+     "results": 7
+    },
+    {
+     "date": "2026-11-26",
+     "reach": 2084,
+     "impressions": 2381,
+     "results": 1
+    },
+    {
+     "date": "2026-11-27",
+     "reach": 1491,
+     "impressions": 1732,
+     "results": 7
+    },
+    {
+     "date": "2026-11-28",
+     "reach": 1896,
+     "impressions": 2050,
+     "results": 4
+    },
+    {
+     "date": "2026-11-29",
+     "reach": 1454,
+     "impressions": 1559,
+     "results": 7
+    },
+    {
+     "date": "2026-11-30",
+     "reach": 1543,
+     "impressions": 1620,
+     "results": 4
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 1434,
+     "impressions": 1533,
+     "results": 2
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 1341,
+     "impressions": 1441,
+     "results": 1
+    },
+    {
+     "date": "2026-12-03",
+     "reach": 1430,
+     "impressions": 1480,
+     "results": 1
+    },
+    {
+     "date": "2026-12-04",
+     "reach": 1171,
+     "impressions": 1215,
+     "results": 4
+    },
+    {
+     "date": "2026-12-05",
+     "reach": 1394,
+     "impressions": 1490,
+     "results": 1
+    },
+    {
+     "date": "2026-12-06",
+     "reach": 1143,
+     "impressions": 1168,
+     "results": 4
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 964,
+     "impressions": 1026,
+     "results": 4
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 1063,
+     "impressions": 1091,
+     "results": 1
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 907,
+     "impressions": 972,
+     "results": 1
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 901,
+     "impressions": 919,
+     "results": 3
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 690,
+     "impressions": 702,
+     "results": 12
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 134,
+     "impressions": 134,
+     "results": 1
+    }
+   ],
+   "ads": [
+    {
+     "name": "산곡역 자이 힐스테이트 _ 온티드",
+     "results": 53,
+     "reach": 15113,
+     "impressions": 24036,
+     "clicks": 598,
+     "ctr": 2.49
+    }
+   ]
+  },
+  {
+   "id": "120253242996760520",
+   "account": "온티드",
+   "name": "양주옥정중앙역디에트르 조미순팀장",
+   "status": "active",
+   "start": "2026-11-27",
+   "stop": "2026-12-27",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 50,
+   "reach": 9350,
+   "impressions": 14731,
+   "frequency": 1.58,
+   "clicks": 411,
+   "ctr": 2.79,
+   "daily": [
+    {
+     "date": "2026-11-27",
+     "reach": 457,
+     "impressions": 509,
+     "results": 1
+    },
+    {
+     "date": "2026-11-28",
+     "reach": 1426,
+     "impressions": 1544,
+     "results": 6
+    },
+    {
+     "date": "2026-11-29",
+     "reach": 1535,
+     "impressions": 1665,
+     "results": 2
+    },
+    {
+     "date": "2026-11-30",
+     "reach": 841,
+     "impressions": 900,
+     "results": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 778,
+     "impressions": 847,
+     "results": 4
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 775,
+     "impressions": 864,
+     "results": 4
+    },
+    {
+     "date": "2026-12-03",
+     "reach": 654,
+     "impressions": 720,
+     "results": 2
+    },
+    {
+     "date": "2026-12-04",
+     "reach": 486,
+     "impressions": 534,
+     "results": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reach": 616,
+     "impressions": 684,
+     "results": 2
+    },
+    {
+     "date": "2026-12-06",
+     "reach": 547,
+     "impressions": 607,
+     "results": 22
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 603,
+     "impressions": 652,
+     "results": 16
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 443,
+     "impressions": 479,
+     "results": 4
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 461,
+     "impressions": 508,
+     "results": 12
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 425,
+     "impressions": 473,
+     "results": 1
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 372,
+     "impressions": 413,
+     "results": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 357,
+     "impressions": 412,
+     "results": 5
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 336,
+     "impressions": 349,
+     "results": 2
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 344,
+     "impressions": 349,
+     "results": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 287,
+     "impressions": 316,
+     "results": 2
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 302,
+     "impressions": 334,
+     "results": 8
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 259,
+     "impressions": 286,
+     "results": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 265,
+     "impressions": 293,
+     "results": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 203,
+     "impressions": 223,
+     "results": 3
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 239,
+     "impressions": 265,
+     "results": 1
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 202,
+     "impressions": 221,
+     "results": 2
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 185,
+     "impressions": 202,
+     "results": 3
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 77,
+     "impressions": 82,
+     "results": 0
+    }
+   ],
+   "ads": [
+    {
+     "name": "양주옥적중앙역디에트르 조미순팀장",
+     "results": 50,
+     "reach": 9350,
+     "impressions": 14731,
+     "clicks": 411,
+     "ctr": 2.79
+    }
+   ]
+  },
+  {
+   "id": "120253245138740520",
+   "account": "온티드",
+   "name": "음성자이센트럴시티 박종숙",
+   "status": "active",
+   "start": "2026-11-27",
+   "stop": "2026-12-27",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 34,
+   "reach": 4925,
+   "impressions": 9805,
+   "frequency": 1.99,
+   "clicks": 208,
+   "ctr": 2.12,
+   "daily": [
+    {
+     "date": "2026-11-27",
+     "reach": 210,
+     "impressions": 223,
+     "results": 4
+    },
+    {
+     "date": "2026-11-28",
+     "reach": 516,
+     "impressions": 568,
+     "results": 1
+    },
+    {
+     "date": "2026-11-29",
+     "reach": 463,
+     "impressions": 494,
+     "results": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reach": 464,
+     "impressions": 492,
+     "results": 2
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 285,
+     "impressions": 315,
+     "results": 2
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 265,
+     "impressions": 302,
+     "results": 8
+    },
+    {
+     "date": "2026-12-03",
+     "reach": 285,
+     "impressions": 315,
+     "results": 2
+    },
+    {
+     "date": "2026-12-04",
+     "reach": 341,
+     "impressions": 358,
+     "results": 6
+    },
+    {
+     "date": "2026-12-05",
+     "reach": 428,
+     "impressions": 487,
+     "results": 3
+    },
+    {
+     "date": "2026-12-06",
+     "reach": 406,
+     "impressions": 458,
+     "results": 11
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 440,
+     "impressions": 501,
+     "results": 3
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 453,
+     "impressions": 517,
+     "results": 2
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 423,
+     "impressions": 499,
+     "results": 3
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 428,
+     "impressions": 482,
+     "results": 1
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 353,
+     "impressions": 400,
+     "results": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 368,
+     "impressions": 422,
+     "results": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 361,
+     "impressions": 435,
+     "results": 3
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 331,
+     "impressions": 380,
+     "results": 12
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 261,
+     "impressions": 305,
+     "results": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 263,
+     "impressions": 316,
+     "results": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 319,
+     "impressions": 370,
+     "results": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 200,
+     "impressions": 230,
+     "results": 0
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 205,
+     "impressions": 237,
+     "results": 2
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 167,
+     "impressions": 197,
+     "results": 2
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 184,
+     "impressions": 218,
+     "results": 2
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 184,
+     "impressions": 216,
+     "results": 6
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 66,
+     "impressions": 68,
+     "results": 0
+    }
+   ],
+   "ads": [
+    {
+     "name": "음성자이센트럴시티 박종숙",
+     "results": 34,
+     "reach": 4925,
+     "impressions": 9805,
+     "clicks": 208,
+     "ctr": 2.12
+    }
+   ]
+  },
+  {
+   "id": "120253245574590520",
+   "account": "온티드",
+   "name": "음성자이센트럴시티 박영숙",
+   "status": "active",
+   "start": "2026-11-27",
+   "stop": "2026-12-27",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 15,
+   "reach": 23264,
+   "impressions": 34411,
+   "frequency": 1.48,
+   "clicks": 1184,
+   "ctr": 3.44,
+   "daily": [
+    {
+     "date": "2026-11-27",
+     "reach": 286,
+     "impressions": 296,
+     "results": 13
+    },
+    {
+     "date": "2026-11-28",
+     "reach": 1646,
+     "impressions": 1841,
+     "results": 2
+    },
+    {
+     "date": "2026-11-29",
+     "reach": 1458,
+     "impressions": 1520,
+     "results": 57
+    },
+    {
+     "date": "2026-11-30",
+     "reach": 1242,
+     "impressions": 1318,
+     "results": 2
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 1730,
+     "impressions": 1806,
+     "results": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 1436,
+     "impressions": 1517,
+     "results": 64
+    },
+    {
+     "date": "2026-12-03",
+     "reach": 1236,
+     "impressions": 1321,
+     "results": 41
+    },
+    {
+     "date": "2026-12-04",
+     "reach": 1242,
+     "impressions": 1313,
+     "results": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reach": 1288,
+     "impressions": 1430,
+     "results": 39
+    },
+    {
+     "date": "2026-12-06",
+     "reach": 1260,
+     "impressions": 1415,
+     "results": 52
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 1436,
+     "impressions": 1539,
+     "results": 2
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 1275,
+     "impressions": 1390,
+     "results": 52
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 1214,
+     "impressions": 1319,
+     "results": 36
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 1236,
+     "impressions": 1357,
+     "results": 2
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 1303,
+     "impressions": 1430,
+     "results": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 1134,
+     "impressions": 1306,
+     "results": 29
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 1196,
+     "impressions": 1331,
+     "results": 44
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 1096,
+     "impressions": 1149,
+     "results": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 1220,
+     "impressions": 1318,
+     "results": 41
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 1225,
+     "impressions": 1304,
+     "results": 49
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 1011,
+     "impressions": 1066,
+     "results": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 1081,
+     "impressions": 1207,
+     "results": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 1122,
+     "impressions": 1194,
+     "results": 43
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 1140,
+     "impressions": 1284,
+     "results": 39
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 1046,
+     "impressions": 1140,
+     "results": 41
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 795,
+     "impressions": 862,
+     "results": 1
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 413,
+     "impressions": 438,
+     "results": 14
+    }
+   ],
+   "ads": [
+    {
+     "name": "음성자이센트럴시티 박영숙",
+     "results": 15,
+     "reach": 23264,
+     "impressions": 34411,
+     "clicks": 1184,
+     "ctr": 3.44
+    }
+   ]
+  },
+  {
+   "id": "120253269238880520",
+   "account": "온티드",
+   "name": "음성자이센트럴시티 최효원",
+   "status": "active",
+   "start": "2026-11-29",
+   "stop": "2026-12-29",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 11,
+   "reach": 15400,
+   "impressions": 25125,
+   "frequency": 1.63,
+   "clicks": 793,
+   "ctr": 3.16,
+   "daily": [
+    {
+     "date": "2026-11-29",
+     "reach": 219,
+     "impressions": 251,
+     "results": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reach": 604,
+     "impressions": 685,
+     "results": 30
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 1254,
+     "impressions": 1320,
+     "results": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 1279,
+     "impressions": 1352,
+     "results": 1
+    },
+    {
+     "date": "2026-12-03",
+     "reach": 1254,
+     "impressions": 1356,
+     "results": 1
+    },
+    {
+     "date": "2026-12-04",
+     "reach": 1294,
+     "impressions": 1388,
+     "results": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reach": 1436,
+     "impressions": 1583,
+     "results": 52
+    },
+    {
+     "date": "2026-12-06",
+     "reach": 1422,
+     "impressions": 1598,
+     "results": 57
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 1518,
+     "impressions": 1733,
+     "results": 52
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 1049,
+     "impressions": 1102,
+     "results": 28
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 798,
+     "impressions": 880,
+     "results": 1
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 992,
+     "impressions": 1181,
+     "results": 1
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 995,
+     "impressions": 1122,
+     "results": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 915,
+     "impressions": 1053,
+     "results": 27
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 890,
+     "impressions": 1060,
+     "results": 22
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 609,
+     "impressions": 710,
+     "results": 14
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 804,
+     "impressions": 936,
+     "results": 39
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 697,
+     "impressions": 807,
+     "results": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 619,
+     "impressions": 753,
+     "results": 18
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 716,
+     "impressions": 802,
+     "results": 30
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 687,
+     "impressions": 790,
+     "results": 1
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 779,
+     "impressions": 878,
+     "results": 18
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 653,
+     "impressions": 763,
+     "results": 24
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 615,
+     "impressions": 719,
+     "results": 1
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 270,
+     "impressions": 303,
+     "results": 1
+    }
+   ],
+   "ads": [
+    {
+     "name": "음성자이센트럴시티 최효원",
+     "results": 11,
+     "reach": 15400,
+     "impressions": 25125,
+     "clicks": 793,
+     "ctr": 3.16
+    }
+   ]
+  },
+  {
+   "id": "120253276501290520",
+   "account": "온티드",
+   "name": "청라아크원 김송수",
+   "status": "active",
+   "start": "2026-11-30",
+   "stop": "2026-12-25",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 45,
+   "reach": 46296,
+   "impressions": 110498,
+   "frequency": 2.39,
+   "clicks": 4994,
+   "ctr": 4.52,
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "reach": 1382,
+     "impressions": 1519,
+     "results": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 4057,
+     "impressions": 4519,
+     "results": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 3770,
+     "impressions": 4175,
+     "results": 4
+    },
+    {
+     "date": "2026-12-03",
+     "reach": 5053,
+     "impressions": 5562,
+     "results": 275
+    },
+    {
+     "date": "2026-12-04",
+     "reach": 5187,
+     "impressions": 5674,
+     "results": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reach": 5155,
+     "impressions": 5633,
+     "results": 3
+    },
+    {
+     "date": "2026-12-06",
+     "reach": 4646,
+     "impressions": 5135,
+     "results": 3
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 4774,
+     "impressions": 5183,
+     "results": 4
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 4231,
+     "impressions": 4632,
+     "results": 2
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 3755,
+     "impressions": 4213,
+     "results": 189
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 4327,
+     "impressions": 4833,
+     "results": 2
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 4440,
+     "impressions": 4881,
+     "results": 222
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 4217,
+     "impressions": 4781,
+     "results": 3
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 4925,
+     "impressions": 5513,
+     "results": 2
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 3605,
+     "impressions": 3990,
+     "results": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 4316,
+     "impressions": 4876,
+     "results": 3
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 3945,
+     "impressions": 4500,
+     "results": 3
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 4317,
+     "impressions": 4822,
+     "results": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 4126,
+     "impressions": 4676,
+     "results": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 4701,
+     "impressions": 5306,
+     "results": 3
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 4693,
+     "impressions": 5375,
+     "results": 3
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 3566,
+     "impressions": 4177,
+     "results": 2
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 4472,
+     "impressions": 5014,
+     "results": 1
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 1404,
+     "impressions": 1509,
+     "results": 1
+    }
+   ],
+   "ads": [
+    {
+     "name": "청라아크원 김송수",
+     "results": 45,
+     "reach": 46296,
+     "impressions": 110498,
+     "clicks": 4994,
+     "ctr": 4.52
+    }
+   ]
+  },
+  {
+   "id": "120253276873490520",
+   "account": "온티드",
+   "name": "청라아크원 김재근",
+   "status": "active",
+   "start": "2026-11-30",
+   "stop": "2026-12-25",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 38,
+   "reach": 38430,
+   "impressions": 87483,
+   "frequency": 2.28,
+   "clicks": 3660,
+   "ctr": 4.18,
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "reach": 1501,
+     "impressions": 1562,
+     "results": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 2839,
+     "impressions": 3057,
+     "results": 2
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 2105,
+     "impressions": 2249,
+     "results": 70
+    },
+    {
+     "date": "2026-12-03",
+     "reach": 3709,
+     "impressions": 4037,
+     "results": 5
+    },
+    {
+     "date": "2026-12-04",
+     "reach": 4555,
+     "impressions": 4943,
+     "results": 226
+    },
+    {
+     "date": "2026-12-05",
+     "reach": 4513,
+     "impressions": 4968,
+     "results": 2
+    },
+    {
+     "date": "2026-12-06",
+     "reach": 3282,
+     "impressions": 3749,
+     "results": 4
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 3014,
+     "impressions": 3321,
+     "results": 1
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 2956,
+     "impressions": 3157,
+     "results": 2
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 2711,
+     "impressions": 3072,
+     "results": 142
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 2777,
+     "impressions": 3107,
+     "results": 1
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 3865,
+     "impressions": 4203,
+     "results": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 3956,
+     "impressions": 4411,
+     "results": 2
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 4246,
+     "impressions": 4819,
+     "results": 2
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 3209,
+     "impressions": 3564,
+     "results": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 3756,
+     "impressions": 4250,
+     "results": 2
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 3394,
+     "impressions": 3732,
+     "results": 150
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 3470,
+     "impressions": 3871,
+     "results": 2
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 3396,
+     "impressions": 3687,
+     "results": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 3537,
+     "impressions": 4226,
+     "results": 185
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 3849,
+     "impressions": 4350,
+     "results": 3
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 3621,
+     "impressions": 4079,
+     "results": 3
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 3287,
+     "impressions": 3725,
+     "results": 3
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 1273,
+     "impressions": 1344,
+     "results": 52
+    }
+   ],
+   "ads": [
+    {
+     "name": "청라아크원 김재근",
+     "results": 38,
+     "reach": 38430,
+     "impressions": 87483,
+     "clicks": 3660,
+     "ctr": 4.18
+    }
+   ]
+  },
+  {
+   "id": "120253339418490520",
+   "account": "온티드",
+   "name": "양주옥정디에트르 한소희2",
+   "status": "active",
+   "start": "2026-12-03",
+   "stop": "2026-12-27",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 37,
+   "reach": 10207,
+   "impressions": 16430,
+   "frequency": 1.61,
+   "clicks": 408,
+   "ctr": 2.48,
+   "daily": [
+    {
+     "date": "2026-12-03",
+     "reach": 507,
+     "impressions": 582,
+     "results": 1
+    },
+    {
+     "date": "2026-12-04",
+     "reach": 1147,
+     "impressions": 1289,
+     "results": 2
+    },
+    {
+     "date": "2026-12-05",
+     "reach": 1068,
+     "impressions": 1223,
+     "results": 2
+    },
+    {
+     "date": "2026-12-06",
+     "reach": 1339,
+     "impressions": 1453,
+     "results": 3
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 1093,
+     "impressions": 1150,
+     "results": 2
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 785,
+     "impressions": 886,
+     "results": 16
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 730,
+     "impressions": 824,
+     "results": 1
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 814,
+     "impressions": 898,
+     "results": 4
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 738,
+     "impressions": 794,
+     "results": 5
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 560,
+     "impressions": 636,
+     "results": 3
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 607,
+     "impressions": 665,
+     "results": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 551,
+     "impressions": 602,
+     "results": 2
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 624,
+     "impressions": 687,
+     "results": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 645,
+     "impressions": 689,
+     "results": 8
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 593,
+     "impressions": 654,
+     "results": 16
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 572,
+     "impressions": 636,
+     "results": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 480,
+     "impressions": 527,
+     "results": 1
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 490,
+     "impressions": 542,
+     "results": 3
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 661,
+     "impressions": 753,
+     "results": 21
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 737,
+     "impressions": 806,
+     "results": 4
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 122,
+     "impressions": 134,
+     "results": 1
+    }
+   ],
+   "ads": [
+    {
+     "name": "한소희2_소재A",
+     "results": 37,
+     "reach": 9558,
+     "impressions": 15387,
+     "clicks": 381,
+     "ctr": 2.48
+    },
+    {
+     "name": "한소희2_소재B",
+     "results": 27,
+     "reach": 809,
+     "impressions": 941,
+     "clicks": 27,
+     "ctr": 2.87
+    },
+    {
+     "name": "한소희2_소재C",
+     "results": 0,
+     "reach": 94,
+     "impressions": 102,
+     "clicks": 0,
+     "ctr": 0.0
+    }
+   ]
+  },
+  {
+   "id": "120253356607120520",
+   "account": "온티드",
+   "name": "향남롯데캐슬 박덕숙",
+   "status": "active",
+   "start": "2026-12-04",
+   "stop": "2026-12-27",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 10,
+   "reach": 13453,
+   "impressions": 17124,
+   "frequency": 1.27,
+   "clicks": 476,
+   "ctr": 2.78,
+   "daily": [
+    {
+     "date": "2026-12-04",
+     "reach": 434,
+     "impressions": 475,
+     "results": 1
+    },
+    {
+     "date": "2026-12-05",
+     "reach": 909,
+     "impressions": 967,
+     "results": 3
+    },
+    {
+     "date": "2026-12-06",
+     "reach": 1056,
+     "impressions": 1146,
+     "results": 2
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 870,
+     "impressions": 964,
+     "results": 22
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 702,
+     "impressions": 752,
+     "results": 26
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 977,
+     "impressions": 1029,
+     "results": 1
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 1073,
+     "impressions": 1149,
+     "results": 31
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 1168,
+     "impressions": 1342,
+     "results": 41
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 733,
+     "impressions": 776,
+     "results": 20
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 619,
+     "impressions": 656,
+     "results": 17
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 613,
+     "impressions": 647,
+     "results": 15
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 529,
+     "impressions": 576,
+     "results": 22
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 450,
+     "impressions": 481,
+     "results": 9
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 369,
+     "impressions": 387,
+     "results": 9
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 172,
+     "impressions": 175,
+     "results": 4
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 409,
+     "impressions": 440,
+     "results": 8
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 3238,
+     "impressions": 3567,
+     "results": 3
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 1458,
+     "impressions": 1595,
+     "results": 42
+    }
+   ],
+   "ads": [
+    {
+     "name": "향남롯데캐슬 박덕숙",
+     "results": 10,
+     "reach": 13453,
+     "impressions": 17124,
+     "clicks": 476,
+     "ctr": 2.78
+    }
+   ]
+  },
+  {
+   "id": "120253453891750520",
+   "account": "온티드",
+   "name": "GD메트로타워 이상돈",
+   "status": "active",
+   "start": "2026-12-10",
+   "stop": "2026-12-25",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 13,
+   "reach": 9214,
+   "impressions": 12854,
+   "frequency": 1.4,
+   "clicks": 303,
+   "ctr": 2.36,
+   "daily": [
+    {
+     "date": "2026-12-10",
+     "reach": 413,
+     "impressions": 440,
+     "results": 1
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 772,
+     "impressions": 854,
+     "results": 10
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 733,
+     "impressions": 799,
+     "results": 2
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 820,
+     "impressions": 864,
+     "results": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 658,
+     "impressions": 685,
+     "results": 11
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 579,
+     "impressions": 614,
+     "results": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 686,
+     "impressions": 764,
+     "results": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 687,
+     "impressions": 722,
+     "results": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 560,
+     "impressions": 609,
+     "results": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 918,
+     "impressions": 979,
+     "results": 3
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 1784,
+     "impressions": 1913,
+     "results": 1
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 1464,
+     "impressions": 1582,
+     "results": 1
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 1351,
+     "impressions": 1497,
+     "results": 36
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 500,
+     "impressions": 532,
+     "results": 6
+    }
+   ],
+   "ads": [
+    {
+     "name": "GD메트로타워 이상돈",
+     "results": 7,
+     "reach": 6271,
+     "impressions": 8580,
+     "clicks": 224,
+     "ctr": 2.61
+    },
+    {
+     "name": "GD메트로타워 이상돈",
+     "results": 6,
+     "reach": 3186,
+     "impressions": 4274,
+     "clicks": 79,
+     "ctr": 1.85
+    }
+   ]
+  },
+  {
+   "id": "120253455896820520",
+   "account": "온티드",
+   "name": "양주라피네트 강보람이사",
+   "status": "active",
+   "start": "2026-12-10",
+   "stop": "2026-12-31",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 16,
+   "reach": 3813,
+   "impressions": 6668,
+   "frequency": 1.75,
+   "clicks": 126,
+   "ctr": 1.89,
+   "daily": [
+    {
+     "date": "2026-12-10",
+     "reach": 310,
+     "impressions": 364,
+     "results": 6
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 741,
+     "impressions": 899,
+     "results": 12
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 589,
+     "impressions": 692,
+     "results": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 436,
+     "impressions": 545,
+     "results": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 463,
+     "impressions": 510,
+     "results": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 456,
+     "impressions": 541,
+     "results": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 407,
+     "impressions": 452,
+     "results": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 457,
+     "impressions": 516,
+     "results": 3
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 340,
+     "impressions": 377,
+     "results": 2
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 373,
+     "impressions": 419,
+     "results": 1
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 381,
+     "impressions": 431,
+     "results": 9
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 299,
+     "impressions": 336,
+     "results": 1
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 377,
+     "impressions": 423,
+     "results": 3
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 144,
+     "impressions": 163,
+     "results": 1
+    }
+   ],
+   "ads": [
+    {
+     "name": "새 잠재 고객 광고",
+     "results": 16,
+     "reach": 3813,
+     "impressions": 6668,
+     "clicks": 126,
+     "ctr": 1.89
+    }
+   ]
+  },
+  {
+   "id": "120253474352620520",
+   "account": "온티드",
+   "name": "마석역더리브센트럴 오승현",
+   "status": "active",
+   "start": "2026-12-11",
+   "stop": "2027-01-10",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 14,
+   "reach": 13131,
+   "impressions": 18106,
+   "frequency": 1.38,
+   "clicks": 544,
+   "ctr": 3.0,
+   "daily": [
+    {
+     "date": "2026-12-11",
+     "reach": 373,
+     "impressions": 424,
+     "results": 2
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 788,
+     "impressions": 871,
+     "results": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 1803,
+     "impressions": 2057,
+     "results": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 1704,
+     "impressions": 1874,
+     "results": 62
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 1501,
+     "impressions": 1659,
+     "results": 2
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 1543,
+     "impressions": 1656,
+     "results": 2
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 1189,
+     "impressions": 1308,
+     "results": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 1408,
+     "impressions": 1569,
+     "results": 2
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 1083,
+     "impressions": 1226,
+     "results": 2
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 1214,
+     "impressions": 1405,
+     "results": 2
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 1652,
+     "impressions": 1806,
+     "results": 1
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 1483,
+     "impressions": 1578,
+     "results": 43
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 635,
+     "impressions": 673,
+     "results": 18
+    }
+   ],
+   "ads": [
+    {
+     "name": "마석역더리브센트럴 오승현",
+     "results": 14,
+     "reach": 13131,
+     "impressions": 18106,
+     "clicks": 544,
+     "ctr": 3.0
+    }
+   ]
+  },
+  {
+   "id": "120253476054860520",
+   "account": "온티드",
+   "name": "제일풍경채 광주 포에듀 김정은",
+   "status": "active",
+   "start": "2026-12-11",
+   "stop": "2026-12-26",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 11,
+   "reach": 11432,
+   "impressions": 15416,
+   "frequency": 1.35,
+   "clicks": 465,
+   "ctr": 3.02,
+   "daily": [
+    {
+     "date": "2026-12-11",
+     "reach": 252,
+     "impressions": 271,
+     "results": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 724,
+     "impressions": 849,
+     "results": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 738,
+     "impressions": 815,
+     "results": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 1079,
+     "impressions": 1170,
+     "results": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 1868,
+     "impressions": 2071,
+     "results": 70
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 2164,
+     "impressions": 2285,
+     "results": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 1723,
+     "impressions": 1861,
+     "results": 52
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 1245,
+     "impressions": 1363,
+     "results": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 791,
+     "impressions": 866,
+     "results": 3
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 747,
+     "impressions": 802,
+     "results": 20
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 1103,
+     "impressions": 1153,
+     "results": 45
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 1205,
+     "impressions": 1259,
+     "results": 1
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 593,
+     "impressions": 651,
+     "results": 1
+    }
+   ],
+   "ads": [
+    {
+     "name": "제일풍경채 광주 포에듀 김정은",
+     "results": 11,
+     "reach": 11432,
+     "impressions": 15416,
+     "clicks": 465,
+     "ctr": 3.02
+    }
+   ]
+  },
+  {
+   "id": "120253492645050520",
+   "account": "온티드",
+   "name": "경기광주 제일풍경채 조미순",
+   "status": "active",
+   "start": "2026-12-13",
+   "stop": "2027-01-15",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 5,
+   "reach": 6236,
+   "impressions": 8291,
+   "frequency": 1.33,
+   "clicks": 158,
+   "ctr": 1.91,
+   "daily": [
+    {
+     "date": "2026-12-15",
+     "reach": 724,
+     "impressions": 804,
+     "results": 2
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 1301,
+     "impressions": 1448,
+     "results": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 1184,
+     "impressions": 1322,
+     "results": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 956,
+     "impressions": 1041,
+     "results": 19
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 985,
+     "impressions": 997,
+     "results": 1
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 898,
+     "impressions": 935,
+     "results": 21
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 703,
+     "impressions": 729,
+     "results": 11
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 757,
+     "impressions": 809,
+     "results": 11
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 195,
+     "impressions": 206,
+     "results": 3
+    }
+   ],
+   "ads": [
+    {
+     "name": "경기광주 제일풍경채 조미순",
+     "results": 5,
+     "reach": 6236,
+     "impressions": 8291,
+     "clicks": 158,
+     "ctr": 1.91
+    }
+   ]
+  },
+  {
+   "id": "120253531677730520",
+   "account": "온티드",
+   "name": "양주옥정디에트르2 윤정빈",
+   "status": "active",
+   "start": "2026-12-15",
+   "stop": "2026-12-28",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 5,
+   "reach": 6842,
+   "impressions": 10187,
+   "frequency": 1.49,
+   "clicks": 218,
+   "ctr": 2.14,
+   "daily": [
+    {
+     "date": "2026-12-15",
+     "reach": 1661,
+     "impressions": 1986,
+     "results": 39
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 2136,
+     "impressions": 2634,
+     "results": 57
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 2111,
+     "impressions": 2412,
+     "results": 3
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 531,
+     "impressions": 612,
+     "results": 16
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 488,
+     "impressions": 598,
+     "results": 14
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 553,
+     "impressions": 650,
+     "results": 1
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 473,
+     "impressions": 615,
+     "results": 12
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 422,
+     "impressions": 510,
+     "results": 1
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 144,
+     "impressions": 170,
+     "results": 6
+    }
+   ],
+   "ads": [
+    {
+     "name": "양주옥정디에트르2 윤정빈",
+     "results": 5,
+     "reach": 6842,
+     "impressions": 10187,
+     "clicks": 218,
+     "ctr": 2.14
+    }
+   ]
+  },
+  {
+   "id": "120253550146030520",
+   "account": "온티드",
+   "name": "경기광주 제일풍경채 김태석 2",
+   "status": "active",
+   "start": "2026-12-16",
+   "stop": "2026-12-26",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 8,
+   "reach": 13914,
+   "impressions": 20729,
+   "frequency": 1.49,
+   "clicks": 393,
+   "ctr": 1.9,
+   "daily": [
+    {
+     "date": "2026-12-16",
+     "reach": 3770,
+     "impressions": 4486,
+     "results": 1
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 5203,
+     "impressions": 6175,
+     "results": 5
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 1231,
+     "impressions": 1491,
+     "results": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 1558,
+     "impressions": 2012,
+     "results": 54
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 1569,
+     "impressions": 1879,
+     "results": 37
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 1626,
+     "impressions": 1894,
+     "results": 1
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 1806,
+     "impressions": 2085,
+     "results": 39
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 654,
+     "impressions": 707,
+     "results": 14
+    }
+   ],
+   "ads": [
+    {
+     "name": "경기광주 제일풍경채 김태석 2",
+     "results": 8,
+     "reach": 13914,
+     "impressions": 20729,
+     "clicks": 393,
+     "ctr": 1.9
+    }
+   ]
+  },
+  {
+   "id": "120253550935680520",
+   "account": "온티드",
+   "name": "첨단3지구 제일풍경채 사이드 김태영",
+   "status": "active",
+   "start": "2026-12-16",
+   "stop": "2027-01-16",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 1,
+   "reach": 1835,
+   "impressions": 2417,
+   "frequency": 1.32,
+   "clicks": 48,
+   "ctr": 1.99,
+   "daily": [
+    {
+     "date": "2026-12-16",
+     "reach": 142,
+     "impressions": 154,
+     "results": 5
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 217,
+     "impressions": 248,
+     "results": 3
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 199,
+     "impressions": 242,
+     "results": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 175,
+     "impressions": 195,
+     "results": 0
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 334,
+     "impressions": 380,
+     "results": 6
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 425,
+     "impressions": 491,
+     "results": 16
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 478,
+     "impressions": 528,
+     "results": 14
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 169,
+     "impressions": 179,
+     "results": 1
+    }
+   ],
+   "ads": [
+    {
+     "name": "첨단3지구 제일풍경채 사이드 김태영",
+     "results": 1,
+     "reach": 1835,
+     "impressions": 2417,
+     "clicks": 48,
+     "ctr": 1.99
+    }
+   ]
+  },
+  {
+   "id": "120253601021890520",
+   "account": "온티드",
+   "name": "펜타힐즈 하은수실장",
+   "status": "active",
+   "start": "2026-12-18",
+   "stop": "2027-01-17",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 2,
+   "reach": 7878,
+   "impressions": 10651,
+   "frequency": 1.35,
+   "clicks": 336,
+   "ctr": 3.15,
+   "daily": [
+    {
+     "date": "2026-12-19",
+     "reach": 2004,
+     "impressions": 2140,
+     "results": 75
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 2687,
+     "impressions": 3093,
+     "results": 88
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 1098,
+     "impressions": 1216,
+     "results": 1
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 2704,
+     "impressions": 3019,
+     "results": 1
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 1083,
+     "impressions": 1183,
+     "results": 42
+    }
+   ],
+   "ads": [
+    {
+     "name": "펜타힐즈 하은수실장",
+     "results": 2,
+     "reach": 7878,
+     "impressions": 10651,
+     "clicks": 336,
+     "ctr": 3.15
+    }
+   ]
+  },
+  {
+   "id": "120253624672330520",
+   "account": "온티드",
+   "name": "청라아크원 임수정 2",
+   "status": "active",
+   "start": "2026-12-20",
+   "stop": "2026-12-31",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 2,
+   "reach": 872,
+   "impressions": 1341,
+   "frequency": 1.54,
+   "clicks": 19,
+   "ctr": 1.42,
+   "daily": [
+    {
+     "date": "2026-12-20",
+     "reach": 238,
+     "impressions": 285,
+     "results": 3
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 348,
+     "impressions": 476,
+     "results": 1
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 340,
+     "impressions": 463,
+     "results": 1
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 101,
+     "impressions": 117,
+     "results": 3
+    }
+   ],
+   "ads": [
+    {
+     "name": "청라아크원 임수정 2",
+     "results": 2,
+     "reach": 872,
+     "impressions": 1341,
+     "clicks": 19,
+     "ctr": 1.42
+    }
+   ]
+  },
+  {
+   "id": "120253637057500520",
+   "account": "온티드",
+   "name": "가야역 롯데캐슬 스카이엘 임정서 부장",
+   "status": "active",
+   "start": "2026-12-21",
+   "stop": "2027-01-17",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 1,
+   "reach": 585,
+   "impressions": 755,
+   "frequency": 1.29,
+   "clicks": 12,
+   "ctr": 1.59,
+   "daily": [
+    {
+     "date": "2026-12-21",
+     "reach": 176,
+     "impressions": 199,
+     "results": 1
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 347,
+     "impressions": 419,
+     "results": 1
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 122,
+     "impressions": 137,
+     "results": 1
+    }
+   ],
+   "ads": [
+    {
+     "name": "가야역 롯데캐슬 스카이엘 임정서 부장",
+     "results": 1,
+     "reach": 585,
+     "impressions": 755,
+     "clicks": 12,
+     "ctr": 1.59
+    }
+   ]
+  },
+  {
+   "id": "120253637549910520",
+   "account": "온티드",
+   "name": "검단 엘리프 포레듀 유영대 팀장 2",
+   "status": "active",
+   "start": "2026-12-21",
+   "stop": "2027-01-14",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 3,
+   "reach": 3202,
+   "impressions": 3749,
+   "frequency": 1.17,
+   "clicks": 99,
+   "ctr": 2.64,
+   "daily": [
+    {
+     "date": "2026-12-21",
+     "reach": 321,
+     "impressions": 342,
+     "results": 2
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 2049,
+     "impressions": 2273,
+     "results": 1
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 1091,
+     "impressions": 1134,
+     "results": 36
+    }
+   ],
+   "ads": [
+    {
+     "name": "검단 엘리프 포레듀 유영대 팀장 2",
+     "results": 3,
+     "reach": 3202,
+     "impressions": 3749,
+     "clicks": 99,
+     "ctr": 2.64
+    }
+   ]
+  },
+  {
+   "id": "120253649694590520",
+   "account": "온티드",
+   "name": "송도대광로제비앙모아엘가 김현건 2",
+   "status": "active",
+   "start": "2026-12-22",
+   "stop": "2027-01-21",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 2,
+   "reach": 1599,
+   "impressions": 1788,
+   "frequency": 1.12,
+   "clicks": 64,
+   "ctr": 3.58,
+   "daily": [
+    {
+     "date": "2026-12-22",
+     "reach": 1096,
+     "impressions": 1183,
+     "results": 2
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 593,
+     "impressions": 605,
+     "results": 26
+    }
+   ],
+   "ads": [
+    {
+     "name": "송도대광로제비앙모아엘가 김현건 2",
+     "results": 2,
+     "reach": 1599,
+     "impressions": 1788,
+     "clicks": 64,
+     "ctr": 3.58
+    }
+   ]
+  },
+  {
+   "id": "120253650034650520",
+   "account": "온티드",
+   "name": "김별과장 챔피언스",
+   "status": "active",
+   "start": "2026-12-22",
+   "stop": "2027-01-04",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 8,
+   "reach": 840,
+   "impressions": 1018,
+   "frequency": 1.21,
+   "clicks": 8,
+   "ctr": 0.79,
+   "daily": [
+    {
+     "date": "2026-12-22",
+     "reach": 624,
+     "impressions": 713,
+     "results": 4
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 258,
+     "impressions": 305,
+     "results": 4
+    }
+   ],
+   "ads": [
+    {
+     "name": "김별과장 챔피언스-최권호 대표",
+     "results": 8,
+     "reach": 847,
+     "impressions": 1018,
+     "clicks": 8,
+     "ctr": 0.79
+    }
+   ]
+  },
+  {
+   "id": "120253650068880520",
+   "account": "온티드",
+   "name": "산곡역 자이 힐스테이트 허수경 팀장님",
+   "status": "active",
+   "start": "2026-12-22",
+   "stop": "2027-01-11",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 1,
+   "reach": 628,
+   "impressions": 709,
+   "frequency": 1.13,
+   "clicks": 7,
+   "ctr": 0.99,
+   "daily": [
+    {
+     "date": "2026-12-22",
+     "reach": 443,
+     "impressions": 505,
+     "results": 1
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 195,
+     "impressions": 204,
+     "results": 3
+    }
+   ],
+   "ads": [
+    {
+     "name": "산곡역 자이 힐스테이트 허수경 팀장님",
+     "results": 1,
+     "reach": 628,
+     "impressions": 709,
+     "clicks": 7,
+     "ctr": 0.99
+    }
+   ]
+  },
+  {
+   "id": "120253652237540520",
+   "account": "온티드",
+   "name": "송도 대광로제비앙 김현건 기존영상 2",
+   "status": "active",
+   "start": "2026-12-22",
+   "stop": "2027-01-21",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 35,
+   "reach": 1168,
+   "impressions": 1315,
+   "frequency": 1.13,
+   "clicks": 35,
+   "ctr": 2.66,
+   "daily": [
+    {
+     "date": "2026-12-22",
+     "reach": 634,
+     "impressions": 698,
+     "results": 19
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 579,
+     "impressions": 617,
+     "results": 16
+    }
+   ],
+   "ads": [
+    {
+     "name": "송도 대광로제비앙 김현건 기존영상 2",
+     "results": 35,
+     "reach": 1168,
+     "impressions": 1315,
+     "clicks": 35,
+     "ctr": 2.66
+    }
+   ]
+  },
+  {
+   "id": "120253652328770520",
+   "account": "온티드",
+   "name": "권호 자사광고",
+   "status": "active",
+   "start": "2026-12-22",
+   "stop": "2027-01-17",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 9,
+   "reach": 172,
+   "impressions": 209,
+   "frequency": 1.22,
+   "clicks": 9,
+   "ctr": 4.31,
+   "daily": [
+    {
+     "date": "2026-12-22",
+     "reach": 103,
+     "impressions": 111,
+     "results": 3
+    },
+    {
+     "date": "2026-12-23",
+     "reach": 81,
+     "impressions": 98,
+     "results": 6
+    }
+   ],
+   "ads": [
+    {
+     "name": "권호 자사광고",
+     "results": 9,
+     "reach": 172,
+     "impressions": 209,
+     "clicks": 9,
+     "ctr": 4.31
+    }
+   ]
+  },
+  {
+   "id": "120249457170370520",
+   "account": "온티드",
+   "name": "동탄 헤리움 센트럴",
+   "status": "paused",
+   "start": "2026-06-18",
+   "stop": "2026-07-30",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 5,
+   "reach": 1586,
+   "impressions": 2293,
+   "frequency": 1.45,
+   "clicks": 40,
+   "ctr": 1.74,
+   "daily": [],
+   "ads": [
+    {
+     "name": "동탄 헤리움 센트럴",
+     "results": 5,
+     "reach": 1586,
+     "impressions": 2293,
+     "clicks": 40,
+     "ctr": 1.74
+    }
+   ]
+  },
+  {
+   "id": "120250608141350520",
+   "account": "온티드",
+   "name": "신풍역 트라움시티",
+   "status": "paused",
+   "start": "2026-07-08",
+   "stop": "2026-08-07",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 13,
+   "reach": 1630,
+   "impressions": 2458,
+   "frequency": 1.51,
+   "clicks": 89,
+   "ctr": 3.62,
+   "daily": [],
+   "ads": [
+    {
+     "name": "신풍역 트라움시티",
+     "results": 13,
+     "reach": 1630,
+     "impressions": 2458,
+     "clicks": 89,
+     "ctr": 3.62
+    }
+   ]
+  },
+  {
+   "id": "120251172410810520",
+   "account": "온티드",
+   "name": "분양상담사 자사광고",
+   "status": "paused",
+   "start": "2026-07-30",
+   "stop": "2026-08-08",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 78,
+   "reach": 4368,
+   "impressions": 7345,
+   "frequency": 1.68,
+   "clicks": 78,
+   "ctr": 1.06,
+   "daily": [],
+   "ads": [
+    {
+     "name": "분양상담사",
+     "results": 78,
+     "reach": 4368,
+     "impressions": 7345,
+     "clicks": 78,
+     "ctr": 1.06
+    }
+   ]
+  },
+  {
+   "id": "120251216666490520",
+   "account": "온티드",
+   "name": "역곡 엘리프",
+   "status": "paused",
+   "start": "2026-08-01",
+   "stop": "2026-09-01",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 3,
+   "reach": 2225,
+   "impressions": 2942,
+   "frequency": 1.32,
+   "clicks": 44,
+   "ctr": 1.5,
+   "daily": [],
+   "ads": [
+    {
+     "name": "역곡 엘리프",
+     "results": 3,
+     "reach": 2225,
+     "impressions": 2942,
+     "clicks": 44,
+     "ctr": 1.5
+    }
+   ]
+  },
+  {
+   "id": "120251251354830520",
+   "account": "온티드",
+   "name": "역곡 엘리프 신소진",
+   "status": "paused",
+   "start": "2026-08-03",
+   "stop": "2026-09-01",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 82,
+   "reach": 17296,
+   "impressions": 33980,
+   "frequency": 1.96,
+   "clicks": 772,
+   "ctr": 2.27,
+   "daily": [],
+   "ads": [
+    {
+     "name": "역곡 엘리프",
+     "results": 82,
+     "reach": 17296,
+     "impressions": 33980,
+     "clicks": 772,
+     "ctr": 2.27
+    }
+   ]
+  },
+  {
+   "id": "120251303012980520",
+   "account": "온티드",
+   "name": "신풍역 트라움시티 - 시간설정",
+   "status": "paused",
+   "start": "2026-08-05",
+   "stop": "2026-08-11",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 5,
+   "reach": 1495,
+   "impressions": 2014,
+   "frequency": 1.35,
+   "clicks": 76,
+   "ctr": 3.77,
+   "daily": [],
+   "ads": [
+    {
+     "name": "신풍역 트라움시티 시간설정",
+     "results": 5,
+     "reach": 1495,
+     "impressions": 2014,
+     "clicks": 76,
+     "ctr": 3.77
+    }
+   ]
+  },
+  {
+   "id": "120251496295250520",
+   "account": "온티드",
+   "name": "신검단 로얄 파크시티",
+   "status": "paused",
+   "start": "2026-08-12",
+   "stop": "2026-09-12",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 1,
+   "reach": 1324,
+   "impressions": 1735,
+   "frequency": 1.31,
+   "clicks": 22,
+   "ctr": 1.27,
+   "daily": [],
+   "ads": [
+    {
+     "name": "신검단 로얄 파크시티",
+     "results": 1,
+     "reach": 1324,
+     "impressions": 1735,
+     "clicks": 22,
+     "ctr": 1.27
+    }
+   ]
+  },
+  {
+   "id": "120251556734080520",
+   "account": "온티드",
+   "name": "북수원디에트르 정옥화팀장 재송출",
+   "status": "paused",
+   "start": "2026-08-14",
+   "stop": "2026-08-21",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 2,
+   "reach": 1944,
+   "impressions": 2163,
+   "frequency": 1.11,
+   "clicks": 32,
+   "ctr": 1.48,
+   "daily": [],
+   "ads": [
+    {
+     "name": "북수원디에트르 정옥화팀장 재송출",
+     "results": 2,
+     "reach": 1944,
+     "impressions": 2163,
+     "clicks": 32,
+     "ctr": 1.48
+    }
+   ]
+  },
+  {
+   "id": "120251568460170520",
+   "account": "온티드",
+   "name": "덕소역 더블뷰 한강",
+   "status": "paused",
+   "start": "2026-08-14",
+   "stop": "2026-09-14",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 1,
+   "reach": 27,
+   "impressions": 27,
+   "frequency": 1.0,
+   "clicks": 1,
+   "ctr": 3.7,
+   "daily": [],
+   "ads": [
+    {
+     "name": "덕소역 더블뷰 한강",
+     "results": 1,
+     "reach": 27,
+     "impressions": 27,
+     "clicks": 1,
+     "ctr": 3.7
+    }
+   ]
+  },
+  {
+   "id": "120251570550440520",
+   "account": "온티드",
+   "name": "덕소역 더블뷰 한강 - 예산 수정",
+   "status": "paused",
+   "start": "2026-08-14",
+   "stop": "2026-09-14",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 1,
+   "reach": 762,
+   "impressions": 868,
+   "frequency": 1.14,
+   "clicks": 27,
+   "ctr": 3.11,
+   "daily": [],
+   "ads": [
+    {
+     "name": "덕소역 더블뷰 한강",
+     "results": 1,
+     "reach": 762,
+     "impressions": 868,
+     "clicks": 27,
+     "ctr": 3.11
+    }
+   ]
+  },
+  {
+   "id": "120251589180320520",
+   "account": "온티드",
+   "name": "북수원 디에트르 정옥화 2",
+   "status": "paused",
+   "start": "2026-08-15",
+   "stop": "2026-08-21",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 26,
+   "reach": 16306,
+   "impressions": 22807,
+   "frequency": 1.4,
+   "clicks": 399,
+   "ctr": 1.75,
+   "daily": [],
+   "ads": [
+    {
+     "name": "북수원 디에트르 정옥화 2",
+     "results": 26,
+     "reach": 16306,
+     "impressions": 22807,
+     "clicks": 399,
+     "ctr": 1.75
+    }
+   ]
+  },
+  {
+   "id": "120251665744740520",
+   "account": "온티드",
+   "name": "온티드 비즈니스 캠페인",
+   "status": "paused",
+   "start": "2026-08-18",
+   "stop": "2026-08-23",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 510,
+   "reach": 24326,
+   "impressions": 92090,
+   "frequency": 3.79,
+   "clicks": 510,
+   "ctr": 0.55,
+   "daily": [],
+   "ads": [
+    {
+     "name": "온티드 비즈니스 광고",
+     "results": 510,
+     "reach": 24326,
+     "impressions": 92090,
+     "clicks": 510,
+     "ctr": 0.55
+    }
+   ]
+  },
+  {
+   "id": "120251813087220520",
+   "account": "온티드",
+   "name": "강릉우미린",
+   "status": "paused",
+   "start": "2026-08-28",
+   "stop": "2026-09-28",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 20,
+   "reach": 9951,
+   "impressions": 19120,
+   "frequency": 1.92,
+   "clicks": 240,
+   "ctr": 1.26,
+   "daily": [],
+   "ads": [
+    {
+     "name": "강릉우미린",
+     "results": 20,
+     "reach": 9951,
+     "impressions": 19120,
+     "clicks": 240,
+     "ctr": 1.26
+    }
+   ]
+  },
+  {
+   "id": "120251813163620520",
+   "account": "온티드",
+   "name": "오산헤리티지자이",
+   "status": "paused",
+   "start": "2026-08-28",
+   "stop": "2026-09-28",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 12,
+   "reach": 3843,
+   "impressions": 5551,
+   "frequency": 1.44,
+   "clicks": 59,
+   "ctr": 1.06,
+   "daily": [],
+   "ads": [
+    {
+     "name": "오산헤리티지자이",
+     "results": 12,
+     "reach": 3843,
+     "impressions": 5551,
+     "clicks": 59,
+     "ctr": 1.06
+    }
+   ]
+  },
+  {
+   "id": "120251844514350520",
+   "account": "온티드",
+   "name": "양주 옥정 라피네트 캠페인 1번",
+   "status": "",
+   "start": "2026-07-26",
+   "stop": "",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 6,
+   "reach": 699,
+   "impressions": 1155,
+   "frequency": 1.65,
+   "clicks": 6,
+   "ctr": 0.52,
+   "daily": [],
+   "ads": [
+    {
+     "name": "새 잠재 고객 광고",
+     "results": 6,
+     "reach": 699,
+     "impressions": 1155,
+     "clicks": 6,
+     "ctr": 0.52
+    }
+   ]
+  },
+  {
+   "id": "120251844551390520",
+   "account": "온티드",
+   "name": "양주 옥정 라피네트 2",
+   "status": "",
+   "start": "2026-07-26",
+   "stop": "",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 43,
+   "reach": 1751,
+   "impressions": 2343,
+   "frequency": 1.34,
+   "clicks": 43,
+   "ctr": 1.84,
+   "daily": [],
+   "ads": [
+    {
+     "name": "양주 옥정 라피네트 캠페인 2번",
+     "results": 43,
+     "reach": 1751,
+     "impressions": 2343,
+     "clicks": 43,
+     "ctr": 1.84
+    }
+   ]
+  },
+  {
+   "id": "120251846013940520",
+   "account": "온티드",
+   "name": "하남 베라시떼",
+   "status": "",
+   "start": "2026-07-26",
+   "stop": "",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 83,
+   "reach": 12386,
+   "impressions": 23028,
+   "frequency": 1.86,
+   "clicks": 879,
+   "ctr": 3.82,
+   "daily": [],
+   "ads": [
+    {
+     "name": "하남 베라시떼",
+     "results": 83,
+     "reach": 12386,
+     "impressions": 23028,
+     "clicks": 879,
+     "ctr": 3.82
+    }
+   ]
+  },
+  {
+   "id": "120251859921740520",
+   "account": "온티드",
+   "name": "설악 디엘본 인지도",
+   "status": "",
+   "start": "2026-07-26",
+   "stop": "",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 12,
+   "reach": 25245,
+   "impressions": 31912,
+   "frequency": 1.26,
+   "clicks": 12,
+   "ctr": 0.04,
+   "daily": [],
+   "ads": [
+    {
+     "name": "설악 디엘본",
+     "results": 12,
+     "reach": 25245,
+     "impressions": 31912,
+     "clicks": 12,
+     "ctr": 0.04
+    }
+   ]
+  },
+  {
+   "id": "120251879464370520",
+   "account": "온티드",
+   "name": "양주 옥정 라피네트 더 테라스",
+   "status": "paused",
+   "start": "2026-09-02",
+   "stop": "2026-11-10",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 23,
+   "reach": 5658,
+   "impressions": 14268,
+   "frequency": 2.52,
+   "clicks": 309,
+   "ctr": 2.17,
+   "daily": [],
+   "ads": [
+    {
+     "name": "양주 옥정 라피네트 더 테라스",
+     "results": 23,
+     "reach": 5658,
+     "impressions": 14268,
+     "clicks": 309,
+     "ctr": 2.17
+    }
+   ]
+  },
+  {
+   "id": "120251879541960520",
+   "account": "온티드",
+   "name": "양주 옥정 라피네트 더 테라스 2번",
+   "status": "paused",
+   "start": "2026-09-02",
+   "stop": "2026-11-10",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 15,
+   "reach": 10616,
+   "impressions": 15865,
+   "frequency": 1.49,
+   "clicks": 413,
+   "ctr": 2.6,
+   "daily": [],
+   "ads": [
+    {
+     "name": "양주 옥정 라피네트 더 테라스 2번",
+     "results": 15,
+     "reach": 10616,
+     "impressions": 15865,
+     "clicks": 413,
+     "ctr": 2.6
+    }
+   ]
+  },
+  {
+   "id": "120251880452170520",
+   "account": "온티드",
+   "name": "신대방역 더하이브 퍼스트",
+   "status": "paused",
+   "start": "2026-09-02",
+   "stop": "2026-09-28",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 1,
+   "reach": 607,
+   "impressions": 982,
+   "frequency": 1.62,
+   "clicks": 18,
+   "ctr": 1.83,
+   "daily": [],
+   "ads": [
+    {
+     "name": "신대방역 더하이브 퍼스트",
+     "results": 1,
+     "reach": 607,
+     "impressions": 982,
+     "clicks": 18,
+     "ctr": 1.83
+    }
+   ]
+  },
+  {
+   "id": "120252048622890520",
+   "account": "온티드",
+   "name": "수원 아너스빌 타임원 박새록팀장 재송출",
+   "status": "paused",
+   "start": "2026-09-13",
+   "stop": "2026-09-19",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 10,
+   "reach": 3890,
+   "impressions": 5384,
+   "frequency": 1.38,
+   "clicks": 73,
+   "ctr": 1.36,
+   "daily": [],
+   "ads": [
+    {
+     "name": "수원 아너스빌 타임원 박새록팀장 재송출",
+     "results": 10,
+     "reach": 3890,
+     "impressions": 5384,
+     "clicks": 73,
+     "ctr": 1.36
+    }
+   ]
+  },
+  {
+   "id": "120252089967290520",
+   "account": "온티드",
+   "name": "수원 아너스빌 타임원 박새록팀장 재송출2",
+   "status": "",
+   "start": "2026-07-26",
+   "stop": "",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 12,
+   "reach": 469,
+   "impressions": 757,
+   "frequency": 1.61,
+   "clicks": 12,
+   "ctr": 1.59,
+   "daily": [],
+   "ads": [
+    {
+     "name": "수원 아너스빌 타임원 박새록팀장 재송출2",
+     "results": 12,
+     "reach": 469,
+     "impressions": 757,
+     "clicks": 12,
+     "ctr": 1.59
+    }
+   ]
+  },
+  {
+   "id": "120252130109300520",
+   "account": "온티드",
+   "name": "울산 더샵 시에르네",
+   "status": "paused",
+   "start": "2026-09-18",
+   "stop": "2026-10-02",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 2,
+   "reach": 2015,
+   "impressions": 2531,
+   "frequency": 1.26,
+   "clicks": 85,
+   "ctr": 3.36,
+   "daily": [],
+   "ads": [
+    {
+     "name": "울산 더샵 시에르네",
+     "results": 2,
+     "reach": 2015,
+     "impressions": 2531,
+     "clicks": 85,
+     "ctr": 3.36
+    }
+   ]
+  },
+  {
+   "id": "120252168821170520",
+   "account": "온티드",
+   "name": "오산헤리티지자이 윤지윤",
+   "status": "paused",
+   "start": "2026-09-21",
+   "stop": "2026-10-16",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 1,
+   "reach": 811,
+   "impressions": 1034,
+   "frequency": 1.27,
+   "clicks": 12,
+   "ctr": 1.16,
+   "daily": [],
+   "ads": [
+    {
+     "name": "오산헤리티지자이 윤지윤",
+     "results": 1,
+     "reach": 811,
+     "impressions": 1034,
+     "clicks": 12,
+     "ctr": 1.16
+    }
+   ]
+  },
+  {
+   "id": "120252200765560520",
+   "account": "온티드",
+   "name": "오산 헤리티지자이 김정은",
+   "status": "paused",
+   "start": "2026-09-23",
+   "stop": "2026-10-12",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 20,
+   "reach": 3721,
+   "impressions": 6380,
+   "frequency": 1.71,
+   "clicks": 143,
+   "ctr": 2.24,
+   "daily": [],
+   "ads": [
+    {
+     "name": "오산헤리티지자이 김정은",
+     "results": 20,
+     "reach": 3721,
+     "impressions": 6380,
+     "clicks": 143,
+     "ctr": 2.24
+    }
+   ]
+  },
+  {
+   "id": "120252247475000520",
+   "account": "온티드",
+   "name": "학익 포레나",
+   "status": "paused",
+   "start": "2026-09-26",
+   "stop": "2026-10-25",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 8,
+   "reach": 3318,
+   "impressions": 4760,
+   "frequency": 1.43,
+   "clicks": 80,
+   "ctr": 1.68,
+   "daily": [],
+   "ads": [
+    {
+     "name": "학익 포레나",
+     "results": 8,
+     "reach": 3318,
+     "impressions": 4760,
+     "clicks": 80,
+     "ctr": 1.68
+    }
+   ]
+  },
+  {
+   "id": "120252258475220520",
+   "account": "온티드",
+   "name": "학익포레나 2",
+   "status": "paused",
+   "start": "2026-09-27",
+   "stop": "2026-10-11",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 2,
+   "reach": 2989,
+   "impressions": 4958,
+   "frequency": 1.66,
+   "clicks": 110,
+   "ctr": 2.22,
+   "daily": [],
+   "ads": [
+    {
+     "name": "학익포레나 2",
+     "results": 2,
+     "reach": 2989,
+     "impressions": 4958,
+     "clicks": 110,
+     "ctr": 2.22
+    }
+   ]
+  },
+  {
+   "id": "120252372983330520",
+   "account": "온티드",
+   "name": "천안휴먼빌 퍼스트시티 이소라실장1",
+   "status": "paused",
+   "start": "2026-10-04",
+   "stop": "2026-10-24",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 11,
+   "reach": 18864,
+   "impressions": 29313,
+   "frequency": 1.55,
+   "clicks": 246,
+   "ctr": 0.84,
+   "daily": [],
+   "ads": [
+    {
+     "name": "천안휴먼빌 퍼스트시티 이소라실장1",
+     "results": 11,
+     "reach": 18864,
+     "impressions": 29313,
+     "clicks": 246,
+     "ctr": 0.84
+    }
+   ]
+  },
+  {
+   "id": "120252436420430520",
+   "account": "온티드",
+   "name": "포레나 학익 이미지 광고",
+   "status": "paused",
+   "start": "2026-10-08",
+   "stop": "2026-10-15",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 1,
+   "reach": 158,
+   "impressions": 183,
+   "frequency": 1.16,
+   "clicks": 1,
+   "ctr": 0.55,
+   "daily": [],
+   "ads": [
+    {
+     "name": "포레나 학익 이미지 광고",
+     "results": 1,
+     "reach": 158,
+     "impressions": 183,
+     "clicks": 1,
+     "ctr": 0.55
+    }
+   ]
+  },
+  {
+   "id": "120252489927590520",
+   "account": "온티드",
+   "name": "오산헤리티지자이 고재화",
+   "status": "paused",
+   "start": "2026-10-12",
+   "stop": "2026-10-27",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 12,
+   "reach": 3231,
+   "impressions": 5362,
+   "frequency": 1.66,
+   "clicks": 150,
+   "ctr": 2.8,
+   "daily": [],
+   "ads": [
+    {
+     "name": "오산헤리지자이 고재화",
+     "results": 12,
+     "reach": 3231,
+     "impressions": 5362,
+     "clicks": 150,
+     "ctr": 2.8
+    }
+   ]
+  },
+  {
+   "id": "120252496494610520",
+   "account": "온티드",
+   "name": "동탄헤리움 박혜령팀장",
+   "status": "paused",
+   "start": "2026-10-12",
+   "stop": "2026-11-06",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 24,
+   "reach": 12927,
+   "impressions": 19138,
+   "frequency": 1.48,
+   "clicks": 520,
+   "ctr": 2.72,
+   "daily": [],
+   "ads": [
+    {
+     "name": "동탄헤리움 박혜령팀장",
+     "results": 24,
+     "reach": 12927,
+     "impressions": 19138,
+     "clicks": 520,
+     "ctr": 2.72
+    }
+   ]
+  },
+  {
+   "id": "120252537579900520",
+   "account": "온티드",
+   "name": "오산헤리티지자이 박정미",
+   "status": "paused",
+   "start": "2026-10-15",
+   "stop": "2026-12-05",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 47,
+   "reach": 1309,
+   "impressions": 1542,
+   "frequency": 1.18,
+   "clicks": 47,
+   "ctr": 3.05,
+   "daily": [],
+   "ads": [
+    {
+     "name": "오산헤리티지자이 박정미",
+     "results": 47,
+     "reach": 1309,
+     "impressions": 1542,
+     "clicks": 47,
+     "ctr": 3.05
+    }
+   ]
+  },
+  {
+   "id": "120252596148110520",
+   "account": "온티드",
+   "name": "오산헤리티지자이 박정미 재송출",
+   "status": "paused",
+   "start": "2026-10-19",
+   "stop": "2026-11-19",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 1,
+   "reach": 1887,
+   "impressions": 2572,
+   "frequency": 1.36,
+   "clicks": 97,
+   "ctr": 3.77,
+   "daily": [],
+   "ads": [
+    {
+     "name": "오산헤리티지자이 박정미 재송출",
+     "results": 1,
+     "reach": 1887,
+     "impressions": 2572,
+     "clicks": 97,
+     "ctr": 3.77
+    }
+   ]
+  },
+  {
+   "id": "120252612911450520",
+   "account": "온티드",
+   "name": "양주 옥정 라피네트 더 테라스 3번",
+   "status": "paused",
+   "start": "2026-10-20",
+   "stop": "2026-11-10",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 25,
+   "reach": 5869,
+   "impressions": 12432,
+   "frequency": 2.12,
+   "clicks": 340,
+   "ctr": 2.73,
+   "daily": [],
+   "ads": [
+    {
+     "name": "양주 옥정 라피네트 더 테라스",
+     "results": 25,
+     "reach": 5869,
+     "impressions": 12432,
+     "clicks": 340,
+     "ctr": 2.73
+    }
+   ]
+  },
+  {
+   "id": "120252613233100520",
+   "account": "온티드",
+   "name": "천안휴먼빌 퍼스트시티 이소라실장1  이미지",
+   "status": "paused",
+   "start": "2026-10-20",
+   "stop": "2026-10-30",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 28,
+   "reach": 847,
+   "impressions": 1225,
+   "frequency": 1.45,
+   "clicks": 28,
+   "ctr": 2.29,
+   "daily": [],
+   "ads": [
+    {
+     "name": "천안휴먼빌 퍼스트시티 이소라실장1 재송출",
+     "results": 28,
+     "reach": 847,
+     "impressions": 1225,
+     "clicks": 28,
+     "ctr": 2.29
+    }
+   ]
+  },
+  {
+   "id": "120252666727540520",
+   "account": "온티드",
+   "name": "천안 휴먼빌 이소라 신규",
+   "status": "paused",
+   "start": "2026-10-23",
+   "stop": "2026-11-15",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 32,
+   "reach": 1702,
+   "impressions": 2671,
+   "frequency": 1.57,
+   "clicks": 32,
+   "ctr": 1.2,
+   "daily": [],
+   "ads": [
+    {
+     "name": "천안 휴먼빌 이소라 신규",
+     "results": 32,
+     "reach": 1702,
+     "impressions": 2671,
+     "clicks": 32,
+     "ctr": 1.2
+    }
+   ]
+  },
+  {
+   "id": "120252728561300520",
+   "account": "온티드",
+   "name": "송도 유승한내들 센트럴리버 68803912",
+   "status": "paused",
+   "start": "2026-10-27",
+   "stop": "2026-11-26",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 4,
+   "reach": 2647,
+   "impressions": 3416,
+   "frequency": 1.29,
+   "clicks": 99,
+   "ctr": 2.9,
+   "daily": [],
+   "ads": [
+    {
+     "name": "송도 유승한내들 센트럴리버 68803912",
+     "results": 4,
+     "reach": 2647,
+     "impressions": 3416,
+     "clicks": 99,
+     "ctr": 2.9
+    }
+   ]
+  },
+  {
+   "id": "120252758983970520",
+   "account": "온티드",
+   "name": "동탄헤리움 박혜령팀장 홈페이지 총예산",
+   "status": "paused",
+   "start": "2026-10-29",
+   "stop": "2026-11-29",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 74,
+   "reach": 335,
+   "impressions": 550,
+   "frequency": 1.64,
+   "clicks": 74,
+   "ctr": 13.45,
+   "daily": [],
+   "ads": [
+    {
+     "name": "동탄헤리움 박혜령팀장 홈페이지",
+     "results": 74,
+     "reach": 335,
+     "impressions": 550,
+     "clicks": 74,
+     "ctr": 13.45
+    }
+   ]
+  },
+  {
+   "id": "120252778938100520",
+   "account": "온티드",
+   "name": "천안 휴먼빌 이소라 신규 재송출2",
+   "status": "paused",
+   "start": "2026-10-30",
+   "stop": "2026-11-14",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 31,
+   "reach": 2849,
+   "impressions": 8741,
+   "frequency": 3.07,
+   "clicks": 31,
+   "ctr": 0.35,
+   "daily": [],
+   "ads": [
+    {
+     "name": "천안 휴먼빌 이소라 신규 재송출2",
+     "results": 31,
+     "reach": 2849,
+     "impressions": 8741,
+     "clicks": 31,
+     "ctr": 0.35
+    }
+   ]
+  },
+  {
+   "id": "120252779146870520",
+   "account": "온티드",
+   "name": "동탄헤리움 박혜령팀장 이미지송출",
+   "status": "paused",
+   "start": "2026-10-30",
+   "stop": "2026-11-14",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 2,
+   "reach": 6254,
+   "impressions": 8092,
+   "frequency": 1.29,
+   "clicks": 243,
+   "ctr": 3.0,
+   "daily": [],
+   "ads": [
+    {
+     "name": "동탄헤리움 박혜령팀장 이미지송출",
+     "results": 2,
+     "reach": 6254,
+     "impressions": 8092,
+     "clicks": 243,
+     "ctr": 3.0
+    }
+   ]
+  },
+  {
+   "id": "120252829474050520",
+   "account": "온티드",
+   "name": "송도한내들 트래픽  68803912",
+   "status": "paused",
+   "start": "2026-11-02",
+   "stop": "2026-11-26",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 94,
+   "reach": 4121,
+   "impressions": 4743,
+   "frequency": 1.15,
+   "clicks": 94,
+   "ctr": 1.98,
+   "daily": [],
+   "ads": [
+    {
+     "name": "송도한내들 트래픽  68803912",
+     "results": 94,
+     "reach": 4121,
+     "impressions": 4743,
+     "clicks": 94,
+     "ctr": 1.98
+    }
+   ]
+  },
+  {
+   "id": "120252951963960520",
+   "account": "온티드",
+   "name": "오산헤리티지자이 박덕숙",
+   "status": "paused",
+   "start": "2026-11-09",
+   "stop": "2026-12-09",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 16,
+   "reach": 7355,
+   "impressions": 10400,
+   "frequency": 1.41,
+   "clicks": 277,
+   "ctr": 2.66,
+   "daily": [
+    {
+     "date": "2026-11-23",
+     "reach": 378,
+     "impressions": 417,
+     "results": 1
+    },
+    {
+     "date": "2026-11-24",
+     "reach": 328,
+     "impressions": 359,
+     "results": 7
+    }
+   ],
+   "ads": [
+    {
+     "name": "오산헤리티지자이 박덕숙",
+     "results": 16,
+     "reach": 7355,
+     "impressions": 10400,
+     "clicks": 277,
+     "ctr": 2.66
+    }
+   ]
+  },
+  {
+   "id": "120253134529230520",
+   "account": "온티드",
+   "name": "부평 성원 시그니엘  김현권",
+   "status": "paused",
+   "start": "2026-11-20",
+   "stop": "2026-12-15",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 84,
+   "reach": 11545,
+   "impressions": 20922,
+   "frequency": 1.81,
+   "clicks": 708,
+   "ctr": 3.38,
+   "daily": [
+    {
+     "date": "2026-11-23",
+     "reach": 1169,
+     "impressions": 1459,
+     "results": 7
+    },
+    {
+     "date": "2026-11-24",
+     "reach": 2000,
+     "impressions": 2372,
+     "results": 10
+    },
+    {
+     "date": "2026-11-25",
+     "reach": 1688,
+     "impressions": 1972,
+     "results": 11
+    },
+    {
+     "date": "2026-11-26",
+     "reach": 1330,
+     "impressions": 1483,
+     "results": 4
+    },
+    {
+     "date": "2026-11-27",
+     "reach": 1466,
+     "impressions": 1688,
+     "results": 12
+    },
+    {
+     "date": "2026-11-28",
+     "reach": 1679,
+     "impressions": 1813,
+     "results": 6
+    },
+    {
+     "date": "2026-11-29",
+     "reach": 1141,
+     "impressions": 1285,
+     "results": 9
+    },
+    {
+     "date": "2026-11-30",
+     "reach": 1382,
+     "impressions": 1516,
+     "results": 3
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 1533,
+     "impressions": 1671,
+     "results": 4
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 1725,
+     "impressions": 1798,
+     "results": 4
+    },
+    {
+     "date": "2026-12-03",
+     "reach": 640,
+     "impressions": 688,
+     "results": 2
+    }
+   ],
+   "ads": [
+    {
+     "name": "부평 성원 시그니엘 김현권",
+     "results": 84,
+     "reach": 11545,
+     "impressions": 20922,
+     "clicks": 708,
+     "ctr": 3.38
+    }
+   ]
+  },
+  {
+   "id": "120253187554410520",
+   "account": "온티드",
+   "name": "산곡자이 사이드",
+   "status": "paused",
+   "start": "2026-11-24",
+   "stop": "2026-12-31",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 1,
+   "reach": 8689,
+   "impressions": 13688,
+   "frequency": 1.58,
+   "clicks": 1,
+   "ctr": 0.01,
+   "daily": [
+    {
+     "date": "2026-11-24",
+     "reach": 1207,
+     "impressions": 1427,
+     "results": 0
+    },
+    {
+     "date": "2026-11-25",
+     "reach": 2019,
+     "impressions": 2124,
+     "results": 0
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 1034,
+     "impressions": 1141,
+     "results": 0
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 2060,
+     "impressions": 2258,
+     "results": 0
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 2345,
+     "impressions": 2538,
+     "results": 0
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 1503,
+     "impressions": 1671,
+     "results": 0
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 1698,
+     "impressions": 1844,
+     "results": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 664,
+     "impressions": 685,
+     "results": 0
+    }
+   ],
+   "ads": [
+    {
+     "name": "산곡자이 사이드",
+     "results": 1,
+     "reach": 8689,
+     "impressions": 13688,
+     "clicks": 1,
+     "ctr": 0.01
+    }
+   ]
+  },
+  {
+   "id": "120253242540380520",
+   "account": "온티드",
+   "name": "옥정중앙역디에트르 한소희팀장",
+   "status": "",
+   "start": "2026-07-26",
+   "stop": "",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 4,
+   "reach": 1260,
+   "impressions": 1525,
+   "frequency": 1.21,
+   "clicks": 37,
+   "ctr": 2.43,
+   "daily": [
+    {
+     "date": "2026-11-27",
+     "reach": 167,
+     "impressions": 174,
+     "results": 2
+    },
+    {
+     "date": "2026-11-28",
+     "reach": 381,
+     "impressions": 401,
+     "results": 13
+    },
+    {
+     "date": "2026-11-29",
+     "reach": 403,
+     "impressions": 432,
+     "results": 4
+    },
+    {
+     "date": "2026-11-30",
+     "reach": 261,
+     "impressions": 290,
+     "results": 7
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 178,
+     "impressions": 194,
+     "results": 2
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 31,
+     "impressions": 34,
+     "results": 0
+    }
+   ],
+   "ads": [
+    {
+     "name": "옥정중앙역디에트르 한소희팀장",
+     "results": 4,
+     "reach": 1260,
+     "impressions": 1525,
+     "clicks": 37,
+     "ctr": 2.43
+    }
+   ]
+  },
+  {
+   "id": "120253243484140520",
+   "account": "온티드",
+   "name": "부평성원시그니엘 김현건",
+   "status": "paused",
+   "start": "2026-11-27",
+   "stop": "2026-12-22",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 11,
+   "reach": 3179,
+   "impressions": 4928,
+   "frequency": 1.55,
+   "clicks": 89,
+   "ctr": 1.81,
+   "daily": [
+    {
+     "date": "2026-11-27",
+     "reach": 299,
+     "impressions": 332,
+     "results": 8
+    },
+    {
+     "date": "2026-11-28",
+     "reach": 948,
+     "impressions": 1125,
+     "results": 4
+    },
+    {
+     "date": "2026-11-29",
+     "reach": 875,
+     "impressions": 1031,
+     "results": 3
+    },
+    {
+     "date": "2026-11-30",
+     "reach": 646,
+     "impressions": 770,
+     "results": 1
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 550,
+     "impressions": 679,
+     "results": 17
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 529,
+     "impressions": 637,
+     "results": 2
+    },
+    {
+     "date": "2026-12-03",
+     "reach": 298,
+     "impressions": 354,
+     "results": 1
+    }
+   ],
+   "ads": [
+    {
+     "name": "부평성원시그니엘 김현건",
+     "results": 11,
+     "reach": 3179,
+     "impressions": 4928,
+     "clicks": 89,
+     "ctr": 1.81
+    }
+   ]
+  },
+  {
+   "id": "120253244581620520",
+   "account": "온티드",
+   "name": "청라아크원임수정본부장",
+   "status": "paused",
+   "start": "2026-11-27",
+   "stop": "2026-12-12",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 9,
+   "reach": 10525,
+   "impressions": 14014,
+   "frequency": 1.33,
+   "clicks": 357,
+   "ctr": 2.55,
+   "daily": [
+    {
+     "date": "2026-11-27",
+     "reach": 451,
+     "impressions": 488,
+     "results": 2
+    },
+    {
+     "date": "2026-11-28",
+     "reach": 1507,
+     "impressions": 1697,
+     "results": 46
+    },
+    {
+     "date": "2026-11-29",
+     "reach": 906,
+     "impressions": 1000,
+     "results": 1
+    },
+    {
+     "date": "2026-11-30",
+     "reach": 887,
+     "impressions": 962,
+     "results": 32
+    },
+    {
+     "date": "2026-12-01",
+     "reach": 1177,
+     "impressions": 1328,
+     "results": 1
+    },
+    {
+     "date": "2026-12-02",
+     "reach": 1168,
+     "impressions": 1339,
+     "results": 39
+    },
+    {
+     "date": "2026-12-03",
+     "reach": 1980,
+     "impressions": 2237,
+     "results": 47
+    },
+    {
+     "date": "2026-12-04",
+     "reach": 1980,
+     "impressions": 2319,
+     "results": 3
+    },
+    {
+     "date": "2026-12-05",
+     "reach": 2157,
+     "impressions": 2499,
+     "results": 2
+    },
+    {
+     "date": "2026-12-06",
+     "reach": 136,
+     "impressions": 145,
+     "results": 4
+    }
+   ],
+   "ads": [
+    {
+     "name": "청라아크원임수정본부장",
+     "results": 9,
+     "reach": 10525,
+     "impressions": 14014,
+     "clicks": 357,
+     "ctr": 2.55
+    }
+   ]
+  },
+  {
+   "id": "120253312966390520",
+   "account": "온티드",
+   "name": "양주옥정디에트르 한소희2",
+   "status": "",
+   "start": "2026-07-26",
+   "stop": "",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 4,
+   "reach": 1203,
+   "impressions": 1406,
+   "frequency": 1.17,
+   "clicks": 15,
+   "ctr": 1.07,
+   "daily": [
+    {
+     "date": "2026-12-02",
+     "reach": 550,
+     "impressions": 606,
+     "results": 4
+    },
+    {
+     "date": "2026-12-03",
+     "reach": 721,
+     "impressions": 800,
+     "results": 4
+    }
+   ],
+   "ads": [
+    {
+     "name": "한소희2_소재A",
+     "results": 4,
+     "reach": 1203,
+     "impressions": 1406,
+     "clicks": 15,
+     "ctr": 1.07
+    }
+   ]
+  },
+  {
+   "id": "120253356567300520",
+   "account": "온티드",
+   "name": "사우역 지엔하임 88401113",
+   "status": "paused",
+   "start": "2026-12-04",
+   "stop": "2026-12-18",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 5,
+   "reach": 4029,
+   "impressions": 5397,
+   "frequency": 1.34,
+   "clicks": 149,
+   "ctr": 2.76,
+   "daily": [
+    {
+     "date": "2026-12-04",
+     "reach": 294,
+     "impressions": 343,
+     "results": 5
+    },
+    {
+     "date": "2026-12-05",
+     "reach": 662,
+     "impressions": 713,
+     "results": 3
+    },
+    {
+     "date": "2026-12-06",
+     "reach": 1053,
+     "impressions": 1217,
+     "results": 1
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 579,
+     "impressions": 637,
+     "results": 20
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 485,
+     "impressions": 532,
+     "results": 15
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 575,
+     "impressions": 635,
+     "results": 1
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 434,
+     "impressions": 472,
+     "results": 11
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 555,
+     "impressions": 612,
+     "results": 25
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 221,
+     "impressions": 236,
+     "results": 14
+    }
+   ],
+   "ads": [
+    {
+     "name": "사우역 지엔하임 88401113",
+     "results": 5,
+     "reach": 4029,
+     "impressions": 5397,
+     "clicks": 149,
+     "ctr": 2.76
+    }
+   ]
+  },
+  {
+   "id": "120253382472640520",
+   "account": "온티드",
+   "name": "청라아크원 임수정",
+   "status": "paused",
+   "start": "2026-12-06",
+   "stop": "2026-12-31",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 25,
+   "reach": 37524,
+   "impressions": 69880,
+   "frequency": 1.86,
+   "clicks": 2682,
+   "ctr": 3.84,
+   "daily": [
+    {
+     "date": "2026-12-06",
+     "reach": 8030,
+     "impressions": 9474,
+     "results": 1
+    },
+    {
+     "date": "2026-12-07",
+     "reach": 8500,
+     "impressions": 9472,
+     "results": 2
+    },
+    {
+     "date": "2026-12-08",
+     "reach": 7132,
+     "impressions": 8621,
+     "results": 4
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 6903,
+     "impressions": 8340,
+     "results": 4
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 7237,
+     "impressions": 8771,
+     "results": 3
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 8179,
+     "impressions": 9770,
+     "results": 3
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 10354,
+     "impressions": 12134,
+     "results": 3
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 476,
+     "impressions": 605,
+     "results": 12
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 445,
+     "impressions": 555,
+     "results": 1
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 533,
+     "impressions": 722,
+     "results": 16
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 264,
+     "impressions": 434,
+     "results": 2
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 181,
+     "impressions": 261,
+     "results": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 127,
+     "impressions": 172,
+     "results": 3
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 241,
+     "impressions": 304,
+     "results": 1
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 214,
+     "impressions": 245,
+     "results": 7
+    }
+   ],
+   "ads": [
+    {
+     "name": "청라아크원 임수정 3",
+     "results": 10,
+     "reach": 21872,
+     "impressions": 32460,
+     "clicks": 1256,
+     "ctr": 3.87
+    },
+    {
+     "name": "청라아크원 임수정 1",
+     "results": 8,
+     "reach": 14332,
+     "impressions": 19592,
+     "clicks": 764,
+     "ctr": 3.9
+    },
+    {
+     "name": "청라아크원 임수정 2",
+     "results": 7,
+     "reach": 13207,
+     "impressions": 17828,
+     "clicks": 662,
+     "ctr": 3.71
+    }
+   ]
+  },
+  {
+   "id": "120253417769380520",
+   "account": "온티드",
+   "name": "검단 엘리프 포레듀 유영대 팀장",
+   "status": "paused",
+   "start": "2026-12-08",
+   "stop": "2027-01-07",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 9,
+   "reach": 6373,
+   "impressions": 9345,
+   "frequency": 1.47,
+   "clicks": 258,
+   "ctr": 2.76,
+   "daily": [
+    {
+     "date": "2026-12-08",
+     "reach": 328,
+     "impressions": 342,
+     "results": 9
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 1096,
+     "impressions": 1166,
+     "results": 2
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 1410,
+     "impressions": 1500,
+     "results": 49
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 883,
+     "impressions": 938,
+     "results": 2
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 678,
+     "impressions": 751,
+     "results": 3
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 609,
+     "impressions": 675,
+     "results": 2
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 526,
+     "impressions": 580,
+     "results": 12
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 915,
+     "impressions": 1013,
+     "results": 29
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 1424,
+     "impressions": 1519,
+     "results": 34
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 788,
+     "impressions": 861,
+     "results": 24
+    }
+   ],
+   "ads": [
+    {
+     "name": "검단 엘리프 포레듀 유영대 팀장",
+     "results": 9,
+     "reach": 6373,
+     "impressions": 9345,
+     "clicks": 258,
+     "ctr": 2.76
+    }
+   ]
+  },
+  {
+   "id": "120253418204630520",
+   "account": "온티드",
+   "name": "광주 챔피언스시티 사이드",
+   "status": "paused",
+   "start": "2026-12-08",
+   "stop": "2027-01-22",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 4,
+   "reach": 3268,
+   "impressions": 4936,
+   "frequency": 1.51,
+   "clicks": 78,
+   "ctr": 1.58,
+   "daily": [
+    {
+     "date": "2026-12-08",
+     "reach": 193,
+     "impressions": 212,
+     "results": 1
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 419,
+     "impressions": 489,
+     "results": 1
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 493,
+     "impressions": 546,
+     "results": 10
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 465,
+     "impressions": 495,
+     "results": 4
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 516,
+     "impressions": 564,
+     "results": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 443,
+     "impressions": 484,
+     "results": 6
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 300,
+     "impressions": 325,
+     "results": 6
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 301,
+     "impressions": 340,
+     "results": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 409,
+     "impressions": 460,
+     "results": 7
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 372,
+     "impressions": 402,
+     "results": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 409,
+     "impressions": 470,
+     "results": 9
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 144,
+     "impressions": 149,
+     "results": 2
+    }
+   ],
+   "ads": [
+    {
+     "name": "광주 챔피언스시티 사이드",
+     "results": 4,
+     "reach": 3268,
+     "impressions": 4936,
+     "clicks": 78,
+     "ctr": 1.58
+    }
+   ]
+  },
+  {
+   "id": "120253419945800520",
+   "account": "온티드",
+   "name": "경기광주 제일풍경채 김태석",
+   "status": "paused",
+   "start": "2026-12-08",
+   "stop": "2026-12-24",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 6,
+   "reach": 3364,
+   "impressions": 4797,
+   "frequency": 1.43,
+   "clicks": 77,
+   "ctr": 1.61,
+   "daily": [
+    {
+     "date": "2026-12-08",
+     "reach": 336,
+     "impressions": 364,
+     "results": 5
+    },
+    {
+     "date": "2026-12-09",
+     "reach": 681,
+     "impressions": 829,
+     "results": 1
+    },
+    {
+     "date": "2026-12-10",
+     "reach": 1054,
+     "impressions": 1245,
+     "results": 3
+    },
+    {
+     "date": "2026-12-11",
+     "reach": 746,
+     "impressions": 850,
+     "results": 1
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 572,
+     "impressions": 683,
+     "results": 10
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 513,
+     "impressions": 628,
+     "results": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 171,
+     "impressions": 198,
+     "results": 0
+    }
+   ],
+   "ads": [
+    {
+     "name": "경기광주 제일풍경채 김태석",
+     "results": 6,
+     "reach": 3364,
+     "impressions": 4797,
+     "clicks": 77,
+     "ctr": 1.61
+    }
+   ]
+  },
+  {
+   "id": "120253476205580520",
+   "account": "온티드",
+   "name": "산곡자이 허수경팀장",
+   "status": "paused",
+   "start": "2026-12-11",
+   "stop": "2026-12-25",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 8,
+   "reach": 4213,
+   "impressions": 6584,
+   "frequency": 1.56,
+   "clicks": 110,
+   "ctr": 1.67,
+   "daily": [
+    {
+     "date": "2026-12-11",
+     "reach": 292,
+     "impressions": 319,
+     "results": 5
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 898,
+     "impressions": 1105,
+     "results": 3
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 1023,
+     "impressions": 1246,
+     "results": 16
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 710,
+     "impressions": 867,
+     "results": 7
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 636,
+     "impressions": 751,
+     "results": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 492,
+     "impressions": 550,
+     "results": 3
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 396,
+     "impressions": 448,
+     "results": 8
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 268,
+     "impressions": 285,
+     "results": 4
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 285,
+     "impressions": 307,
+     "results": 8
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 286,
+     "impressions": 309,
+     "results": 1
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 275,
+     "impressions": 312,
+     "results": 7
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 78,
+     "impressions": 85,
+     "results": 2
+    }
+   ],
+   "ads": [
+    {
+     "name": "산곡자이 허수경팀장",
+     "results": 8,
+     "reach": 4213,
+     "impressions": 6584,
+     "clicks": 110,
+     "ctr": 1.67
+    }
+   ]
+  },
+  {
+   "id": "120253477535120520",
+   "account": "온티드",
+   "name": "테스트 - 산곡자이 허수경팀장",
+   "status": "paused",
+   "start": "2026-12-11",
+   "stop": "2026-12-25",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 11,
+   "reach": 3961,
+   "impressions": 6189,
+   "frequency": 1.56,
+   "clicks": 110,
+   "ctr": 1.78,
+   "daily": [
+    {
+     "date": "2026-12-11",
+     "reach": 425,
+     "impressions": 451,
+     "results": 8
+    },
+    {
+     "date": "2026-12-12",
+     "reach": 727,
+     "impressions": 858,
+     "results": 2
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 671,
+     "impressions": 791,
+     "results": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 525,
+     "impressions": 611,
+     "results": 8
+    },
+    {
+     "date": "2026-12-15",
+     "reach": 460,
+     "impressions": 563,
+     "results": 1
+    },
+    {
+     "date": "2026-12-16",
+     "reach": 470,
+     "impressions": 602,
+     "results": 3
+    },
+    {
+     "date": "2026-12-17",
+     "reach": 468,
+     "impressions": 534,
+     "results": 1
+    },
+    {
+     "date": "2026-12-18",
+     "reach": 403,
+     "impressions": 447,
+     "results": 1
+    },
+    {
+     "date": "2026-12-19",
+     "reach": 338,
+     "impressions": 370,
+     "results": 2
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 408,
+     "impressions": 458,
+     "results": 7
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 328,
+     "impressions": 365,
+     "results": 9
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 135,
+     "impressions": 139,
+     "results": 0
+    }
+   ],
+   "ads": [
+    {
+     "name": "산곡자이 허수경팀장",
+     "results": 11,
+     "reach": 3961,
+     "impressions": 6189,
+     "clicks": 110,
+     "ctr": 1.78
+    }
+   ]
+  },
+  {
+   "id": "120253494619030520",
+   "account": "온티드",
+   "name": "광주 제일풍경채 김태영 추가건",
+   "status": "paused",
+   "start": "2026-12-12",
+   "stop": "2027-01-12",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "링크 클릭",
+   "results": 2,
+   "reach": 424,
+   "impressions": 498,
+   "frequency": 1.17,
+   "clicks": 2,
+   "ctr": 0.4,
+   "daily": [
+    {
+     "date": "2026-12-12",
+     "reach": 128,
+     "impressions": 142,
+     "results": 1
+    },
+    {
+     "date": "2026-12-13",
+     "reach": 263,
+     "impressions": 303,
+     "results": 1
+    },
+    {
+     "date": "2026-12-14",
+     "reach": 51,
+     "impressions": 53,
+     "results": 0
+    }
+   ],
+   "ads": [
+    {
+     "name": "광주 제일풍경채 포에듀 김태영",
+     "results": 2,
+     "reach": 424,
+     "impressions": 498,
+     "clicks": 2,
+     "ctr": 0.4
+    }
+   ]
+  },
+  {
+   "id": "120253606817300520",
+   "account": "온티드",
+   "name": "ONTID 자사광고",
+   "status": "paused",
+   "start": "2026-12-19",
+   "stop": "2027-01-17",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 3,
+   "reach": 387,
+   "impressions": 524,
+   "frequency": 1.35,
+   "clicks": 38,
+   "ctr": 7.25,
+   "daily": [
+    {
+     "date": "2026-12-19",
+     "reach": 124,
+     "impressions": 154,
+     "results": 2
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 146,
+     "impressions": 181,
+     "results": 11
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 112,
+     "impressions": 118,
+     "results": 9
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 68,
+     "impressions": 71,
+     "results": 1
+    }
+   ],
+   "ads": [
+    {
+     "name": "ONTID 자사광고",
+     "results": 3,
+     "reach": 387,
+     "impressions": 524,
+     "clicks": 38,
+     "ctr": 7.25
+    }
+   ]
+  },
+  {
+   "id": "120253610772450520",
+   "account": "온티드",
+   "name": "송도 대광로제비앙 김현건",
+   "status": "paused",
+   "start": "2026-12-19",
+   "stop": "2027-01-18",
+   "first_day": "2026-07-26",
+   "last_day": "2026-12-23",
+   "result_label": "잠재고객",
+   "results": 1,
+   "reach": 4027,
+   "impressions": 5039,
+   "frequency": 1.25,
+   "clicks": 141,
+   "ctr": 2.8,
+   "daily": [
+    {
+     "date": "2026-12-19",
+     "reach": 355,
+     "impressions": 385,
+     "results": 1
+    },
+    {
+     "date": "2026-12-20",
+     "reach": 993,
+     "impressions": 1116,
+     "results": 25
+    },
+    {
+     "date": "2026-12-21",
+     "reach": 2088,
+     "impressions": 2401,
+     "results": 74
+    },
+    {
+     "date": "2026-12-22",
+     "reach": 1069,
+     "impressions": 1137,
+     "results": 32
+    }
+   ],
+   "ads": [
+    {
+     "name": "송도 대광로제비앙 김현건",
+     "results": 1,
+     "reach": 4027,
+     "impressions": 5039,
+     "clicks": 141,
+     "ctr": 2.8
+    }
+   ]
+  }
+ ]
+}
