@@ -58,12 +58,25 @@ dialog::backdrop{background:rgba(0,0,0,.5)}
 .dlg a{color:var(--or);font-weight:700}
 .dlg .x{float:right;font:inherit;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;min-height:36px;padding:4px 12px}
 button:focus-visible,select:focus-visible,.item:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.mgr{margin:4px 0 18px}.mgr h2{margin:0 0 8px}
+.mgrid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:10px}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.mcard>header{display:flex;justify-content:space-between;align-items:baseline;padding:10px 14px;border-bottom:1px solid var(--line);margin:0}
+.mcard>header b{font-size:17px}.mcard>header span{font-size:12px;color:var(--mut)}
+.mcard.none>header b{color:#9b2a1c}
+.site{padding:8px 14px;border-bottom:1px solid var(--line)}.site:last-child{border-bottom:0}
+.site h4{margin:0 0 4px;font-size:14px}
+.cl{font-size:12px;color:var(--mut);margin:4px 0 2px}
+.cp{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:3px 0;cursor:pointer}
+.cp span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cp span:last-child{color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums}
+.hint{font-size:12px;color:var(--mut);padding:8px 14px}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header><h1>온티드 광고 캘린더</h1><div class="upd" id="upd">불러오는 중…</div></header>
 <div class="kpis" id="kpis"></div>
+<section class="mgr"><h2 id="mt">담당자별 운영 현황</h2><div class="mgrid2" id="mgr"></div></section>
 <div class="bar">
   <button data-f="all" class="on">전체</button><button data-f="run">진행중</button><button data-f="wait">송출 대기</button><button data-f="pause">중지</button><button data-f="end">종료</button>
   <select id="who" aria-label="담당자"><option value="">담당자 전체</option></select>
@@ -93,7 +106,17 @@ function color(it){let h=0;for(const c of it.site||"")h=(h*31+c.charCodeAt(0))>>
 const won=n=>n?Number(n).toLocaleString("ko-KR")+"만원":"-";
 const md=s=>{const d=pd(s);return d?(d.getMonth()+1)+"/"+d.getDate():"미정"};
 function visible(){return items.filter(it=>{const s=status(it);if(filt!=="all"&&s!==filt)return false;if(who&&it.manager!==who)return false;return true})}
-function render(){
+function rows(){const R=[];
+ camps.forEach(({c,hit})=>{const ov=assign[c.id]||assign[c.name]||{};const p=parseName(c.name);
+  R.push({id:hit?hit.id:"meta-"+c.id,name:c.name,manager:ov.manager||(hit&&hit.manager)||"미지정",site:ov.site||(hit&&hit.site)||p.site,client:ov.client||(hit&&hit.client)||p.client||"-",res:c.results,lab:c.result_label||"결과",start:c.start,end:c.stop})});
+ items.filter(it=>it.source!=="meta"&&!it.meta&&!it.sample&&["wait","run","pause"].includes(status(it))).forEach(it=>R.push({id:it.id,name:"요청 글 · "+(SL[status(it)]),manager:it.manager||"미지정",site:it.site,client:it.client||"-",res:null,start:it.start,end:it.end}));
+ return R}
+function renderMgr(){const R=rows().filter(r=>!who||r.manager===who);const g={};R.forEach(r=>{((g[r.manager]??={})[r.site]??={})[r.client]=(((g[r.manager]||{})[r.site]||{})[r.client]||[]).concat(r)});
+ const names=Object.keys(g).sort((a,b)=>(a==="미지정")-(b==="미지정")||Object.values(g[b]).flatMap(o=>Object.values(o)).flat().length-Object.values(g[a]).flatMap(o=>Object.values(o)).flat().length);
+ $("mt").textContent=`담당자별 운영 현황 · 캠페인 ${R.length}개`;
+ $("mgr").innerHTML=names.map(n=>{const sites=g[n];const all=Object.values(sites).flatMap(o=>Object.values(o)).flat();const nc=new Set(Object.values(sites).flatMap(o=>Object.keys(o))).size;
+  return `<div class="mcard${n==="미지정"?" none":""}"><header><b>${esc(n)}</b><span>캠페인 ${all.length} · 현장 ${Object.keys(sites).length} · 광고주 ${nc}</span></header>${Object.keys(sites).sort().map(st=>`<div class="site"><h4>${esc(st)}</h4>${Object.keys(sites[st]).map(cl=>`<div class="cl">광고주 ${esc(cl)} · ${sites[st][cl].length}개</div>${sites[st][cl].map(r=>`<div class="cp" data-id="${esc(r.id)}"><span>${esc(r.name)}</span><span>${r.res!=null?esc(r.lab)+" "+Number(r.res).toLocaleString("ko-KR")+" · ":""}~${r.end?md(r.end):"미정"}</span></div>`).join("")}`).join("")}</div>`).join("")}${n==="미지정"?`<div class="hint">담당자 지정: 슬랙 #광고현황에 <b>담당 장정훈: 청라아크원 김송수, 청라아크원 김재근</b>처럼 쓰면 1시간 안에 반영돼요.</div>`:""}</div>`}).join("")||'<div class="empty">운영 중인 캠페인이 없어요.</div>'}
+function render(){renderMgr();
  const all=items.map(it=>({...it,_s:status(it)}));
  const run=all.filter(i=>i._s==="run"),wait=all.filter(i=>i._s==="wait");
  const ym=cur.getFullYear()+"-"+pad(cur.getMonth()+1);
@@ -129,13 +152,22 @@ $("who").onchange=e=>{who=e.target.value;render()};
 const normS=s=>String(s||"").toLowerCase().replace(/[\s·_\-()\[\]]/g,"");
 function mergeMeta(m){if(!m||!Array.isArray(m.campaigns))return;const base=String(m.updated_at||TODAY).slice(0,10);const b=pd(base);b.setDate(b.getDate()-2);const since=ymd(b);
  const on=m.campaigns.filter(c=>c.status==="active"&&(c.daily||[]).some(x=>x.impressions>0&&x.date>=since));
- on.forEach(c=>{const nm=normS(c.name);const st={results:c.results,result_label:c.result_label,reach:c.reach,impressions:c.impressions,clicks:c.clicks,ctr:c.ctr,name:c.name};
+ camps=[];on.forEach(c=>{const nm=normS(c.name);const st={results:c.results,result_label:c.result_label,reach:c.reach,impressions:c.impressions,clicks:c.clicks,ctr:c.ctr,name:c.name};
   const hit=items.find(it=>it.status!=="cancel"&&!it.sample&&((normS(it.client).length>=2&&nm.includes(normS(it.client)))||(normS(it.site).length>=2&&nm.includes(normS(it.site)))));
+  camps.push({c,hit});
   if(hit){(hit.meta=hit.meta||[]).push(st);if(hit.status!=="run"&&hit.status!=="pause"&&hit.status!=="end")hit.status="run";return}
   items.push({id:"meta-"+c.id,source:"meta",site:c.name,media:"메타광고",start:c.start,end:c.stop||"",status:"run",meta:[st]})});
  metaAt=m.updated_at||""}
-let metaAt="";
-Promise.all([fetch("data.json?t="+Date.now()).then(r=>r.json()),fetch("../meta/data.json?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,m])=>{items=Array.isArray(d.items)?d.items:[];mergeMeta(m);
+let metaAt="",camps=[],assign={};
+const TITLE=/(팀장님|팀장|실장님|실장|본부장님|본부장|부장님|부장|이사님|이사|대표님|대표|과장|차장|상무|님)$/;
+function parseName(n){const T="팀장님|팀장|실장님|실장|본부장님|본부장|부장님|부장|이사님|이사|대표님|대표|과장|차장|상무";
+ let x=String(n||"").replace(/\s*(재송출\d*|신규|시간설정|사이드|기존영상|이미지\S*|홈페이지\S*|추가건|영상|-\s*예산 수정)(?=\s|$)/g," ").replace(/\s*\d+\s*$/,"").replace(/\s+/g," ").trim();
+ let m=x.match(new RegExp("^(.*\\S)\\s+([가-힣]{2,3})\\s*("+T+")$"));if(m)return{site:m[1],client:m[2]+" "+m[3].replace(/님$/,"")};
+ m=x.match(new RegExp("^(.*\\S)\\s+([가-힣]{2,3})$"));if(m&&m[1].length>=2)return{site:m[1],client:m[2]};
+ m=x.match(new RegExp("^(.*?)([가-힣]{2,3})("+T+")\\s*(.*)$"));if(m&&(m[1]||m[4]))return{site:(m[1]+" "+m[4]).trim()||x,client:m[2]+" "+m[3].replace(/님$/,"")};
+ return{site:x,client:""}}
+Promise.all([fetch("data.json?t="+Date.now()).then(r=>r.json()),fetch("../meta/data.json?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null),fetch("assign.json?t="+Date.now()).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,m,a])=>{items=Array.isArray(d.items)?d.items:[];assign=(a&&a.campaigns)||{};mergeMeta(m);
+ items.forEach(it=>{if(it.source==="meta"){const c=camps.find(x=>"meta-"+x.c.id===it.id);const ov=c&&(assign[c.c.id]||assign[c.c.name]);if(ov&&ov.manager)it.manager=ov.manager;if(ov&&ov.client)it.client=ov.client}});
  $("upd").textContent="최근 업데이트 "+(d.updated_at?d.updated_at.replace("T"," ").slice(0,16):"-")+(metaAt?" · 메타 "+metaAt.replace("T"," ").slice(5,16):"");
  const ms=[...new Set(items.map(i=>i.manager).filter(Boolean))].sort();$("who").innerHTML+=ms.map(m=>`<option>${esc(m)}</option>`).join("");render()})
  .catch(()=>{$("upd").textContent="데이터를 불러오지 못했어요. 새로고침해 주세요.";render()});
