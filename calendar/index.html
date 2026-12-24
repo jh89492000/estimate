@@ -113,10 +113,12 @@ function render(){
  const ord={run:0,pause:1,wait:2,end:3,cancel:4};
  const list=vis.map(it=>({...it,_s:status(it)})).sort((a,b)=>ord[a._s]-ord[b._s]||String(a.start||"9").localeCompare(String(b.start||"9")));
  $("lt").textContent=`광고 목록 (${list.length})`;
- $("list").innerHTML=list.length?list.map(it=>`<div class="item" tabindex="0" data-id="${esc(it.id)}"><div class="sw" style="background:${color(it)}"></div><div><h3>${esc(it.site)} · ${esc(it.media||"메타")}</h3><div class="meta">${esc(it.client||"")}${it.manager?" · 담당 "+esc(it.manager):""} · ${md(it.start)} ~ ${it.end?md(it.end):"미정"} · 예산 ${won(it.budget)}</div></div><span class="st s-${it._s}">${SL[it._s]}</span></div>`).join(""):`<div class="empty">아직 등록된 광고가 없어요.<br>슬랙 #광고요청에 [메타광고 요청] 양식으로 올리면 여기에 나타나요.</div>`;
+ $("list").innerHTML=list.length?list.map(it=>`<div class="item" tabindex="0" data-id="${esc(it.id)}"><div class="sw" style="background:${color(it)}"></div><div><h3>${esc(it.site)} · ${esc(it.media||"메타")}</h3><div class="meta">${[it.client?esc(it.client):"",it.manager?"담당 "+esc(it.manager):""].filter(Boolean).join(" · ")}${it.client||it.manager?" · ":""}${md(it.start)} ~ ${it.end?md(it.end):"미정"} ${it.source==="meta"?" · 메타 자동 연동(요청 글 없음)":" · 예산 "+won(it.budget)}${it.meta?` · ${esc(it.meta[0].result_label||"결과")} ${Number(it.meta.reduce((a,x)=>a+(+x.results||0),0)).toLocaleString("ko-KR")}`:""}</div></div><span class="st s-${it._s}">${SL[it._s]}</span></div>`).join(""):`<div class="empty">아직 등록된 광고가 없어요.<br>슬랙 #광고요청에 [메타광고 요청] 양식으로 올리면 여기에 나타나요.</div>`;
 }
 function open(id){const it=items.find(x=>String(x.id)===String(id));if(!it)return;const s=status(it);
- const rows=[["상태",SL[s]+(s==="pause"&&it.paused_at?" ("+md(it.paused_at)+"~)":"")],["광고주",it.client],["담당자",it.manager],["매체",it.media||"메타"],["송출",md(it.start)+" ~ "+(it.end?md(it.end):"미정")],["집행 예산",won(it.budget)],["지역",it.region],["연령",it.age],["관심사",it.interest],["광고 제목",it.title],["광고 문구",it.copy],["메모",it.memo]].filter(r=>r[1]);
+ const rows=[["상태",SL[s]+(s==="pause"&&it.paused_at?" ("+md(it.paused_at)+"~)":"")],["광고주",it.client],["담당자",it.manager],["매체",it.media||"메타"],["송출",md(it.start)+" ~ "+(it.end?md(it.end):"미정")],["집행 예산",won(it.budget)],["지역",it.region],["연령",it.age],["관심사",it.interest],["광고 제목",it.title],["광고 문구",it.copy],["메모",it.memo]].filter(r=>r[1]&&!(it.source==="meta"&&r[0]==="집행 예산"));
+ if(it.meta)it.meta.forEach(x=>rows.push(["메타 성과",`${x.name} — ${x.result_label||"결과"} ${Number(x.results||0).toLocaleString("ko-KR")} · 도달 ${Number(x.reach||0).toLocaleString("ko-KR")} · 노출 ${Number(x.impressions||0).toLocaleString("ko-KR")} · CTR ${x.ctr}%`]));
+ if(it.source==="meta")rows.push(["안내","메타에서 송출 중인 캠페인이에요. #광고요청에 요청 글이 없어 자동으로 표시돼요."]);
  $("dlgb").innerHTML=`<button class="x" id="dx">닫기</button><h3>${esc(it.site)}</h3><dl>${rows.map(r=>`<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl>${/^https:\/\//.test(it.slack_url||"")?`<a href="${esc(it.slack_url)}">슬랙 요청 글·첨부 자료 보기 →</a>`:""}`;
  $("dlg").showModal();$("dx").onclick=()=>$("dlg").close()}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-id]");if(t)open(t.dataset.id);const f=e.target.closest("[data-f]");if(f){filt=f.dataset.f;document.querySelectorAll("[data-f]").forEach(b=>b.classList.toggle("on",b===f));render()}});
@@ -124,8 +126,17 @@ document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.classList.c
 $("dlg").addEventListener("click",e=>{if(e.target.id==="dlg")$("dlg").close()});
 $("prev").onclick=()=>{cur.setMonth(cur.getMonth()-1);render()};$("next").onclick=()=>{cur.setMonth(cur.getMonth()+1);render()};
 $("who").onchange=e=>{who=e.target.value;render()};
-fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{items=Array.isArray(d.items)?d.items:[];
- $("upd").textContent="최근 업데이트 "+(d.updated_at?d.updated_at.replace("T"," ").slice(0,16):"-");
+const normS=s=>String(s||"").toLowerCase().replace(/[\s·_\-()\[\]]/g,"");
+function mergeMeta(m){if(!m||!Array.isArray(m.campaigns))return;const base=String(m.updated_at||TODAY).slice(0,10);const b=pd(base);b.setDate(b.getDate()-2);const since=ymd(b);
+ const on=m.campaigns.filter(c=>c.status==="active"&&(c.daily||[]).some(x=>x.impressions>0&&x.date>=since));
+ on.forEach(c=>{const nm=normS(c.name);const st={results:c.results,result_label:c.result_label,reach:c.reach,impressions:c.impressions,clicks:c.clicks,ctr:c.ctr,name:c.name};
+  const hit=items.find(it=>it.status!=="cancel"&&!it.sample&&((normS(it.client).length>=2&&nm.includes(normS(it.client)))||(normS(it.site).length>=2&&nm.includes(normS(it.site)))));
+  if(hit){(hit.meta=hit.meta||[]).push(st);if(hit.status!=="run"&&hit.status!=="pause"&&hit.status!=="end")hit.status="run";return}
+  items.push({id:"meta-"+c.id,source:"meta",site:c.name,media:"메타광고",start:c.start,end:c.stop||"",status:"run",meta:[st]})});
+ metaAt=m.updated_at||""}
+let metaAt="";
+Promise.all([fetch("data.json?t="+Date.now()).then(r=>r.json()),fetch("../meta/data.json?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,m])=>{items=Array.isArray(d.items)?d.items:[];mergeMeta(m);
+ $("upd").textContent="최근 업데이트 "+(d.updated_at?d.updated_at.replace("T"," ").slice(0,16):"-")+(metaAt?" · 메타 "+metaAt.replace("T"," ").slice(5,16):"");
  const ms=[...new Set(items.map(i=>i.manager).filter(Boolean))].sort();$("who").innerHTML+=ms.map(m=>`<option>${esc(m)}</option>`).join("");render()})
  .catch(()=>{$("upd").textContent="데이터를 불러오지 못했어요. 새로고침해 주세요.";render()});
 }
