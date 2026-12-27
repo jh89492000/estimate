@@ -152,7 +152,7 @@ async function handle(env, ev, ctx2) {
       const r2 = await slack(env, "chat.postMessage", { ...where, text: plain.slice(0, 3900), blocks: toBlocks(head, rows.map(r => ({ ...r, imgs: [] }))) });
       if (!r2.ok) await slack(env, "chat.postMessage", { ...where, text: plain.slice(0, 3900) });
     }
-    if (query) await dispatch(env, "preview", ev, { query }, "🖼️ 광고별 게재 지면 미리보기(피드·스토리·릴스) 이미지 만드는 중이에요… (1~2분)");
+    if (query) await dispatch(env, "preview", ev, { query }, "🖼️ 광고별 게재 지면 미리보기(피드·스토리·릴스) 이미지 만드는 중이에요… (2~3분)");
   } catch (e) {
     await slack(env, "chat.postMessage", { ...where, text: `📊 메타 성과를 가져오지 못했어요 — ${String(e.message).slice(0, 120)}\n(토큰이 만료됐다면 관리자에게 알려주세요)` });
   }
