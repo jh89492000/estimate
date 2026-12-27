@@ -96,7 +96,7 @@ def iframe_of(ad_id, fmt):
 
 async def shoot(browser, sem, src, w, h, path):
     async with sem:
-        ctx = await browser.new_context(viewport={"width": w, "height": h}, device_scale_factor=2, locale="ko-KR")
+        ctx = await browser.new_context(viewport={"width": w, "height": h + 300}, device_scale_factor=2, locale="ko-KR")
         page = await ctx.new_page()
         try:
             await page.goto(src, wait_until="networkidle", timeout=45000)
@@ -115,7 +115,7 @@ async def shoot(browser, sem, src, w, h, path):
             await page.wait_for_timeout(500)
         except Exception:
             pass
-        await page.screenshot(path=str(path), full_page=False)
+        await page.screenshot(path=str(path), full_page=True)
         await ctx.close()
         return path
 
@@ -149,27 +149,28 @@ def compose(tiles, title, path):
         im = Image.open(p).convert("RGB")
         # 미리보기 주변 흰 여백 잘라내기
         from PIL import ImageChops
-        bg = Image.new("RGB", im.size, (255, 255, 255))
-        box = ImageChops.difference(im, bg).convert("L").point(lambda v: 255 if v > 12 else 0).getbbox()
+        bg = Image.new("RGB", im.size, im.getpixel((2, 2)))  # 모서리 색(흰색/검정) 기준
+        box = ImageChops.difference(im, bg).convert("L").point(lambda v: 255 if v > 18 else 0).getbbox()
         if box:
             im = im.crop(box)
         r = TH / im.height
         imgs.append((label, kind, im.resize((max(1, int(im.width * r)), TH), Image.LANCZOS)))
-    tw = max(i.width for _, _, i in imgs)
     pad, head, top = 36, 70, 96
-    W = pad + len(imgs) * (tw + pad)
+    widths = [max(460, i.width) for _, _, i in imgs]
+    W = pad + sum(w + pad for w in widths)
     H = top + head + TH + pad
     canvas = Image.new("RGB", (W, H), "white")
     d = ImageDraw.Draw(canvas)
     d.text((pad, 26), title, font=font(40), fill="#111")
-    for k, (label, kind, im) in enumerate(imgs):
-        x = pad + k * (tw + pad)
+    x = pad
+    for (label, kind, im), tw in zip(imgs, widths):
         icon(d, x, top + 12, kind)
         d.text((x + 44, top + 8), label, font=font(30), fill="#222")
         card = Image.new("RGB", (tw, TH), "#f0f2f5")
         card.paste(im, ((tw - im.width) // 2, 0))
         canvas.paste(card, (x, top + head))
         d.rounded_rectangle((x - 1, top + head - 1, x + tw, top + head + TH), radius=14, outline="#dcdfe4", width=2)
+        x += tw + pad
     canvas.save(path, quality=92)
     return path
 
