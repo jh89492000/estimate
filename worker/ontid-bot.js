@@ -137,7 +137,7 @@ async function slack(env, method, body) {
   const r = await fetch(`https://slack.com/api/${method}`, { method: "POST", headers: { "content-type": "application/json; charset=utf-8", authorization: `Bearer ${env.SLACK_BOT_TOKEN}` }, body: JSON.stringify(body) });
   return r.json();
 }
-async function handle(env, ev) {
+async function handle(env, ev, ctx2) {
   const raw = clean(ev.text).replace(/<[^>]+>/g, " ");
   const query = raw.replace(STOP, " ").replace(/\s+/g, " ").trim();
   const where = { channel: ev.channel, thread_ts: ev.thread_ts || ev.ts, unfurl_links: false, unfurl_media: false };
@@ -146,36 +146,24 @@ async function handle(env, ev) {
     if (!rows.length) return slack(env, "chat.postMessage", { ...where, text: `📊 '${query}'이(가) 들어간 메타 캠페인을 못 찾았어요. 캠페인 이름의 일부로 다시 써 주세요 (예: 청라아크원).` });
     const head = `📊 *메타 성과 ${query ? `'${query}'` : "진행중 전체"}*  ·  ${md(kstToday())} 기준  ·  캠페인 ${rows.length}개`;
     const plain = `${head}\n\n${rows.map(r => r.text).join("\n\n")}`;
-    if (query) {
-      await slack(env, "chat.postMessage", { ...where, text: head, blocks: [{ type: "section", text: { type: "mrkdwn", text: head + "\n캠페인별로 소재 원본 이미지와 소재별 성과를 이어서 올려요." } }] });
-      for (const r of rows) {
-        const x = await slack(env, "chat.postMessage", { ...where, text: r.text, blocks: detailBlocks(r) });
-        if (!x.ok) {
-          // 이미지 하나라도 못 불러오면 이미지별로 나눠서 다시
-          await slack(env, "chat.postMessage", { ...where, text: r.text, blocks: detailBlocks({ ...r, imgs: [] }).slice(0, 1) });
-          for (const i of r.imgs.slice(0, 20)) await slack(env, "chat.postMessage", { ...where, text: i.name, blocks: detailBlocks({ text: `*${r.name}*`, imgs: [i] }).slice(1) });
-        }
-      }
-      await slack(env, "chat.postMessage", { ...where, text: "전체 성과 페이지", blocks: [{ type: "context", elements: [{ type: "mrkdwn", text: "<https://jh89492000.github.io/estimate/meta/|📈 전체 성과 페이지>  ·  금액은 표시하지 않아요  ·  이미지를 눌러 크게 보고 저장할 수 있어요" }] }] });
-      return;
-    }
     const r1 = await slack(env, "chat.postMessage", { ...where, text: plain.slice(0, 3900), blocks: toBlocks(head, rows) });
     if (!r1.ok) {
       // 이미지 문제로 실패하면 이미지 없이 다시
       const r2 = await slack(env, "chat.postMessage", { ...where, text: plain.slice(0, 3900), blocks: toBlocks(head, rows.map(r => ({ ...r, imgs: [] }))) });
       if (!r2.ok) await slack(env, "chat.postMessage", { ...where, text: plain.slice(0, 3900) });
     }
+    if (query) await dispatch(env, "preview", ev, { query }, "🖼️ 광고별 게재 지면 미리보기(피드·스토리·릴스) 이미지 만드는 중이에요… (1~2분)");
   } catch (e) {
     await slack(env, "chat.postMessage", { ...where, text: `📊 메타 성과를 가져오지 못했어요 — ${String(e.message).slice(0, 120)}\n(토큰이 만료됐다면 관리자에게 알려주세요)` });
   }
 }
 const CH_EST = "C0CT0PR6NH5", CH_REP = "C0CT0PR7R8F", CH_RES = "C0CVCQ2P6QH"; // #견적서, #광고리포트, #광고성과
 const MEDIA = /(아나운서|meta|메타|페이스북|인스타|sns|유튜브|youtube|쇼츠|gfa|파워\s*링크|gdn|디[맨멘]드\s*젠|카카오|모먼트|lms|문자|숏폼|영상\s*제작|홈페이지|랜딩)/i;
-async function dispatch(env, type, ev, extra = {}) {
+async function dispatch(env, type, ev, extra = {}, label0 = "") {
   const r = await fetch("https://api.github.com/repos/jh89492000/estimate/dispatches", { method: "POST",
     headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github+json", "user-agent": "ontid-bot", "content-type": "application/json" },
     body: JSON.stringify({ event_type: type, client_payload: { channel: ev.channel, ts: ev.ts, thread_ts: ev.thread_ts || "", user: ev.user, text: clean(ev.text).slice(0, 3000), ...extra } }) });
-  const label = type === "estimate" ? "📄 견적서 만드는 중이에요… (1분 정도)" : "📊 리포트 만드는 중이에요… (1~2분)";
+  const label = label0 || (type === "estimate" ? "📄 견적서 만드는 중이에요… (1분 정도)" : "📊 리포트 만드는 중이에요… (1~2분)");
   await slack(env, "chat.postMessage", { channel: ev.channel, thread_ts: ev.thread_ts || ev.ts, text: r.ok ? label : `⚠️ 자동 생성을 시작하지 못했어요 (${r.status}). Claude가 1시간 안에 처리해요.` });
 }
 export default {
@@ -198,7 +186,7 @@ export default {
     else if (!auto && (isMsg || fileShare) && top && ev.channel === CH_REP && /리포트|보고서/.test(txt))
       ctx.waitUntil(dispatch(env, "report", ev, { files: (ev.files || []).map(f => ({ url: f.url_private_download || f.url_private, name: f.name, mimetype: f.mimetype })) }));
     else if ((isMsg || isMention) && ev.channel === CH_RES && top && !auto)
-      ctx.waitUntil(handle(env, ev));
+      ctx.waitUntil(handle(env, ev, ctx));
     return new Response("ok");
   },
   // 매일 아침 토큰 만료 확인 → 7일 이내면 알림

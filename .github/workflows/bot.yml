@@ -1,7 +1,7 @@
-name: 슬랙 봇 작업 (견적서·리포트)
+name: 슬랙 봇 작업 (견적서·리포트·게재지면)
 on:
   repository_dispatch:
-    types: [estimate, report]
+    types: [estimate, report, preview]
 permissions:
   contents: read
 jobs:
@@ -34,3 +34,11 @@ jobs:
           META_AD_ACCOUNTS: ${{ vars.META_AD_ACCOUNTS }}
           EVENT_JSON: ${{ toJSON(github.event.client_payload) }}
         run: python tools/bot_report.py
+      - name: 게재 지면 미리보기
+        if: github.event.action == 'preview'
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          META_AD_ACCOUNTS: ${{ vars.META_AD_ACCOUNTS }}
+          EVENT_JSON: ${{ toJSON(github.event.client_payload) }}
+        run: python tools/bot_preview.py
