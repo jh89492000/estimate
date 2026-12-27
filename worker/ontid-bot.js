@@ -43,18 +43,47 @@ async function accounts(env) {
   if (list.length) return list.map(a => a.startsWith("act_") ? a : "act_" + a);
   return ["act_460966095767035"];
 }
-async function creatives(env, campaignId) {
-  // 소재 미리보기 이미지 (켜진 광고 먼저, 같은 이미지는 한 번만)
+const CF = "name,effective_status,creative{image_url,image_hash,video_id,thumbnail_url,object_type,object_story_spec{video_data{video_id,image_url,image_hash},link_data{image_hash,picture,child_attachments{image_hash,picture,video_id}}},asset_feed_spec{images{hash},videos{video_id,thumbnail_url}}}";
+async function creatives(env, act, campaignId, since, until) {
+  // 광고(소재)별 원본 이미지 + 광고별 성과. 같은 이미지는 한 번만.
   try {
-    const ads = await meta(env, `${campaignId}/ads`, { fields: "name,effective_status,creative.thumbnail_width(600).thumbnail_height(600){thumbnail_url,image_url}", limit: 50 });
-    ads.sort((a, b) => (b.effective_status === "ACTIVE") - (a.effective_status === "ACTIVE"));
+    const [ads, rows] = await Promise.all([
+      meta(env, `${campaignId}/ads`, { fields: CF, limit: 100 }),
+      meta(env, `${campaignId}/insights`, { level: "ad", fields: "ad_id,impressions,reach,inline_link_clicks,inline_link_click_ctr,actions", time_range: { since, until }, limit: 200 }).catch(() => [])]);
+    const stat = Object.fromEntries(rows.filter(r => r.ad_id).map(r => [r.ad_id, r]));
+    const hashes = new Set(), videos = new Set();
+    const parts = ads.map(a => {
+      const c = a.creative || {}, os = c.object_story_spec || {}, ld = os.link_data || {}, vd = os.video_data || {}, af = c.asset_feed_spec || {};
+      const h = [c.image_hash, ld.image_hash, vd.image_hash, ...(ld.child_attachments || []).map(x => x.image_hash), ...(af.images || []).map(x => x.hash)].filter(Boolean);
+      const v = [c.video_id, vd.video_id, ...(ld.child_attachments || []).map(x => x.video_id), ...(af.videos || []).map(x => x.video_id)].filter(Boolean);
+      h.forEach(x => hashes.add(x)); v.forEach(x => videos.add(x));
+      return { a, h, v, fallback: c.image_url || vd.image_url || ld.picture || c.thumbnail_url };
+    });
+    const himg = {};
+    if (hashes.size) {
+      const imgs = await meta(env, `${act}/adimages`, { hashes: [...hashes], fields: "hash,url,permalink_url,width,height" }).catch(() => []);
+      imgs.forEach(i => { himg[i.hash] = i.url || i.permalink_url; });
+    }
+    const vimg = {};
+    await Promise.all([...videos].slice(0, 20).map(async id => {
+      const [d] = await meta(env, id, { fields: "picture,thumbnails{uri,is_preferred,width}" }).catch(() => [{}]);
+      const th = (d?.thumbnails?.data || []).sort((x, y) => (y.is_preferred - x.is_preferred) || (y.width - x.width))[0];
+      vimg[id] = th?.uri || d?.picture;
+    }));
     const seen = new Set(), out = [];
-    for (const a of ads) {
-      const u = a.creative?.image_url || a.creative?.thumbnail_url;
-      if (!u) continue;
-      const key = u.split("?")[0];
-      if (seen.has(key)) continue;
-      seen.add(key); out.push({ url: u, name: a.name || "소재", on: a.effective_status === "ACTIVE" });
+    parts.sort((x, y) => (y.a.effective_status === "ACTIVE") - (x.a.effective_status === "ACTIVE"));
+    for (const p of parts) {
+      const urls = [...p.h.map(x => ({ u: himg[x], video: false })), ...p.v.map(x => ({ u: vimg[x], video: true }))].filter(x => x.u);
+      if (!urls.length && p.fallback) urls.push({ u: p.fallback, video: p.v.length > 0 });
+      const st = stat[p.a.id] || {};
+      const [res, lab] = results(st);
+      urls.forEach((x, i) => {
+        const key = x.u.split("?")[0];
+        if (seen.has(key)) return;
+        seen.add(key);
+        out.push({ url: x.u, video: x.video, name: (p.a.name || "소재") + (urls.length > 1 ? ` (${i + 1})` : ""), on: p.a.effective_status === "ACTIVE",
+          stat: st.impressions ? `${lab} ${n(res)} · 노출 ${n(st.impressions)} · 클릭 ${n(st.inline_link_clicks)}` : "" });
+      });
     }
     return out;
   } catch (e) { return []; }
@@ -70,7 +99,7 @@ async function lookup(env, query) {
       const since = (c.start_time || today).slice(0, 10);
       const [[r], imgs] = await Promise.all([
         meta(env, `${c.id}/insights`, { fields: "impressions,reach,inline_link_clicks,inline_link_click_ctr,frequency,actions,date_start,date_stop", time_range: { since, until: today } }),
-        creatives(env, c.id)]);
+        creatives(env, act, c.id, since, today)]);
       const st = c.effective_status === "ACTIVE" ? "🟢 진행중" : c.effective_status === "COMPLETED" ? "⚪ 종료" : "⏸️ 중지";
       if (!r || !r.date_start) { lines[idx] = { name: c.name, text: `*${c.name}*\n${st}  ·  아직 노출 기록이 없어요`, imgs }; return; }
       const [res, lab] = results(r);
@@ -79,6 +108,16 @@ async function lookup(env, query) {
     }));
   }
   return lines.filter(Boolean);
+}
+function detailBlocks(r) {
+  const b = [{ type: "section", text: { type: "mrkdwn", text: r.text } }];
+  if (!r.imgs.length) b.push({ type: "context", elements: [{ type: "mrkdwn", text: "소재 이미지를 불러오지 못했어요" }] });
+  r.imgs.slice(0, 20).forEach((i, k) => {
+    const title = `${k + 1}. ${i.name}${i.video ? " 🎬영상" : ""}${i.on ? "" : " (꺼짐)"}`.slice(0, 1900);
+    b.push({ type: "image", image_url: i.url, alt_text: i.name.slice(0, 1900), title: { type: "plain_text", text: title } });
+    if (i.stat) b.push({ type: "context", elements: [{ type: "mrkdwn", text: i.stat }] });
+  });
+  return b.slice(0, 50);
 }
 function toBlocks(head, rows) {
   const b = [{ type: "section", text: { type: "mrkdwn", text: head } }];
@@ -107,6 +146,19 @@ async function handle(env, ev) {
     if (!rows.length) return slack(env, "chat.postMessage", { ...where, text: `📊 '${query}'이(가) 들어간 메타 캠페인을 못 찾았어요. 캠페인 이름의 일부로 다시 써 주세요 (예: 청라아크원).` });
     const head = `📊 *메타 성과 ${query ? `'${query}'` : "진행중 전체"}*  ·  ${md(kstToday())} 기준  ·  캠페인 ${rows.length}개`;
     const plain = `${head}\n\n${rows.map(r => r.text).join("\n\n")}`;
+    if (query) {
+      await slack(env, "chat.postMessage", { ...where, text: head, blocks: [{ type: "section", text: { type: "mrkdwn", text: head + "\n캠페인별로 소재 원본 이미지와 소재별 성과를 이어서 올려요." } }] });
+      for (const r of rows) {
+        const x = await slack(env, "chat.postMessage", { ...where, text: r.text, blocks: detailBlocks(r) });
+        if (!x.ok) {
+          // 이미지 하나라도 못 불러오면 이미지별로 나눠서 다시
+          await slack(env, "chat.postMessage", { ...where, text: r.text, blocks: detailBlocks({ ...r, imgs: [] }).slice(0, 1) });
+          for (const i of r.imgs.slice(0, 20)) await slack(env, "chat.postMessage", { ...where, text: i.name, blocks: detailBlocks({ text: `*${r.name}*`, imgs: [i] }).slice(1) });
+        }
+      }
+      await slack(env, "chat.postMessage", { ...where, text: "전체 성과 페이지", blocks: [{ type: "context", elements: [{ type: "mrkdwn", text: "<https://jh89492000.github.io/estimate/meta/|📈 전체 성과 페이지>  ·  금액은 표시하지 않아요  ·  이미지를 눌러 크게 보고 저장할 수 있어요" }] }] });
+      return;
+    }
     const r1 = await slack(env, "chat.postMessage", { ...where, text: plain.slice(0, 3900), blocks: toBlocks(head, rows) });
     if (!r1.ok) {
       // 이미지 문제로 실패하면 이미지 없이 다시
