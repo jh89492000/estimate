@@ -102,12 +102,17 @@ async def shoot(browser, sem, src, w, h, path):
             await page.goto(src, wait_until="networkidle", timeout=45000)
         except Exception:
             pass
-        await page.wait_for_timeout(3500)
-        # 영상 첫 화면이 검게 나오지 않도록 잠깐 재생 후 멈춤
+        await page.wait_for_timeout(2500)
+        # 영상: 첫 장면이 보일 때까지 재생 후 멈춤 (최대 10초)
         try:
-            await page.evaluate("document.querySelectorAll('video').forEach(v=>{v.muted=true;v.play&&v.play().catch(()=>{});})")
-            await page.wait_for_timeout(1500)
-            await page.evaluate("document.querySelectorAll('video').forEach(v=>v.pause&&v.pause())")
+            await page.evaluate("""async () => {
+              const vs=[...document.querySelectorAll('video')]; if(!vs.length) return;
+              vs.forEach(v=>{v.muted=true; try{v.play()}catch(e){}});
+              const t0=Date.now();
+              while(Date.now()-t0<10000 && vs.some(v=>v.readyState<3 || v.currentTime<0.8)) await new Promise(r=>setTimeout(r,250));
+              vs.forEach(v=>{try{v.pause()}catch(e){}});
+            }""")
+            await page.wait_for_timeout(500)
         except Exception:
             pass
         await page.screenshot(path=str(path), full_page=False)
@@ -142,9 +147,15 @@ def compose(tiles, title, path):
     imgs = []
     for label, kind, p in tiles:
         im = Image.open(p).convert("RGB")
+        # 미리보기 주변 흰 여백 잘라내기
+        from PIL import ImageChops
+        bg = Image.new("RGB", im.size, (255, 255, 255))
+        box = ImageChops.difference(im, bg).convert("L").point(lambda v: 255 if v > 12 else 0).getbbox()
+        if box:
+            im = im.crop(box)
         r = TH / im.height
         imgs.append((label, kind, im.resize((max(1, int(im.width * r)), TH), Image.LANCZOS)))
-    tw = max(560, max(i.width for _, _, i in imgs))
+    tw = max(i.width for _, _, i in imgs)
     pad, head, top = 36, 70, 96
     W = pad + len(imgs) * (tw + pad)
     H = top + head + TH + pad
@@ -174,7 +185,11 @@ async def main():
         S.post(CH, TS, f"🖼️ '{Q}' 캠페인에서 미리보기할 광고를 못 찾았어요."); return
     from playwright.async_api import async_playwright
     async with async_playwright() as pw:
-        browser = await pw.chromium.launch(args=["--autoplay-policy=no-user-gesture-required"])
+        try:  # 영상(H.264) 재생을 위해 크롬 우선
+            browser = await pw.chromium.launch(channel="chrome", args=["--autoplay-policy=no-user-gesture-required"])
+        except Exception as e:
+            print("chrome 없음, chromium 사용", e)
+            browser = await pw.chromium.launch(args=["--autoplay-policy=no-user-gesture-required"])
         sem = asyncio.Semaphore(4)
         jobs = []
         for i, x in enumerate(ads):
