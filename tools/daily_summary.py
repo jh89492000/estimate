@@ -91,43 +91,35 @@ def main():
     n_pause = sum(1 for i in items if i["id"] not in matched and st(i) == "pause")
     n_wait = sum(1 for i in items if st(i) == "wait")
 
-    L = [f"📅 *{T.month}/{T.day}({DOW[T.weekday()]}) 광고 현황*",
-         f"진행중 *{n_run}*  ·  송출 대기 *{n_wait}*  ·  중지 *{n_pause}*", ""]
+    L = [f"*{T.month}/{T.day} ({DOW[T.weekday()]})*   진행중 {n_run}  ·  대기 {n_wait}  ·  중지 {n_pause}"]
 
-    # 이번 주 종료: 날짜별로 묶고, 같은 현장 여러 개는 (N)
     week_end = (T + dt.timedelta(days=6)).isoformat()
     ending = sorted([r for r in rows if r["end"] and today <= r["end"] <= week_end], key=lambda r: r["end"])
     if ending:
-        L.append(f"⏰ *이번 주 종료 {len(ending)}건*")
+        L += ["", f"*이번 주 종료 {len(ending)}*"]
         by_day = OrderedDict()
         for r in ending:
-            by_day.setdefault(r["end"], OrderedDict()).setdefault(r["site"], []).append(r["client"])
+            sites = by_day.setdefault(r["end"], OrderedDict())
+            sites[r["site"]] = sites.get(r["site"], 0) + 1
         for d, sites in by_day.items():
             label = "오늘" if d == today else ("내일" if d == (T + dt.timedelta(days=1)).isoformat() else md(d))
-            parts = [f"{s} ({len(cl)})" if len(cl) > 1 else (f"{s} {cl[0]}".strip()) for s, cl in sites.items()]
-            L.append(f"• `{label}`  " + "  ·  ".join(parts))
-        L.append("")
+            L.append(f"`{label}`  " + ", ".join(f"{k} {v}" if v > 1 else k for k, v in sites.items()))
 
-    # 담당자별
-    cnt = OrderedDict()
-    for r in sorted(rows, key=lambda r: (r["manager"] == "미지정", r["manager"])):
-        cnt[r["manager"]] = cnt.get(r["manager"], 0) + 1
-    L.append("👤 *담당자별*  " + "  ·  ".join(f"{k} {v}" for k, v in cnt.items()))
-    if cnt.get("미지정"):
-        L.append("    ↳ 지정하려면 이 채널에 `담당 이름: 캠페인명, 캠페인명`")
-    L.append("")
-
-    # 새 요청 (어제 이후)
-    y = (T - dt.timedelta(days=1)).isoformat()
     def posted(i):
         try:
-            return (dt.datetime.utcfromtimestamp(float(i["id"])) + dt.timedelta(hours=9)).date().isoformat()
+            return dt.datetime.fromtimestamp(float(i["id"]), dt.timezone(dt.timedelta(hours=9))).date().isoformat()
         except Exception:
             return ""
+    y = (T - dt.timedelta(days=1)).isoformat()
     new = [i.get("site", "") for i in items if st(i) != "cancel" and posted(i) >= y]
     if new:
-        L.append("🆕 *새 요청*  " + "  ·  ".join(new))
-    L.append("<https://jh89492000.github.io/estimate/calendar/|📆 캘린더에서 자세히 보기>")
+        L += ["", "*새 요청*  " + ", ".join(new)]
+
+    unassigned = sum(1 for r in rows if r["manager"] == "미지정")
+    foot = "<https://jh89492000.github.io/estimate/calendar/|캘린더 보기>"
+    if unassigned:
+        foot = f"담당 미지정 {unassigned}건  ·  " + foot
+    L += ["", foot]
     print("\n".join(L))
 
 
