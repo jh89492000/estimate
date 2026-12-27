@@ -153,8 +153,10 @@ def compose(tiles, title, path):
         box = ImageChops.difference(im, bg).convert("L").point(lambda v: 255 if v > 18 else 0).getbbox()
         if box:
             im = im.crop(box)
-        r = TH / im.height
-        imgs.append((label, kind, im.resize((max(1, int(im.width * r)), TH), Image.LANCZOS)))
+        if im.height > 1300:  # 너무 긴 것만 줄이고, 나머지는 실제 비율·크기 그대로(광고관리자 미리보기처럼)
+            im = im.resize((int(im.width * 1300 / im.height), 1300), Image.LANCZOS)
+        imgs.append((label, kind, im))
+    TH = max(i.height for _, _, i in imgs)
     pad, head, top = 36, 70, 96
     widths = [max(460, i.width) for _, _, i in imgs]
     W = pad + sum(w + pad for w in widths)
