@@ -119,7 +119,12 @@ def main():
 
     # 새 요청 (어제 이후)
     y = (T - dt.timedelta(days=1)).isoformat()
-    new = [i.get("site", "") for i in items if (i.get("created") or i.get("posted") or i.get("start") or "")[:10] >= y and st(i) != "cancel" and (i.get("created") or i.get("posted"))]
+    def posted(i):
+        try:
+            return (dt.datetime.utcfromtimestamp(float(i["id"])) + dt.timedelta(hours=9)).date().isoformat()
+        except Exception:
+            return ""
+    new = [i.get("site", "") for i in items if st(i) != "cancel" and posted(i) >= y]
     if new:
         L.append("🆕 *새 요청*  " + "  ·  ".join(new))
     L.append("<https://jh89492000.github.io/estimate/calendar/|📆 캘린더에서 자세히 보기>")
