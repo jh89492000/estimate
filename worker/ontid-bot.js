@@ -43,22 +43,56 @@ async function accounts(env) {
   if (list.length) return list.map(a => a.startsWith("act_") ? a : "act_" + a);
   return ["act_460966095767035"];
 }
+async function creatives(env, campaignId) {
+  // 소재 미리보기 이미지 (켜진 광고 먼저, 같은 이미지는 한 번만)
+  try {
+    const ads = await meta(env, `${campaignId}/ads`, { fields: "name,effective_status,creative.thumbnail_width(600).thumbnail_height(600){thumbnail_url,image_url}", limit: 50 });
+    ads.sort((a, b) => (b.effective_status === "ACTIVE") - (a.effective_status === "ACTIVE"));
+    const seen = new Set(), out = [];
+    for (const a of ads) {
+      const u = a.creative?.image_url || a.creative?.thumbnail_url;
+      if (!u) continue;
+      const key = u.split("?")[0];
+      if (seen.has(key)) continue;
+      seen.add(key); out.push({ url: u, name: a.name || "소재", on: a.effective_status === "ACTIVE" });
+    }
+    return out;
+  } catch (e) { return []; }
+}
 async function lookup(env, query) {
   const want = norm(query), today = kstToday(), lines = [];
   for (const act of await accounts(env)) {
     const camps = await meta(env, `${act}/campaigns`, { fields: "id,name,effective_status,start_time,stop_time", limit: 200,
       filtering: [{ field: "effective_status", operator: "IN", value: ["ACTIVE", "PAUSED", "CAMPAIGN_PAUSED", "ADSET_PAUSED", "COMPLETED", "WITH_ISSUES", "IN_PROCESS"] }] });
     const hit = camps.filter(c => want ? norm(c.name).includes(want) : c.effective_status === "ACTIVE");
-    for (const c of hit.slice(0, 8)) {
+    const max = want ? 8 : 6;
+    await Promise.all(hit.slice(0, max).map(async (c, idx) => {
       const since = (c.start_time || today).slice(0, 10);
-      const [r] = await meta(env, `${c.id}/insights`, { fields: "impressions,reach,inline_link_clicks,inline_link_click_ctr,frequency,actions,date_start,date_stop", time_range: { since, until: today } });
-      if (!r || !r.date_start) { lines.push(`• *${c.name}* — 아직 노출 기록이 없어요`); continue; }
+      const [[r], imgs] = await Promise.all([
+        meta(env, `${c.id}/insights`, { fields: "impressions,reach,inline_link_clicks,inline_link_click_ctr,frequency,actions,date_start,date_stop", time_range: { since, until: today } }),
+        creatives(env, c.id)]);
+      const st = c.effective_status === "ACTIVE" ? "🟢 진행중" : c.effective_status === "COMPLETED" ? "⚪ 종료" : "⏸️ 중지";
+      if (!r || !r.date_start) { lines[idx] = { name: c.name, text: `*${c.name}*\n${st}  ·  아직 노출 기록이 없어요`, imgs }; return; }
       const [res, lab] = results(r);
-      const st = c.effective_status === "ACTIVE" ? "진행중" : c.effective_status === "COMPLETED" ? "종료" : "중지";
-      lines.push(`• *${c.name}* (${md(r.date_start)}~${md(r.date_stop)}, ${st})\n   ${lab} *${n(res)}* · 도달 ${n(r.reach)} · 노출 ${n(r.impressions)} · 클릭 ${n(r.inline_link_clicks)} · CTR ${Number(r.inline_link_click_ctr || 0).toFixed(2)}%`);
-    }
+      lines[idx] = { name: c.name, imgs,
+        text: `*${c.name}*\n${st}  ·  ${md(r.date_start)}~${md(r.date_stop)}\n🎯 ${lab} *${n(res)}*\n👀 도달 ${n(r.reach)}  ·  노출 ${n(r.impressions)}\n👆 클릭 ${n(r.inline_link_clicks)}  ·  CTR ${Number(r.inline_link_click_ctr || 0).toFixed(2)}%` };
+    }));
   }
-  return lines;
+  return lines.filter(Boolean);
+}
+function toBlocks(head, rows) {
+  const b = [{ type: "section", text: { type: "mrkdwn", text: head } }];
+  for (const r of rows) {
+    if (b.length > 44) break;
+    b.push({ type: "divider" });
+    const sec = { type: "section", text: { type: "mrkdwn", text: r.text } };
+    if (r.imgs[0]) sec.accessory = { type: "image", image_url: r.imgs[0].url, alt_text: r.imgs[0].name.slice(0, 200) };
+    b.push(sec);
+    const more = r.imgs.slice(1, 10);
+    if (more.length) b.push({ type: "context", elements: [...more.map(i => ({ type: "image", image_url: i.url, alt_text: i.name.slice(0, 200) })), { type: "mrkdwn", text: `소재 ${r.imgs.length}개` }].slice(0, 10) });
+  }
+  b.push({ type: "context", elements: [{ type: "mrkdwn", text: "<https://jh89492000.github.io/estimate/meta/|📈 전체 성과 페이지>  ·  금액은 표시하지 않아요" }] });
+  return b;
 }
 async function slack(env, method, body) {
   const r = await fetch(`https://slack.com/api/${method}`, { method: "POST", headers: { "content-type": "application/json; charset=utf-8", authorization: `Bearer ${env.SLACK_BOT_TOKEN}` }, body: JSON.stringify(body) });
@@ -67,15 +101,21 @@ async function slack(env, method, body) {
 async function handle(env, ev) {
   const raw = clean(ev.text).replace(/<[^>]+>/g, " ");
   const query = raw.replace(STOP, " ").replace(/\s+/g, " ").trim();
-  let text;
+  const where = { channel: ev.channel, thread_ts: ev.thread_ts || ev.ts, unfurl_links: false, unfurl_media: false };
   try {
-    const lines = await lookup(env, query);
-    text = lines.length ? `📊 메타 성과 ${query ? `'${query}' ` : "(진행중 전체) "}— ${md(kstToday())} 기준\n${lines.join("\n")}\n👉 https://jh89492000.github.io/estimate/meta/`
-      : `📊 '${query}'이(가) 들어간 메타 캠페인을 못 찾았어요. 캠페인 이름의 일부로 다시 써 주세요 (예: 청라아크원 결과).`;
+    const rows = await lookup(env, query);
+    if (!rows.length) return slack(env, "chat.postMessage", { ...where, text: `📊 '${query}'이(가) 들어간 메타 캠페인을 못 찾았어요. 캠페인 이름의 일부로 다시 써 주세요 (예: 청라아크원).` });
+    const head = `📊 *메타 성과 ${query ? `'${query}'` : "진행중 전체"}*  ·  ${md(kstToday())} 기준  ·  캠페인 ${rows.length}개`;
+    const plain = `${head}\n\n${rows.map(r => r.text).join("\n\n")}`;
+    const r1 = await slack(env, "chat.postMessage", { ...where, text: plain.slice(0, 3900), blocks: toBlocks(head, rows) });
+    if (!r1.ok) {
+      // 이미지 문제로 실패하면 이미지 없이 다시
+      const r2 = await slack(env, "chat.postMessage", { ...where, text: plain.slice(0, 3900), blocks: toBlocks(head, rows.map(r => ({ ...r, imgs: [] }))) });
+      if (!r2.ok) await slack(env, "chat.postMessage", { ...where, text: plain.slice(0, 3900) });
+    }
   } catch (e) {
-    text = `📊 메타 성과를 가져오지 못했어요 — ${String(e.message).slice(0, 120)}\n(토큰이 만료됐다면 관리자에게 알려주세요)`;
+    await slack(env, "chat.postMessage", { ...where, text: `📊 메타 성과를 가져오지 못했어요 — ${String(e.message).slice(0, 120)}\n(토큰이 만료됐다면 관리자에게 알려주세요)` });
   }
-  await slack(env, "chat.postMessage", { channel: ev.channel, thread_ts: ev.thread_ts || ev.ts, text, unfurl_links: false });
 }
 const CH_EST = "C0CT0PR6NH5", CH_REP = "C0CT0PR7R8F", CH_RES = "C0CVCQ2P6QH"; // #견적서, #광고리포트, #광고성과
 const MEDIA = /(아나운서|meta|메타|페이스북|인스타|sns|유튜브|youtube|쇼츠|gfa|파워\s*링크|gdn|디[맨멘]드\s*젠|카카오|모먼트|lms|문자|숏폼|영상\s*제작|홈페이지|랜딩)/i;
