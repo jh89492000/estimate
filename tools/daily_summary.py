@@ -91,19 +91,25 @@ def main():
     n_pause = sum(1 for i in items if i["id"] not in matched and st(i) == "pause")
     n_wait = sum(1 for i in items if st(i) == "wait")
 
-    L = [f"*{T.month}/{T.day} ({DOW[T.weekday()]})*   진행중 {n_run}  ·  대기 {n_wait}  ·  중지 {n_pause}"]
+    L = [f"📅 *{T.month}/{T.day} ({DOW[T.weekday()]}) 광고 현황*",
+         f"🟢 진행중 *{n_run}*      🟡 대기 *{n_wait}*      ⏸️ 중지 *{n_pause}*"]
 
     week_end = (T + dt.timedelta(days=6)).isoformat()
     ending = sorted([r for r in rows if r["end"] and today <= r["end"] <= week_end], key=lambda r: r["end"])
     if ending:
-        L += ["", f"*이번 주 종료 {len(ending)}*"]
+        L += ["", f"⏰ *이번 주 종료 {len(ending)}건*"]
         by_day = OrderedDict()
         for r in ending:
             sites = by_day.setdefault(r["end"], OrderedDict())
             sites[r["site"]] = sites.get(r["site"], 0) + 1
         for d, sites in by_day.items():
-            label = "오늘" if d == today else ("내일" if d == (T + dt.timedelta(days=1)).isoformat() else md(d))
-            L.append(f"`{label}`  " + ", ".join(f"{k} {v}" if v > 1 else k for k, v in sites.items()))
+            if d == today:
+                label = "🔴 `오늘`"
+            elif d == (T + dt.timedelta(days=1)).isoformat():
+                label = "🟠 `내일`"
+            else:
+                label = f"🔵 `{md(d)}`"
+            L.append(f"{label}  " + "  ·  ".join(f"{k} ({v})" if v > 1 else k for k, v in sites.items()))
 
     def posted(i):
         try:
@@ -113,12 +119,12 @@ def main():
     y = (T - dt.timedelta(days=1)).isoformat()
     new = [i.get("site", "") for i in items if st(i) != "cancel" and posted(i) >= y]
     if new:
-        L += ["", "*새 요청*  " + ", ".join(new)]
+        L += ["", "🆕 *새 요청*  " + "  ·  ".join(new)]
 
     unassigned = sum(1 for r in rows if r["manager"] == "미지정")
-    foot = "<https://jh89492000.github.io/estimate/calendar/|캘린더 보기>"
+    foot = "📆 <https://jh89492000.github.io/estimate/calendar/|캘린더 보기>"
     if unassigned:
-        foot = f"담당 미지정 {unassigned}건  ·  " + foot
+        foot = f"👤 담당 미지정 {unassigned}건      " + foot
     L += ["", foot]
     print("\n".join(L))
 
