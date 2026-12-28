@@ -57,7 +57,7 @@ async def main():
     for mgr, cs in sorted(by_mgr.items()):
         if only and O.plain_name(only) != mgr:
             continue
-        uid = O.slack_id(mgr)
+        uid = os.environ.get("WEEKLY_TO") or O.slack_id(mgr)  # WEEKLY_TO: 테스트로 다른 사람에게
         if not uid:
             unassigned += cs; continue
         dm = S.api("conversations.open", {"users": uid}).get("channel", {}).get("id")

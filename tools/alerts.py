@@ -64,7 +64,7 @@ def main():
 
     # ③ 광고 거부·오류
     try:
-        accts = sorted({c["account"] for c in camps if c.get("account")}) or ["act_460966095767035"]
+        accts = [a.strip() if a.strip().startswith("act_") else "act_" + a.strip() for a in (os.environ.get("META_AD_ACCOUNTS") or "").split(",") if a.strip()] or ["act_460966095767035"]
         live_ids = {c["id"] for c in camps if c.get("status") == "active"}
         byid = {c["id"]: c for c in camps}
         for act in accts:

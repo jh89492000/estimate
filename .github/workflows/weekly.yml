@@ -7,6 +7,9 @@ on:
       only:
         description: "이 담당자에게만 보내기(테스트, 비우면 전체)"
         required: false
+      to:
+        description: "테스트: 받는 사람 슬랙 ID(비우면 담당자 본인)"
+        required: false
 permissions:
   contents: read
 jobs:
@@ -31,4 +34,5 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           META_AD_ACCOUNTS: ${{ vars.META_AD_ACCOUNTS }}
           WEEKLY_ONLY: ${{ github.event.inputs.only }}
+          WEEKLY_TO: ${{ github.event.inputs.to }}
         run: python tools/weekly_dm.py

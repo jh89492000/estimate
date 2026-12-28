@@ -23,6 +23,7 @@ jobs:
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          META_AD_ACCOUNTS: ${{ vars.META_AD_ACCOUNTS }}
         run: python3 tools/alerts.py
       - name: 바뀐 내용 저장
         run: |
