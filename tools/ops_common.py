@@ -96,6 +96,9 @@ def slack_id(name):
     fixed = load("ops/members.json", {})
     if fixed.get(name):
         return fixed[name]
+    for k, v in load("ops/contacts.json", {}).items():
+        if k.startswith("U") and isinstance(v, dict) and v.get("name") == name and v.get("manager", True):
+            return k
     if _members is None:
         import slack_util as S
         _members = []

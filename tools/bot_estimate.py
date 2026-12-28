@@ -33,13 +33,16 @@ if head:
 contacts=json.load(open(os.path.join(ROOT,"ops/contacts.json"),encoding="utf-8"))
 def find_by_name(nm):
     for k,v in contacts.items():
-        if isinstance(v,dict) and v.get("name")==nm: return v
+        if isinstance(v,dict) and v.get("name")==nm and v.get("manager",True): return v
 info=None
 if mgr:
     info=find_by_name(mgr[0]) or {"name":mgr[0],"title":mgr[1]}
     if mgr[1]: info={**info,"title":mgr[1]}
 else:
     info=contacts.get(ev.get("user","")) or None
+    if info and info.get("manager") is False:
+        S.post(ch,ts,f"📄 {info['name']} {info.get('title','')}님은 담당자로 등록돼 있지 않아요. 글에 `담당 장정훈 과장`처럼 담당자를 적어서 다시 올려 주세요.")
+        sys.exit(0)
     if not info:
         p=S.user(ev.get("user",""))
         info=find_by_name(p["name"]) or p

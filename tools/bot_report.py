@@ -53,7 +53,12 @@ for i,f in enumerate([f for f in ev.get("files",[]) if str(f.get("mimetype",""))
 # 캘린더에서 광고주·담당자
 cal=json.load(open(os.path.join(ROOT,"calendar/data.json"),encoding="utf-8")).get("items",[])
 ci=next((c for c in cal if norm(c.get("site","")) and (norm(c.get("site",""))[:4] in norm(hit["name"]) or norm(q) in norm(c.get("site",""))) and not c.get("sample")),{})
-reporter=S.user(ev.get("user","")).get("name","")
+# 온티드 담당자: 글에 '담당 ○○' → 캘린더 담당자 → 글 올린 사람(직원 명단). 슬랙 표시 이름은 쓰지 않음
+staff=json.load(open(os.path.join(ROOT,"ops/contacts.json"),encoding="utf-8"))
+def staff_by_name(nm): return next((v for k,v in staff.items() if isinstance(v,dict) and v.get("name")==nm and v.get("manager",True)),None)
+mm=re.search(r"담당(?:자)?\s*[:：]?\s*([가-힣]{2,4}?)(?:\s*(?:팀장|과장|대리|대표|실장|부장|차장|이사))?(?![가-힣])",raw)
+who=(staff_by_name(mm.group(1)) if mm else None) or staff_by_name(ci.get("manager","")) or (staff.get(ev.get("user","")) if (staff.get(ev.get("user","")) or {}).get("manager",True) else None)
+reporter=f"{who['name']} {who.get('title','')}".strip() if who else ""
 OBJ={"OUTCOME_LEADS":"잠재고객 확보 (양식 제출)","OUTCOME_TRAFFIC":"랜딩페이지 방문 유도","OUTCOME_AWARENESS":"브랜드 인지도·도달","OUTCOME_ENGAGEMENT":"참여 유도"}
 spec={"site":ci.get("site") or q,"client":ci.get("client") or "","reporter":f"온티드 {reporter}".strip(),"start":start,"base":today,"running":hit["effective_status"]=="ACTIVE",
  "meta":{"results":nres,"result_label":lab,"reach":int(life.get("reach",0)),"impressions":int(life.get("impressions",0)),"chart":"/tmp/rep/chart.png","placements":pl,
