@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T09:38",
+ "updated_at": "2026-12-28T10:55",
  "note": "금액 항목은 수집하지 않음",
  "campaigns": [
   {
@@ -23,132 +23,176 @@
      "date": "2026-11-28",
      "reach": 275,
      "impressions": 294,
+     "clicks": 6,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-11-29",
      "reach": 344,
      "impressions": 391,
+     "clicks": 2,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-11-30",
      "reach": 208,
      "impressions": 231,
+     "clicks": 4,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-01",
      "reach": 196,
      "impressions": 222,
+     "clicks": 4,
+     "leads": 0,
      "results": 4
     },
     {
      "date": "2026-12-02",
      "reach": 114,
      "impressions": 123,
+     "clicks": 4,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-03",
      "reach": 72,
      "impressions": 80,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     },
     {
      "date": "2026-12-04",
      "reach": 71,
      "impressions": 78,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     },
     {
      "date": "2026-12-05",
      "reach": 50,
      "impressions": 53,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     },
     {
      "date": "2026-12-06",
      "reach": 403,
      "impressions": 524,
+     "clicks": 20,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-07",
      "reach": 483,
      "impressions": 628,
+     "clicks": 18,
+     "leads": 5,
      "results": 5
     },
     {
      "date": "2026-12-08",
      "reach": 398,
      "impressions": 508,
+     "clicks": 17,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-09",
      "reach": 225,
      "impressions": 260,
+     "clicks": 4,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-10",
      "reach": 295,
      "impressions": 337,
+     "clicks": 6,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-11",
      "reach": 253,
      "impressions": 315,
+     "clicks": 19,
+     "leads": 5,
      "results": 5
     },
     {
      "date": "2026-12-12",
      "reach": 377,
      "impressions": 468,
+     "clicks": 14,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-13",
      "reach": 320,
      "impressions": 391,
+     "clicks": 8,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-14",
      "reach": 247,
      "impressions": 300,
+     "clicks": 9,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-15",
      "reach": 235,
      "impressions": 289,
+     "clicks": 2,
+     "leads": 0,
      "results": 2
     },
     {
      "date": "2026-12-16",
      "reach": 178,
      "impressions": 217,
+     "clicks": 3,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-17",
      "reach": 157,
      "impressions": 199,
+     "clicks": 7,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-18",
      "reach": 69,
      "impressions": 75,
+     "clicks": 2,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-19",
      "reach": 2,
      "impressions": 2,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     }
    ],
@@ -585,135 +629,173 @@
    "first_day": "2026-07-31",
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
-   "results": 180,
-   "reach": 20790,
-   "impressions": 48160,
-   "frequency": 2.32,
-   "clicks": 1738,
+   "results": 181,
+   "reach": 20817,
+   "impressions": 48177,
+   "frequency": 2.31,
+   "clicks": 1740,
    "ctr": 3.61,
    "daily": [
     {
      "date": "2026-12-10",
      "reach": 1180,
      "impressions": 1359,
+     "clicks": 39,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-11",
      "reach": 1232,
      "impressions": 1417,
+     "clicks": 37,
+     "leads": 6,
      "results": 6
     },
     {
      "date": "2026-12-12",
      "reach": 1279,
      "impressions": 1481,
+     "clicks": 53,
+     "leads": 5,
      "results": 5
     },
     {
      "date": "2026-12-13",
      "reach": 1033,
      "impressions": 1228,
+     "clicks": 37,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-14",
      "reach": 841,
      "impressions": 969,
+     "clicks": 28,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-15",
      "reach": 717,
      "impressions": 850,
+     "clicks": 29,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-16",
      "reach": 676,
      "impressions": 784,
+     "clicks": 19,
+     "leads": 0,
      "results": 19
     },
     {
      "date": "2026-12-17",
      "reach": 397,
      "impressions": 442,
+     "clicks": 15,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-18",
      "reach": 298,
      "impressions": 319,
+     "clicks": 10,
+     "leads": 0,
      "results": 10
     },
     {
      "date": "2026-12-19",
      "reach": 290,
      "impressions": 310,
+     "clicks": 12,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-20",
      "reach": 283,
      "impressions": 349,
+     "clicks": 16,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-21",
      "reach": 336,
      "impressions": 402,
+     "clicks": 11,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-22",
      "reach": 301,
      "impressions": 338,
+     "clicks": 10,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-23",
      "reach": 291,
      "impressions": 313,
+     "clicks": 16,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-24",
      "reach": 309,
      "impressions": 346,
+     "clicks": 8,
+     "leads": 0,
      "results": 8
     },
     {
      "date": "2026-12-25",
      "reach": 344,
      "impressions": 393,
+     "clicks": 9,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-26",
      "reach": 353,
      "impressions": 420,
+     "clicks": 17,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-27",
      "reach": 390,
      "impressions": 452,
+     "clicks": 15,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-28",
-     "reach": 89,
-     "impressions": 94,
-     "results": 1
+     "reach": 102,
+     "impressions": 111,
+     "clicks": 6,
+     "leads": 2,
+     "results": 2
     }
    ],
    "ads": [
     {
      "name": "하남 베라시떼 김한나팀장",
-     "results": 180,
-     "reach": 20790,
-     "impressions": 48161,
-     "clicks": 1738,
+     "results": 181,
+     "reach": 20817,
+     "impressions": 48177,
+     "clicks": 1740,
      "ctr": 3.61
     }
    ]
@@ -1131,78 +1213,104 @@
      "date": "2026-11-28",
      "reach": 436,
      "impressions": 524,
+     "clicks": 11,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-11-29",
      "reach": 411,
      "impressions": 477,
+     "clicks": 5,
+     "leads": 0,
      "results": 5
     },
     {
      "date": "2026-11-30",
      "reach": 373,
      "impressions": 432,
+     "clicks": 9,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-01",
      "reach": 319,
      "impressions": 381,
+     "clicks": 4,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-02",
      "reach": 330,
      "impressions": 394,
+     "clicks": 11,
+     "leads": 0,
      "results": 11
     },
     {
      "date": "2026-12-03",
      "reach": 249,
      "impressions": 291,
+     "clicks": 9,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-04",
      "reach": 284,
      "impressions": 332,
+     "clicks": 3,
+     "leads": 0,
      "results": 3
     },
     {
      "date": "2026-12-05",
      "reach": 248,
      "impressions": 284,
+     "clicks": 2,
+     "leads": 0,
      "results": 2
     },
     {
      "date": "2026-12-06",
      "reach": 177,
      "impressions": 213,
+     "clicks": 4,
+     "leads": 0,
      "results": 4
     },
     {
      "date": "2026-12-07",
      "reach": 183,
      "impressions": 204,
+     "clicks": 3,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-08",
      "reach": 168,
      "impressions": 190,
+     "clicks": 8,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-09",
      "reach": 64,
      "impressions": 66,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     },
     {
      "date": "2026-12-10",
      "reach": 13,
      "impressions": 13,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     }
    ],
@@ -1285,7 +1393,7 @@
    "result_label": "잠재고객",
    "results": 60,
    "reach": 33375,
-   "impressions": 53434,
+   "impressions": 53452,
    "frequency": 1.6,
    "clicks": 1554,
    "ctr": 2.91,
@@ -1294,114 +1402,152 @@
      "date": "2026-11-28",
      "reach": 1098,
      "impressions": 1256,
+     "clicks": 27,
+     "leads": 8,
      "results": 8
     },
     {
      "date": "2026-11-29",
      "reach": 831,
      "impressions": 973,
+     "clicks": 25,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-11-30",
      "reach": 814,
      "impressions": 920,
+     "clicks": 13,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-01",
      "reach": 889,
      "impressions": 1009,
+     "clicks": 25,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-02",
      "reach": 331,
      "impressions": 361,
+     "clicks": 9,
+     "leads": 0,
      "results": 9
     },
     {
      "date": "2026-12-07",
      "reach": 706,
      "impressions": 843,
+     "clicks": 24,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-08",
      "reach": 727,
      "impressions": 925,
+     "clicks": 12,
+     "leads": 0,
      "results": 12
     },
     {
      "date": "2026-12-09",
      "reach": 575,
      "impressions": 705,
+     "clicks": 13,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-10",
      "reach": 508,
      "impressions": 619,
+     "clicks": 7,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-11",
      "reach": 441,
      "impressions": 564,
+     "clicks": 10,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-12",
      "reach": 317,
      "impressions": 402,
+     "clicks": 4,
+     "leads": 0,
      "results": 4
     },
     {
      "date": "2026-12-13",
      "reach": 122,
      "impressions": 129,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     },
     {
      "date": "2026-12-22",
      "reach": 439,
      "impressions": 545,
+     "clicks": 9,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-23",
      "reach": 423,
      "impressions": 527,
+     "clicks": 4,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-24",
      "reach": 359,
      "impressions": 469,
+     "clicks": 8,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-25",
      "reach": 315,
      "impressions": 388,
+     "clicks": 7,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-26",
      "reach": 323,
      "impressions": 421,
+     "clicks": 9,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-27",
      "reach": 258,
      "impressions": 331,
+     "clicks": 8,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-28",
-     "reach": 84,
-     "impressions": 93,
+     "reach": 93,
+     "impressions": 111,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     }
    ],
@@ -1410,7 +1556,7 @@
      "name": "부천 두산위브 더 제니스",
      "results": 60,
      "reach": 33375,
-     "impressions": 53434,
+     "impressions": 53452,
      "clicks": 1554,
      "ctr": 2.91
     }
@@ -1427,8 +1573,8 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 57,
-   "reach": 16493,
-   "impressions": 26565,
+   "reach": 16518,
+   "impressions": 26596,
    "frequency": 1.61,
    "clicks": 648,
    "ctr": 2.44,
@@ -1437,120 +1583,160 @@
      "date": "2026-11-28",
      "reach": 1896,
      "impressions": 2050,
+     "clicks": 51,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-11-29",
      "reach": 1454,
      "impressions": 1559,
+     "clicks": 57,
+     "leads": 7,
      "results": 7
     },
     {
      "date": "2026-11-30",
      "reach": 1543,
      "impressions": 1620,
+     "clicks": 48,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-01",
      "reach": 1434,
      "impressions": 1533,
+     "clicks": 31,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-02",
      "reach": 1341,
      "impressions": 1441,
+     "clicks": 30,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-03",
      "reach": 1430,
      "impressions": 1480,
+     "clicks": 25,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-04",
      "reach": 1171,
      "impressions": 1215,
+     "clicks": 30,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-05",
      "reach": 1394,
      "impressions": 1490,
+     "clicks": 38,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-06",
      "reach": 1143,
      "impressions": 1168,
+     "clicks": 42,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-07",
      "reach": 964,
      "impressions": 1026,
+     "clicks": 26,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-08",
      "reach": 1063,
      "impressions": 1091,
+     "clicks": 25,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-09",
      "reach": 907,
      "impressions": 972,
+     "clicks": 22,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-10",
      "reach": 901,
      "impressions": 919,
+     "clicks": 15,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-11",
      "reach": 690,
      "impressions": 702,
+     "clicks": 12,
+     "leads": 0,
      "results": 12
     },
     {
      "date": "2026-12-12",
      "reach": 134,
      "impressions": 134,
+     "clicks": 5,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-24",
      "reach": 319,
      "impressions": 338,
+     "clicks": 5,
+     "leads": 0,
      "results": 5
     },
     {
      "date": "2026-12-25",
      "reach": 440,
      "impressions": 463,
+     "clicks": 11,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-26",
      "reach": 798,
      "impressions": 882,
+     "clicks": 22,
+     "leads": 0,
      "results": 22
     },
     {
      "date": "2026-12-27",
      "reach": 595,
      "impressions": 647,
+     "clicks": 11,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-28",
-     "reach": 186,
-     "impressions": 199,
+     "reach": 224,
+     "impressions": 230,
+     "clicks": 1,
+     "leads": 1,
      "results": 1
     }
    ],
@@ -1558,8 +1744,8 @@
     {
      "name": "산곡역 자이 힐스테이트 _ 온티드",
      "results": 57,
-     "reach": 16493,
-     "impressions": 26563,
+     "reach": 16518,
+     "impressions": 26596,
      "clicks": 648,
      "ctr": 2.44
     }
@@ -1586,180 +1772,240 @@
      "date": "2026-11-28",
      "reach": 1426,
      "impressions": 1544,
+     "clicks": 35,
+     "leads": 6,
      "results": 6
     },
     {
      "date": "2026-11-29",
      "reach": 1535,
      "impressions": 1665,
+     "clicks": 45,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-11-30",
      "reach": 841,
      "impressions": 900,
+     "clicks": 30,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-01",
      "reach": 778,
      "impressions": 847,
+     "clicks": 31,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-02",
      "reach": 775,
      "impressions": 864,
+     "clicks": 21,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-03",
      "reach": 654,
      "impressions": 720,
+     "clicks": 11,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-04",
      "reach": 486,
      "impressions": 534,
+     "clicks": 15,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-05",
      "reach": 616,
      "impressions": 684,
+     "clicks": 17,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-06",
      "reach": 547,
      "impressions": 607,
+     "clicks": 22,
+     "leads": 0,
      "results": 22
     },
     {
      "date": "2026-12-07",
      "reach": 603,
      "impressions": 652,
+     "clicks": 16,
+     "leads": 0,
      "results": 16
     },
     {
      "date": "2026-12-08",
      "reach": 443,
      "impressions": 479,
+     "clicks": 20,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-09",
      "reach": 461,
      "impressions": 508,
+     "clicks": 12,
+     "leads": 0,
      "results": 12
     },
     {
      "date": "2026-12-10",
      "reach": 425,
      "impressions": 473,
+     "clicks": 13,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-11",
      "reach": 372,
      "impressions": 413,
+     "clicks": 8,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-12",
      "reach": 357,
      "impressions": 412,
+     "clicks": 16,
+     "leads": 5,
      "results": 5
     },
     {
      "date": "2026-12-13",
      "reach": 336,
      "impressions": 349,
+     "clicks": 15,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-14",
      "reach": 344,
      "impressions": 349,
+     "clicks": 9,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-15",
      "reach": 287,
      "impressions": 316,
+     "clicks": 7,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-16",
      "reach": 302,
      "impressions": 334,
+     "clicks": 8,
+     "leads": 0,
      "results": 8
     },
     {
      "date": "2026-12-17",
      "reach": 259,
      "impressions": 286,
+     "clicks": 11,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-18",
      "reach": 265,
      "impressions": 293,
+     "clicks": 9,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-19",
      "reach": 203,
      "impressions": 223,
+     "clicks": 9,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-20",
      "reach": 239,
      "impressions": 265,
+     "clicks": 4,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-21",
      "reach": 202,
      "impressions": 221,
+     "clicks": 3,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-22",
      "reach": 185,
      "impressions": 203,
+     "clicks": 11,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-23",
      "reach": 155,
      "impressions": 166,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     },
     {
      "date": "2026-12-24",
      "reach": 142,
      "impressions": 151,
+     "clicks": 4,
+     "leads": 0,
      "results": 4
     },
     {
      "date": "2026-12-25",
      "reach": 93,
      "impressions": 105,
+     "clicks": 4,
+     "leads": 0,
      "results": 4
     },
     {
      "date": "2026-12-26",
      "reach": 79,
      "impressions": 82,
+     "clicks": 3,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-27",
      "reach": 10,
      "impressions": 12,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     }
    ],
@@ -1786,7 +2032,7 @@
    "result_label": "잠재고객",
    "results": 34,
    "reach": 5038,
-   "impressions": 10143,
+   "impressions": 10145,
    "frequency": 2.01,
    "clicks": 209,
    "ctr": 2.06,
@@ -1795,186 +2041,248 @@
      "date": "2026-11-28",
      "reach": 516,
      "impressions": 568,
+     "clicks": 12,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-11-29",
      "reach": 463,
      "impressions": 494,
+     "clicks": 6,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-11-30",
      "reach": 464,
      "impressions": 492,
+     "clicks": 3,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-01",
      "reach": 285,
      "impressions": 315,
+     "clicks": 5,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-02",
      "reach": 265,
      "impressions": 302,
+     "clicks": 8,
+     "leads": 0,
      "results": 8
     },
     {
      "date": "2026-12-03",
      "reach": 285,
      "impressions": 315,
+     "clicks": 6,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-04",
      "reach": 341,
      "impressions": 358,
+     "clicks": 6,
+     "leads": 0,
      "results": 6
     },
     {
      "date": "2026-12-05",
      "reach": 428,
      "impressions": 487,
+     "clicks": 11,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-06",
      "reach": 406,
      "impressions": 458,
+     "clicks": 11,
+     "leads": 0,
      "results": 11
     },
     {
      "date": "2026-12-07",
      "reach": 440,
      "impressions": 501,
+     "clicks": 16,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-08",
      "reach": 453,
      "impressions": 517,
+     "clicks": 10,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-09",
      "reach": 423,
      "impressions": 499,
+     "clicks": 15,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-10",
      "reach": 428,
      "impressions": 482,
+     "clicks": 6,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-11",
      "reach": 353,
      "impressions": 400,
+     "clicks": 8,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-12",
      "reach": 368,
      "impressions": 422,
+     "clicks": 10,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-13",
      "reach": 361,
      "impressions": 435,
+     "clicks": 7,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-14",
      "reach": 331,
      "impressions": 380,
+     "clicks": 12,
+     "leads": 0,
      "results": 12
     },
     {
      "date": "2026-12-15",
      "reach": 261,
      "impressions": 305,
+     "clicks": 11,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-16",
      "reach": 263,
      "impressions": 316,
+     "clicks": 9,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-17",
      "reach": 319,
      "impressions": 370,
+     "clicks": 9,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-18",
      "reach": 200,
      "impressions": 230,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     },
     {
      "date": "2026-12-19",
      "reach": 205,
      "impressions": 237,
+     "clicks": 8,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-20",
      "reach": 167,
      "impressions": 197,
+     "clicks": 5,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-21",
      "reach": 184,
      "impressions": 218,
+     "clicks": 4,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-22",
      "reach": 185,
      "impressions": 217,
+     "clicks": 6,
+     "leads": 0,
      "results": 6
     },
     {
      "date": "2026-12-23",
      "reach": 95,
      "impressions": 101,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     },
     {
      "date": "2026-12-24",
      "reach": 87,
      "impressions": 100,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     },
     {
      "date": "2026-12-25",
      "reach": 77,
      "impressions": 83,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     },
     {
      "date": "2026-12-26",
      "reach": 52,
      "impressions": 53,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     },
     {
      "date": "2026-12-27",
      "reach": 51,
      "impressions": 55,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     },
     {
      "date": "2026-12-28",
-     "reach": 12,
-     "impressions": 13,
+     "reach": 14,
+     "impressions": 15,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     }
    ],
@@ -1983,7 +2291,7 @@
      "name": "음성자이센트럴시티 박종숙",
      "results": 34,
      "reach": 5038,
-     "impressions": 10143,
+     "impressions": 10145,
      "clicks": 209,
      "ctr": 2.06
     }
@@ -2000,196 +2308,258 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 15,
-   "reach": 25167,
-   "impressions": 37724,
+   "reach": 25198,
+   "impressions": 37771,
    "frequency": 1.5,
    "clicks": 1274,
-   "ctr": 3.38,
+   "ctr": 3.37,
    "daily": [
     {
      "date": "2026-11-28",
      "reach": 1646,
      "impressions": 1841,
+     "clicks": 99,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-11-29",
      "reach": 1458,
      "impressions": 1520,
+     "clicks": 57,
+     "leads": 0,
      "results": 57
     },
     {
      "date": "2026-11-30",
      "reach": 1242,
      "impressions": 1318,
+     "clicks": 47,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-01",
      "reach": 1730,
      "impressions": 1806,
+     "clicks": 50,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-02",
      "reach": 1436,
      "impressions": 1517,
+     "clicks": 64,
+     "leads": 0,
      "results": 64
     },
     {
      "date": "2026-12-03",
      "reach": 1236,
      "impressions": 1321,
+     "clicks": 41,
+     "leads": 0,
      "results": 41
     },
     {
      "date": "2026-12-04",
      "reach": 1242,
      "impressions": 1313,
+     "clicks": 32,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-05",
      "reach": 1288,
      "impressions": 1430,
+     "clicks": 39,
+     "leads": 0,
      "results": 39
     },
     {
      "date": "2026-12-06",
      "reach": 1260,
      "impressions": 1415,
+     "clicks": 52,
+     "leads": 0,
      "results": 52
     },
     {
      "date": "2026-12-07",
      "reach": 1436,
      "impressions": 1539,
+     "clicks": 53,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-08",
      "reach": 1275,
      "impressions": 1390,
+     "clicks": 52,
+     "leads": 0,
      "results": 52
     },
     {
      "date": "2026-12-09",
      "reach": 1214,
      "impressions": 1319,
+     "clicks": 36,
+     "leads": 0,
      "results": 36
     },
     {
      "date": "2026-12-10",
      "reach": 1236,
      "impressions": 1357,
+     "clicks": 54,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-11",
      "reach": 1303,
      "impressions": 1430,
+     "clicks": 40,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-12",
      "reach": 1134,
      "impressions": 1306,
+     "clicks": 29,
+     "leads": 0,
      "results": 29
     },
     {
      "date": "2026-12-13",
      "reach": 1196,
      "impressions": 1331,
+     "clicks": 44,
+     "leads": 0,
      "results": 44
     },
     {
      "date": "2026-12-14",
      "reach": 1096,
      "impressions": 1149,
+     "clicks": 44,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-15",
      "reach": 1220,
      "impressions": 1318,
+     "clicks": 41,
+     "leads": 0,
      "results": 41
     },
     {
      "date": "2026-12-16",
      "reach": 1225,
      "impressions": 1304,
+     "clicks": 49,
+     "leads": 0,
      "results": 49
     },
     {
      "date": "2026-12-17",
      "reach": 1011,
      "impressions": 1066,
+     "clicks": 43,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-18",
      "reach": 1081,
      "impressions": 1207,
+     "clicks": 49,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-19",
      "reach": 1122,
      "impressions": 1194,
+     "clicks": 43,
+     "leads": 0,
      "results": 43
     },
     {
      "date": "2026-12-20",
      "reach": 1140,
      "impressions": 1284,
+     "clicks": 39,
+     "leads": 0,
      "results": 39
     },
     {
      "date": "2026-12-21",
      "reach": 1046,
      "impressions": 1140,
+     "clicks": 41,
+     "leads": 0,
      "results": 41
     },
     {
      "date": "2026-12-22",
      "reach": 795,
      "impressions": 862,
+     "clicks": 19,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-23",
      "reach": 861,
      "impressions": 919,
+     "clicks": 23,
+     "leads": 0,
      "results": 23
     },
     {
      "date": "2026-12-24",
      "reach": 600,
      "impressions": 663,
+     "clicks": 19,
+     "leads": 0,
      "results": 19
     },
     {
      "date": "2026-12-25",
      "reach": 635,
      "impressions": 711,
+     "clicks": 12,
+     "leads": 0,
      "results": 12
     },
     {
      "date": "2026-12-26",
      "reach": 569,
      "impressions": 614,
+     "clicks": 17,
+     "leads": 0,
      "results": 17
     },
     {
      "date": "2026-12-27",
      "reach": 538,
      "impressions": 589,
+     "clicks": 27,
+     "leads": 0,
      "results": 27
     },
     {
      "date": "2026-12-28",
-     "reach": 228,
-     "impressions": 255,
+     "reach": 280,
+     "impressions": 302,
+     "clicks": 6,
+     "leads": 0,
      "results": 6
     }
    ],
@@ -2197,10 +2567,10 @@
     {
      "name": "음성자이센트럴시티 박영숙",
      "results": 15,
-     "reach": 25167,
-     "impressions": 37724,
+     "reach": 25198,
+     "impressions": 37771,
      "clicks": 1274,
-     "ctr": 3.38
+     "ctr": 3.37
     }
    ]
   },
@@ -2215,200 +2585,260 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 14,
-   "reach": 16435,
-   "impressions": 28398,
+   "reach": 16438,
+   "impressions": 28444,
    "frequency": 1.73,
-   "clicks": 885,
+   "clicks": 887,
    "ctr": 3.12,
    "daily": [
     {
      "date": "2026-11-29",
      "reach": 219,
      "impressions": 251,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     },
     {
      "date": "2026-11-30",
      "reach": 604,
      "impressions": 685,
+     "clicks": 30,
+     "leads": 0,
      "results": 30
     },
     {
      "date": "2026-12-01",
      "reach": 1254,
      "impressions": 1320,
+     "clicks": 40,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-02",
      "reach": 1279,
      "impressions": 1352,
+     "clicks": 37,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-03",
      "reach": 1254,
      "impressions": 1356,
+     "clicks": 60,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-04",
      "reach": 1294,
      "impressions": 1388,
+     "clicks": 63,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-05",
      "reach": 1436,
      "impressions": 1583,
+     "clicks": 52,
+     "leads": 0,
      "results": 52
     },
     {
      "date": "2026-12-06",
      "reach": 1422,
      "impressions": 1598,
+     "clicks": 57,
+     "leads": 0,
      "results": 57
     },
     {
      "date": "2026-12-07",
      "reach": 1518,
      "impressions": 1733,
+     "clicks": 52,
+     "leads": 0,
      "results": 52
     },
     {
      "date": "2026-12-08",
      "reach": 1049,
      "impressions": 1102,
+     "clicks": 28,
+     "leads": 0,
      "results": 28
     },
     {
      "date": "2026-12-09",
      "reach": 798,
      "impressions": 880,
+     "clicks": 25,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-10",
      "reach": 992,
      "impressions": 1181,
+     "clicks": 30,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-11",
      "reach": 995,
      "impressions": 1122,
+     "clicks": 41,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-12",
      "reach": 915,
      "impressions": 1053,
+     "clicks": 27,
+     "leads": 0,
      "results": 27
     },
     {
      "date": "2026-12-13",
      "reach": 890,
      "impressions": 1060,
+     "clicks": 22,
+     "leads": 0,
      "results": 22
     },
     {
      "date": "2026-12-14",
      "reach": 609,
      "impressions": 710,
+     "clicks": 14,
+     "leads": 0,
      "results": 14
     },
     {
      "date": "2026-12-15",
      "reach": 804,
      "impressions": 936,
+     "clicks": 39,
+     "leads": 0,
      "results": 39
     },
     {
      "date": "2026-12-16",
      "reach": 697,
      "impressions": 807,
+     "clicks": 24,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-17",
      "reach": 619,
      "impressions": 753,
+     "clicks": 18,
+     "leads": 0,
      "results": 18
     },
     {
      "date": "2026-12-18",
      "reach": 716,
      "impressions": 802,
+     "clicks": 30,
+     "leads": 0,
      "results": 30
     },
     {
      "date": "2026-12-19",
      "reach": 687,
      "impressions": 790,
+     "clicks": 25,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-20",
      "reach": 779,
      "impressions": 878,
+     "clicks": 18,
+     "leads": 0,
      "results": 18
     },
     {
      "date": "2026-12-21",
      "reach": 653,
      "impressions": 763,
+     "clicks": 24,
+     "leads": 0,
      "results": 24
     },
     {
      "date": "2026-12-22",
      "reach": 615,
      "impressions": 719,
+     "clicks": 24,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-23",
      "reach": 700,
      "impressions": 797,
+     "clicks": 30,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-24",
      "reach": 624,
      "impressions": 734,
+     "clicks": 19,
+     "leads": 0,
      "results": 19
     },
     {
      "date": "2026-12-25",
      "reach": 511,
      "impressions": 599,
+     "clicks": 13,
+     "leads": 0,
      "results": 13
     },
     {
      "date": "2026-12-26",
      "reach": 597,
      "impressions": 720,
+     "clicks": 27,
+     "leads": 0,
      "results": 27
     },
     {
      "date": "2026-12-27",
      "reach": 479,
      "impressions": 557,
+     "clicks": 12,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-28",
-     "reach": 158,
-     "impressions": 169,
-     "results": 3
+     "reach": 202,
+     "impressions": 215,
+     "clicks": 5,
+     "leads": 0,
+     "results": 5
     }
    ],
    "ads": [
     {
      "name": "음성자이센트럴시티 최효원",
      "results": 14,
-     "reach": 16435,
-     "impressions": 28398,
-     "clicks": 885,
+     "reach": 16438,
+     "impressions": 28444,
+     "clicks": 887,
      "ctr": 3.12
     }
    ]
@@ -2434,156 +2864,208 @@
      "date": "2026-11-30",
      "reach": 1382,
      "impressions": 1519,
+     "clicks": 41,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-01",
      "reach": 4057,
      "impressions": 4519,
+     "clicks": 227,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-02",
      "reach": 3770,
      "impressions": 4175,
+     "clicks": 181,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-03",
      "reach": 5053,
      "impressions": 5562,
+     "clicks": 275,
+     "leads": 0,
      "results": 275
     },
     {
      "date": "2026-12-04",
      "reach": 5187,
      "impressions": 5674,
+     "clicks": 304,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-05",
      "reach": 5155,
      "impressions": 5633,
+     "clicks": 280,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-06",
      "reach": 4646,
      "impressions": 5135,
+     "clicks": 220,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-07",
      "reach": 4774,
      "impressions": 5183,
+     "clicks": 256,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-08",
      "reach": 4231,
      "impressions": 4632,
+     "clicks": 236,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-09",
      "reach": 3755,
      "impressions": 4213,
+     "clicks": 189,
+     "leads": 0,
      "results": 189
     },
     {
      "date": "2026-12-10",
      "reach": 4327,
      "impressions": 4833,
+     "clicks": 213,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-11",
      "reach": 4440,
      "impressions": 4881,
+     "clicks": 222,
+     "leads": 0,
      "results": 222
     },
     {
      "date": "2026-12-12",
      "reach": 4217,
      "impressions": 4781,
+     "clicks": 227,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-13",
      "reach": 4925,
      "impressions": 5513,
+     "clicks": 245,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-14",
      "reach": 3605,
      "impressions": 3990,
+     "clicks": 158,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-15",
      "reach": 4316,
      "impressions": 4876,
+     "clicks": 195,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-16",
      "reach": 3945,
      "impressions": 4500,
+     "clicks": 205,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-17",
      "reach": 4317,
      "impressions": 4822,
+     "clicks": 206,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-18",
      "reach": 4126,
      "impressions": 4676,
+     "clicks": 227,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-19",
      "reach": 4701,
      "impressions": 5306,
+     "clicks": 245,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-20",
      "reach": 4693,
      "impressions": 5375,
+     "clicks": 234,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-21",
      "reach": 3566,
      "impressions": 4177,
+     "clicks": 151,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-22",
      "reach": 4472,
      "impressions": 5014,
+     "clicks": 209,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-23",
      "reach": 4458,
      "impressions": 5022,
+     "clicks": 180,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-24",
      "reach": 4710,
      "impressions": 5244,
+     "clicks": 226,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-25",
      "reach": 1006,
      "impressions": 1037,
+     "clicks": 48,
+     "leads": 1,
      "results": 1
     }
    ],
@@ -2619,156 +3101,208 @@
      "date": "2026-11-30",
      "reach": 1501,
      "impressions": 1562,
+     "clicks": 58,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-01",
      "reach": 2839,
      "impressions": 3057,
+     "clicks": 112,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-02",
      "reach": 2105,
      "impressions": 2249,
+     "clicks": 70,
+     "leads": 0,
      "results": 70
     },
     {
      "date": "2026-12-03",
      "reach": 3709,
      "impressions": 4037,
+     "clicks": 163,
+     "leads": 5,
      "results": 5
     },
     {
      "date": "2026-12-04",
      "reach": 4555,
      "impressions": 4943,
+     "clicks": 226,
+     "leads": 0,
      "results": 226
     },
     {
      "date": "2026-12-05",
      "reach": 4513,
      "impressions": 4968,
+     "clicks": 244,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-06",
      "reach": 3282,
      "impressions": 3749,
+     "clicks": 158,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-07",
      "reach": 3014,
      "impressions": 3321,
+     "clicks": 125,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-08",
      "reach": 2956,
      "impressions": 3157,
+     "clicks": 119,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-09",
      "reach": 2711,
      "impressions": 3072,
+     "clicks": 142,
+     "leads": 0,
      "results": 142
     },
     {
      "date": "2026-12-10",
      "reach": 2777,
      "impressions": 3107,
+     "clicks": 131,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-11",
      "reach": 3865,
      "impressions": 4203,
+     "clicks": 172,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-12",
      "reach": 3956,
      "impressions": 4411,
+     "clicks": 178,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-13",
      "reach": 4246,
      "impressions": 4819,
+     "clicks": 194,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-14",
      "reach": 3209,
      "impressions": 3564,
+     "clicks": 177,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-15",
      "reach": 3756,
      "impressions": 4250,
+     "clicks": 164,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-16",
      "reach": 3394,
      "impressions": 3732,
+     "clicks": 150,
+     "leads": 0,
      "results": 150
     },
     {
      "date": "2026-12-17",
      "reach": 3470,
      "impressions": 3871,
+     "clicks": 167,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-18",
      "reach": 3396,
      "impressions": 3687,
+     "clicks": 166,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-19",
      "reach": 3537,
      "impressions": 4226,
+     "clicks": 185,
+     "leads": 0,
      "results": 185
     },
     {
      "date": "2026-12-20",
      "reach": 3849,
      "impressions": 4350,
+     "clicks": 167,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-21",
      "reach": 3621,
      "impressions": 4079,
+     "clicks": 170,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-22",
      "reach": 3287,
      "impressions": 3725,
+     "clicks": 170,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-23",
      "reach": 3584,
      "impressions": 4188,
+     "clicks": 169,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-24",
      "reach": 3959,
      "impressions": 4418,
+     "clicks": 193,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-25",
      "reach": 904,
      "impressions": 969,
+     "clicks": 40,
+     "leads": 0,
      "results": 40
     }
    ],
@@ -2804,150 +3338,200 @@
      "date": "2026-12-03",
      "reach": 507,
      "impressions": 582,
+     "clicks": 9,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-04",
      "reach": 1147,
      "impressions": 1289,
+     "clicks": 28,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-05",
      "reach": 1068,
      "impressions": 1223,
+     "clicks": 35,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-06",
      "reach": 1339,
      "impressions": 1453,
+     "clicks": 36,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-07",
      "reach": 1093,
      "impressions": 1150,
+     "clicks": 25,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-08",
      "reach": 785,
      "impressions": 886,
+     "clicks": 16,
+     "leads": 0,
      "results": 16
     },
     {
      "date": "2026-12-09",
      "reach": 730,
      "impressions": 824,
+     "clicks": 25,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-10",
      "reach": 814,
      "impressions": 898,
+     "clicks": 21,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-11",
      "reach": 738,
      "impressions": 794,
+     "clicks": 19,
+     "leads": 5,
      "results": 5
     },
     {
      "date": "2026-12-12",
      "reach": 560,
      "impressions": 636,
+     "clicks": 13,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-13",
      "reach": 607,
      "impressions": 665,
+     "clicks": 26,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-14",
      "reach": 551,
      "impressions": 602,
+     "clicks": 16,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-15",
      "reach": 624,
      "impressions": 687,
+     "clicks": 16,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-16",
      "reach": 645,
      "impressions": 689,
+     "clicks": 8,
+     "leads": 0,
      "results": 8
     },
     {
      "date": "2026-12-17",
      "reach": 593,
      "impressions": 654,
+     "clicks": 16,
+     "leads": 0,
      "results": 16
     },
     {
      "date": "2026-12-18",
      "reach": 572,
      "impressions": 636,
+     "clicks": 13,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-19",
      "reach": 480,
      "impressions": 527,
+     "clicks": 19,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-20",
      "reach": 490,
      "impressions": 542,
+     "clicks": 12,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-21",
      "reach": 661,
      "impressions": 753,
+     "clicks": 21,
+     "leads": 0,
      "results": 21
     },
     {
      "date": "2026-12-22",
      "reach": 737,
      "impressions": 806,
+     "clicks": 31,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-23",
      "reach": 286,
      "impressions": 320,
+     "clicks": 5,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-24",
      "reach": 295,
      "impressions": 299,
+     "clicks": 3,
+     "leads": 0,
      "results": 3
     },
     {
      "date": "2026-12-25",
      "reach": 169,
      "impressions": 193,
+     "clicks": 2,
+     "leads": 0,
      "results": 2
     },
     {
      "date": "2026-12-26",
      "reach": 189,
      "impressions": 207,
+     "clicks": 4,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-27",
      "reach": 53,
      "impressions": 54,
+     "clicks": 2,
+     "leads": 0,
      "results": 2
     }
    ],
@@ -2999,132 +3583,176 @@
      "date": "2026-12-04",
      "reach": 434,
      "impressions": 475,
+     "clicks": 5,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-05",
      "reach": 909,
      "impressions": 967,
+     "clicks": 17,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-06",
      "reach": 1056,
      "impressions": 1146,
+     "clicks": 35,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-07",
      "reach": 870,
      "impressions": 964,
+     "clicks": 22,
+     "leads": 0,
      "results": 22
     },
     {
      "date": "2026-12-08",
      "reach": 702,
      "impressions": 752,
+     "clicks": 26,
+     "leads": 0,
      "results": 26
     },
     {
      "date": "2026-12-09",
      "reach": 977,
      "impressions": 1029,
+     "clicks": 34,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-10",
      "reach": 1073,
      "impressions": 1149,
+     "clicks": 31,
+     "leads": 0,
      "results": 31
     },
     {
      "date": "2026-12-11",
      "reach": 1168,
      "impressions": 1342,
+     "clicks": 41,
+     "leads": 0,
      "results": 41
     },
     {
      "date": "2026-12-12",
      "reach": 733,
      "impressions": 776,
+     "clicks": 20,
+     "leads": 0,
      "results": 20
     },
     {
      "date": "2026-12-13",
      "reach": 619,
      "impressions": 656,
+     "clicks": 17,
+     "leads": 0,
      "results": 17
     },
     {
      "date": "2026-12-14",
      "reach": 613,
      "impressions": 647,
+     "clicks": 15,
+     "leads": 0,
      "results": 15
     },
     {
      "date": "2026-12-15",
      "reach": 529,
      "impressions": 576,
+     "clicks": 22,
+     "leads": 0,
      "results": 22
     },
     {
      "date": "2026-12-16",
      "reach": 450,
      "impressions": 481,
+     "clicks": 9,
+     "leads": 0,
      "results": 9
     },
     {
      "date": "2026-12-17",
      "reach": 369,
      "impressions": 387,
+     "clicks": 9,
+     "leads": 0,
      "results": 9
     },
     {
      "date": "2026-12-18",
      "reach": 172,
      "impressions": 175,
+     "clicks": 4,
+     "leads": 0,
      "results": 4
     },
     {
      "date": "2026-12-21",
      "reach": 409,
      "impressions": 440,
+     "clicks": 8,
+     "leads": 0,
      "results": 8
     },
     {
      "date": "2026-12-22",
      "reach": 3238,
      "impressions": 3567,
+     "clicks": 119,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-23",
      "reach": 3630,
      "impressions": 4138,
+     "clicks": 113,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-24",
      "reach": 4171,
      "impressions": 4719,
+     "clicks": 159,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-25",
      "reach": 5651,
      "impressions": 6281,
+     "clicks": 205,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-26",
      "reach": 5147,
      "impressions": 5780,
+     "clicks": 153,
+     "leads": 0,
      "results": 153
     },
     {
      "date": "2026-12-27",
      "reach": 1269,
      "impressions": 1324,
+     "clicks": 33,
+     "leads": 1,
      "results": 1
     }
    ],
@@ -3160,108 +3788,144 @@
      "date": "2026-12-10",
      "reach": 413,
      "impressions": 440,
+     "clicks": 8,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-11",
      "reach": 772,
      "impressions": 854,
+     "clicks": 10,
+     "leads": 0,
      "results": 10
     },
     {
      "date": "2026-12-12",
      "reach": 733,
      "impressions": 799,
+     "clicks": 15,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-13",
      "reach": 820,
      "impressions": 864,
+     "clicks": 11,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-14",
      "reach": 658,
      "impressions": 685,
+     "clicks": 11,
+     "leads": 0,
      "results": 11
     },
     {
      "date": "2026-12-15",
      "reach": 579,
      "impressions": 614,
+     "clicks": 10,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-16",
      "reach": 686,
      "impressions": 764,
+     "clicks": 22,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-17",
      "reach": 687,
      "impressions": 722,
+     "clicks": 15,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-18",
      "reach": 560,
      "impressions": 609,
+     "clicks": 21,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-19",
      "reach": 918,
      "impressions": 979,
+     "clicks": 41,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-20",
      "reach": 1784,
      "impressions": 1913,
+     "clicks": 51,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-21",
      "reach": 1464,
      "impressions": 1582,
+     "clicks": 46,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-22",
      "reach": 1351,
      "impressions": 1497,
+     "clicks": 36,
+     "leads": 0,
      "results": 36
     },
     {
      "date": "2026-12-23",
      "reach": 1360,
      "impressions": 1542,
+     "clicks": 31,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-24",
      "reach": 695,
      "impressions": 725,
+     "clicks": 17,
+     "leads": 0,
      "results": 17
     },
     {
      "date": "2026-12-25",
      "reach": 672,
      "impressions": 684,
+     "clicks": 30,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-26",
      "reach": 573,
      "impressions": 596,
+     "clicks": 12,
+     "leads": 0,
      "results": 12
     },
     {
      "date": "2026-12-27",
      "reach": 136,
      "impressions": 139,
+     "clicks": 2,
+     "leads": 0,
      "results": 2
     }
    ],
@@ -3295,135 +3959,173 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 23,
-   "reach": 4615,
-   "impressions": 8735,
+   "reach": 4624,
+   "impressions": 8759,
    "frequency": 1.89,
-   "clicks": 179,
-   "ctr": 2.05,
+   "clicks": 180,
+   "ctr": 2.06,
    "daily": [
     {
      "date": "2026-12-10",
      "reach": 310,
      "impressions": 364,
+     "clicks": 6,
+     "leads": 0,
      "results": 6
     },
     {
      "date": "2026-12-11",
      "reach": 741,
      "impressions": 899,
+     "clicks": 12,
+     "leads": 0,
      "results": 12
     },
     {
      "date": "2026-12-12",
      "reach": 589,
      "impressions": 692,
+     "clicks": 7,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-13",
      "reach": 436,
      "impressions": 545,
+     "clicks": 9,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-14",
      "reach": 463,
      "impressions": 510,
+     "clicks": 8,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-15",
      "reach": 456,
      "impressions": 541,
+     "clicks": 6,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-16",
      "reach": 407,
      "impressions": 452,
+     "clicks": 9,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-17",
      "reach": 457,
      "impressions": 516,
+     "clicks": 11,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-18",
      "reach": 340,
      "impressions": 377,
+     "clicks": 13,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-19",
      "reach": 373,
      "impressions": 419,
+     "clicks": 14,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-20",
      "reach": 381,
      "impressions": 431,
+     "clicks": 9,
+     "leads": 0,
      "results": 9
     },
     {
      "date": "2026-12-21",
      "reach": 299,
      "impressions": 336,
+     "clicks": 7,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-22",
      "reach": 377,
      "impressions": 423,
+     "clicks": 12,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-23",
      "reach": 316,
      "impressions": 364,
+     "clicks": 6,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-24",
      "reach": 368,
      "impressions": 411,
+     "clicks": 21,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-25",
      "reach": 380,
      "impressions": 420,
+     "clicks": 11,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-26",
      "reach": 441,
      "impressions": 522,
+     "clicks": 7,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-27",
      "reach": 359,
      "impressions": 405,
+     "clicks": 7,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-28",
-     "reach": 98,
-     "impressions": 108,
-     "results": 4
+     "reach": 119,
+     "impressions": 132,
+     "clicks": 5,
+     "leads": 0,
+     "results": 5
     }
    ],
    "ads": [
     {
      "name": "새 잠재 고객 광고",
      "results": 23,
-     "reach": 4615,
-     "impressions": 8735,
-     "clicks": 179,
-     "ctr": 2.05
+     "reach": 4624,
+     "impressions": 8759,
+     "clicks": 180,
+     "ctr": 2.06
     }
    ]
   },
@@ -3438,128 +4140,164 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 18,
-   "reach": 20733,
-   "impressions": 30340,
-   "frequency": 1.46,
-   "clicks": 947,
+   "reach": 20835,
+   "impressions": 30621,
+   "frequency": 1.47,
+   "clicks": 956,
    "ctr": 3.12,
    "daily": [
     {
      "date": "2026-12-11",
      "reach": 373,
      "impressions": 424,
+     "clicks": 2,
+     "leads": 0,
      "results": 2
     },
     {
      "date": "2026-12-12",
      "reach": 788,
      "impressions": 871,
+     "clicks": 24,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-13",
      "reach": 1803,
      "impressions": 2057,
+     "clicks": 74,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-14",
      "reach": 1704,
      "impressions": 1874,
+     "clicks": 62,
+     "leads": 0,
      "results": 62
     },
     {
      "date": "2026-12-15",
      "reach": 1501,
      "impressions": 1659,
+     "clicks": 43,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-16",
      "reach": 1543,
      "impressions": 1656,
+     "clicks": 47,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-17",
      "reach": 1189,
      "impressions": 1308,
+     "clicks": 43,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-18",
      "reach": 1408,
      "impressions": 1569,
+     "clicks": 51,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-19",
      "reach": 1083,
      "impressions": 1226,
+     "clicks": 32,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-20",
      "reach": 1214,
      "impressions": 1405,
+     "clicks": 50,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-21",
      "reach": 1652,
      "impressions": 1806,
+     "clicks": 55,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-22",
      "reach": 1483,
      "impressions": 1578,
+     "clicks": 43,
+     "leads": 0,
      "results": 43
     },
     {
      "date": "2026-12-23",
      "reach": 1688,
      "impressions": 1870,
+     "clicks": 62,
+     "leads": 0,
      "results": 62
     },
     {
      "date": "2026-12-24",
      "reach": 2146,
      "impressions": 2485,
+     "clicks": 78,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-25",
      "reach": 3038,
      "impressions": 3415,
+     "clicks": 118,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-26",
      "reach": 1964,
      "impressions": 2235,
+     "clicks": 67,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-27",
      "reach": 1910,
      "impressions": 2085,
+     "clicks": 70,
+     "leads": 0,
      "results": 70
     },
     {
      "date": "2026-12-28",
-     "reach": 723,
-     "impressions": 817,
-     "results": 26
+     "reach": 987,
+     "impressions": 1098,
+     "clicks": 35,
+     "leads": 0,
+     "results": 35
     }
    ],
    "ads": [
     {
      "name": "마석역더리브센트럴 오승현",
      "results": 18,
-     "reach": 20733,
-     "impressions": 30340,
-     "clicks": 947,
+     "reach": 20835,
+     "impressions": 30621,
+     "clicks": 956,
      "ctr": 3.12
     }
    ]
@@ -3585,96 +4323,128 @@
      "date": "2026-12-11",
      "reach": 252,
      "impressions": 271,
+     "clicks": 3,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-12",
      "reach": 724,
      "impressions": 849,
+     "clicks": 17,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-13",
      "reach": 738,
      "impressions": 815,
+     "clicks": 22,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-14",
      "reach": 1079,
      "impressions": 1170,
+     "clicks": 37,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-15",
      "reach": 1868,
      "impressions": 2071,
+     "clicks": 70,
+     "leads": 0,
      "results": 70
     },
     {
      "date": "2026-12-16",
      "reach": 2164,
      "impressions": 2285,
+     "clicks": 75,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-17",
      "reach": 1723,
      "impressions": 1861,
+     "clicks": 52,
+     "leads": 0,
      "results": 52
     },
     {
      "date": "2026-12-18",
      "reach": 1245,
      "impressions": 1363,
+     "clicks": 42,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-19",
      "reach": 791,
      "impressions": 866,
+     "clicks": 28,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-20",
      "reach": 747,
      "impressions": 802,
+     "clicks": 20,
+     "leads": 0,
      "results": 20
     },
     {
      "date": "2026-12-21",
      "reach": 1103,
      "impressions": 1153,
+     "clicks": 45,
+     "leads": 0,
      "results": 45
     },
     {
      "date": "2026-12-22",
      "reach": 1205,
      "impressions": 1259,
+     "clicks": 40,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-23",
      "reach": 1362,
      "impressions": 1450,
+     "clicks": 33,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-24",
      "reach": 1307,
      "impressions": 1407,
+     "clicks": 54,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-25",
      "reach": 1505,
      "impressions": 1624,
+     "clicks": 49,
+     "leads": 0,
      "results": 49
     },
     {
      "date": "2026-12-26",
      "reach": 649,
      "impressions": 682,
+     "clicks": 16,
+     "leads": 0,
      "results": 16
     }
    ],
@@ -3700,104 +4470,132 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 7,
-   "reach": 9285,
-   "impressions": 13458,
+   "reach": 9301,
+   "impressions": 13498,
    "frequency": 1.45,
-   "clicks": 237,
+   "clicks": 238,
    "ctr": 1.76,
    "daily": [
     {
      "date": "2026-12-15",
      "reach": 724,
      "impressions": 804,
+     "clicks": 11,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-16",
      "reach": 1301,
      "impressions": 1448,
+     "clicks": 31,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-17",
      "reach": 1184,
      "impressions": 1322,
+     "clicks": 31,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-18",
      "reach": 956,
      "impressions": 1041,
+     "clicks": 19,
+     "leads": 0,
      "results": 19
     },
     {
      "date": "2026-12-19",
      "reach": 985,
      "impressions": 997,
+     "clicks": 20,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-20",
      "reach": 898,
      "impressions": 935,
+     "clicks": 21,
+     "leads": 0,
      "results": 21
     },
     {
      "date": "2026-12-21",
      "reach": 703,
      "impressions": 729,
+     "clicks": 11,
+     "leads": 0,
      "results": 11
     },
     {
      "date": "2026-12-22",
      "reach": 759,
      "impressions": 810,
+     "clicks": 11,
+     "leads": 0,
      "results": 11
     },
     {
      "date": "2026-12-23",
      "reach": 741,
      "impressions": 792,
+     "clicks": 15,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-24",
      "reach": 900,
      "impressions": 976,
+     "clicks": 12,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-25",
      "reach": 1074,
      "impressions": 1126,
+     "clicks": 21,
+     "leads": 0,
      "results": 21
     },
     {
      "date": "2026-12-26",
      "reach": 1074,
      "impressions": 1148,
+     "clicks": 15,
+     "leads": 0,
      "results": 15
     },
     {
      "date": "2026-12-27",
      "reach": 1043,
      "impressions": 1144,
+     "clicks": 14,
+     "leads": 0,
      "results": 14
     },
     {
      "date": "2026-12-28",
-     "reach": 172,
-     "impressions": 186,
-     "results": 5
+     "reach": 215,
+     "impressions": 226,
+     "clicks": 6,
+     "leads": 0,
+     "results": 6
     }
    ],
    "ads": [
     {
      "name": "경기광주 제일풍경채 조미순",
      "results": 7,
-     "reach": 9285,
-     "impressions": 13458,
-     "clicks": 237,
+     "reach": 9301,
+     "impressions": 13498,
+     "clicks": 238,
      "ctr": 1.76
     }
    ]
@@ -3813,8 +4611,8 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 6,
-   "reach": 8876,
-   "impressions": 12792,
+   "reach": 8894,
+   "impressions": 12809,
    "frequency": 1.44,
    "clicks": 261,
    "ctr": 2.04,
@@ -3823,84 +4621,112 @@
      "date": "2026-12-15",
      "reach": 1661,
      "impressions": 1986,
+     "clicks": 39,
+     "leads": 0,
      "results": 39
     },
     {
      "date": "2026-12-16",
      "reach": 2136,
      "impressions": 2634,
+     "clicks": 57,
+     "leads": 0,
      "results": 57
     },
     {
      "date": "2026-12-17",
      "reach": 2111,
      "impressions": 2412,
+     "clicks": 45,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-18",
      "reach": 531,
      "impressions": 612,
+     "clicks": 16,
+     "leads": 0,
      "results": 16
     },
     {
      "date": "2026-12-19",
      "reach": 488,
      "impressions": 598,
+     "clicks": 14,
+     "leads": 0,
      "results": 14
     },
     {
      "date": "2026-12-20",
      "reach": 553,
      "impressions": 650,
+     "clicks": 15,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-21",
      "reach": 473,
      "impressions": 615,
+     "clicks": 12,
+     "leads": 0,
      "results": 12
     },
     {
      "date": "2026-12-22",
      "reach": 422,
      "impressions": 512,
+     "clicks": 14,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-23",
      "reach": 371,
      "impressions": 427,
+     "clicks": 12,
+     "leads": 0,
      "results": 12
     },
     {
      "date": "2026-12-24",
      "reach": 547,
      "impressions": 618,
+     "clicks": 10,
+     "leads": 0,
      "results": 10
     },
     {
      "date": "2026-12-25",
      "reach": 607,
      "impressions": 680,
+     "clicks": 11,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-26",
      "reach": 544,
      "impressions": 598,
+     "clicks": 9,
+     "leads": 0,
      "results": 9
     },
     {
      "date": "2026-12-27",
      "reach": 293,
      "impressions": 354,
+     "clicks": 6,
+     "leads": 0,
      "results": 6
     },
     {
      "date": "2026-12-28",
-     "reach": 90,
-     "impressions": 96,
+     "reach": 102,
+     "impressions": 113,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     }
    ],
@@ -3908,8 +4734,8 @@
     {
      "name": "양주옥정디에트르2 윤정빈",
      "results": 6,
-     "reach": 8876,
-     "impressions": 12792,
+     "reach": 8894,
+     "impressions": 12809,
      "clicks": 261,
      "ctr": 2.04
     }
@@ -3936,66 +4762,88 @@
      "date": "2026-12-16",
      "reach": 3770,
      "impressions": 4486,
+     "clicks": 56,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-17",
      "reach": 5203,
      "impressions": 6175,
+     "clicks": 128,
+     "leads": 5,
      "results": 5
     },
     {
      "date": "2026-12-18",
      "reach": 1231,
      "impressions": 1491,
+     "clicks": 24,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-19",
      "reach": 1558,
      "impressions": 2012,
+     "clicks": 54,
+     "leads": 0,
      "results": 54
     },
     {
      "date": "2026-12-20",
      "reach": 1569,
      "impressions": 1879,
+     "clicks": 37,
+     "leads": 0,
      "results": 37
     },
     {
      "date": "2026-12-21",
      "reach": 1626,
      "impressions": 1894,
+     "clicks": 41,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-22",
      "reach": 1808,
      "impressions": 2087,
+     "clicks": 39,
+     "leads": 0,
      "results": 39
     },
     {
      "date": "2026-12-23",
      "reach": 1808,
      "impressions": 2051,
+     "clicks": 39,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-24",
      "reach": 1376,
      "impressions": 1618,
+     "clicks": 32,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-25",
      "reach": 1200,
      "impressions": 1352,
+     "clicks": 20,
+     "leads": 0,
      "results": 20
     },
     {
      "date": "2026-12-26",
      "reach": 599,
      "impressions": 648,
+     "clicks": 13,
+     "leads": 0,
      "results": 13
     }
    ],
@@ -4021,98 +4869,124 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 1,
-   "reach": 3601,
-   "impressions": 4782,
+   "reach": 3638,
+   "impressions": 4840,
    "frequency": 1.33,
-   "clicks": 99,
+   "clicks": 100,
    "ctr": 2.07,
    "daily": [
     {
      "date": "2026-12-16",
      "reach": 142,
      "impressions": 154,
+     "clicks": 5,
+     "leads": 0,
      "results": 5
     },
     {
      "date": "2026-12-17",
      "reach": 217,
      "impressions": 248,
+     "clicks": 3,
+     "leads": 0,
      "results": 3
     },
     {
      "date": "2026-12-18",
      "reach": 199,
      "impressions": 242,
+     "clicks": 3,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-19",
      "reach": 175,
      "impressions": 195,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     },
     {
      "date": "2026-12-20",
      "reach": 334,
      "impressions": 380,
+     "clicks": 6,
+     "leads": 0,
      "results": 6
     },
     {
      "date": "2026-12-21",
      "reach": 425,
      "impressions": 491,
+     "clicks": 16,
+     "leads": 0,
      "results": 16
     },
     {
      "date": "2026-12-22",
      "reach": 478,
      "impressions": 528,
+     "clicks": 14,
+     "leads": 0,
      "results": 14
     },
     {
      "date": "2026-12-23",
      "reach": 406,
      "impressions": 437,
+     "clicks": 5,
+     "leads": 0,
      "results": 5
     },
     {
      "date": "2026-12-24",
      "reach": 423,
      "impressions": 499,
+     "clicks": 7,
+     "leads": 0,
      "results": 7
     },
     {
      "date": "2026-12-25",
      "reach": 428,
      "impressions": 477,
+     "clicks": 15,
+     "leads": 0,
      "results": 15
     },
     {
      "date": "2026-12-26",
      "reach": 506,
      "impressions": 570,
+     "clicks": 14,
+     "leads": 0,
      "results": 14
     },
     {
      "date": "2026-12-27",
      "reach": 407,
      "impressions": 432,
+     "clicks": 10,
+     "leads": 0,
      "results": 10
     },
     {
      "date": "2026-12-28",
-     "reach": 123,
-     "impressions": 129,
-     "results": 1
+     "reach": 173,
+     "impressions": 187,
+     "clicks": 2,
+     "leads": 0,
+     "results": 2
     }
    ],
    "ads": [
     {
      "name": "첨단3지구 제일풍경채 사이드 김태영",
      "results": 1,
-     "reach": 3601,
-     "impressions": 4782,
-     "clicks": 99,
+     "reach": 3638,
+     "impressions": 4840,
+     "clicks": 100,
      "ctr": 2.07
     }
    ]
@@ -4128,81 +5002,101 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 6,
-   "reach": 12815,
-   "impressions": 22332,
-   "frequency": 1.74,
-   "clicks": 728,
-   "ctr": 3.26,
+   "reach": 12853,
+   "impressions": 22471,
+   "frequency": 1.75,
+   "clicks": 730,
+   "ctr": 3.25,
    "daily": [
     {
      "date": "2026-12-19",
      "reach": 2004,
      "impressions": 2140,
+     "clicks": 75,
+     "leads": 0,
      "results": 75
     },
     {
      "date": "2026-12-20",
      "reach": 2687,
      "impressions": 3093,
+     "clicks": 88,
+     "leads": 0,
      "results": 88
     },
     {
      "date": "2026-12-21",
      "reach": 1098,
      "impressions": 1216,
+     "clicks": 43,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-22",
      "reach": 2704,
      "impressions": 3019,
+     "clicks": 88,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-23",
      "reach": 2559,
      "impressions": 3062,
+     "clicks": 112,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-24",
      "reach": 1957,
      "impressions": 2289,
+     "clicks": 80,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-25",
      "reach": 1830,
      "impressions": 2356,
+     "clicks": 70,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-26",
      "reach": 2081,
      "impressions": 2667,
+     "clicks": 88,
+     "leads": 0,
      "results": 88
     },
     {
      "date": "2026-12-27",
      "reach": 1528,
      "impressions": 1980,
+     "clicks": 66,
+     "leads": 0,
      "results": 66
     },
     {
      "date": "2026-12-28",
-     "reach": 446,
-     "impressions": 510,
-     "results": 18
+     "reach": 559,
+     "impressions": 649,
+     "clicks": 20,
+     "leads": 0,
+     "results": 20
     }
    ],
    "ads": [
     {
      "name": "펜타힐즈 하은수실장",
      "results": 6,
-     "reach": 12815,
-     "impressions": 22332,
-     "clicks": 728,
-     "ctr": 3.26
+     "reach": 12853,
+     "impressions": 22471,
+     "clicks": 730,
+     "ctr": 3.25
     }
    ]
   },
@@ -4217,8 +5111,8 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 4,
-   "reach": 2777,
-   "impressions": 3941,
+   "reach": 2782,
+   "impressions": 3957,
    "frequency": 1.42,
    "clicks": 62,
    "ctr": 1.57,
@@ -4227,54 +5121,72 @@
      "date": "2026-12-20",
      "reach": 238,
      "impressions": 285,
+     "clicks": 3,
+     "leads": 0,
      "results": 3
     },
     {
      "date": "2026-12-21",
      "reach": 348,
      "impressions": 476,
+     "clicks": 6,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-22",
      "reach": 340,
      "impressions": 463,
+     "clicks": 7,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-23",
      "reach": 263,
      "impressions": 326,
+     "clicks": 6,
+     "leads": 0,
      "results": 6
     },
     {
      "date": "2026-12-24",
      "reach": 404,
      "impressions": 485,
+     "clicks": 9,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-25",
      "reach": 766,
      "impressions": 832,
+     "clicks": 11,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-26",
      "reach": 379,
      "impressions": 426,
+     "clicks": 8,
+     "leads": 0,
      "results": 8
     },
     {
      "date": "2026-12-27",
      "reach": 444,
      "impressions": 539,
+     "clicks": 10,
+     "leads": 0,
      "results": 10
     },
     {
      "date": "2026-12-28",
-     "reach": 94,
-     "impressions": 109,
+     "reach": 114,
+     "impressions": 125,
+     "clicks": 2,
+     "leads": 0,
      "results": 2
     }
    ],
@@ -4282,8 +5194,8 @@
     {
      "name": "청라아크원 임수정 2",
      "results": 4,
-     "reach": 2777,
-     "impressions": 3941,
+     "reach": 2782,
+     "impressions": 3957,
      "clicks": 62,
      "ctr": 1.57
     }
@@ -4300,58 +5212,74 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 5,
-   "reach": 2416,
-   "impressions": 3686,
+   "reach": 2429,
+   "impressions": 3709,
    "frequency": 1.53,
    "clicks": 71,
-   "ctr": 1.93,
+   "ctr": 1.91,
    "daily": [
     {
      "date": "2026-12-21",
      "reach": 176,
      "impressions": 199,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     },
     {
      "date": "2026-12-22",
      "reach": 348,
      "impressions": 420,
+     "clicks": 10,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-23",
      "reach": 377,
      "impressions": 425,
+     "clicks": 3,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-24",
      "reach": 344,
      "impressions": 382,
+     "clicks": 10,
+     "leads": 0,
      "results": 10
     },
     {
      "date": "2026-12-25",
      "reach": 612,
      "impressions": 687,
+     "clicks": 11,
+     "leads": 0,
      "results": 11
     },
     {
      "date": "2026-12-26",
      "reach": 788,
      "impressions": 899,
+     "clicks": 21,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-27",
      "reach": 484,
      "impressions": 553,
+     "clicks": 12,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-28",
-     "reach": 111,
-     "impressions": 121,
+     "reach": 134,
+     "impressions": 144,
+     "clicks": 3,
+     "leads": 1,
      "results": 1
     }
    ],
@@ -4359,10 +5287,10 @@
     {
      "name": "가야역 롯데캐슬 스카이엘 임정서 부장",
      "results": 5,
-     "reach": 2416,
-     "impressions": 3686,
+     "reach": 2429,
+     "impressions": 3709,
      "clicks": 71,
-     "ctr": 1.93
+     "ctr": 1.91
     }
    ]
   },
@@ -4377,68 +5305,84 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 5,
-   "reach": 14392,
-   "impressions": 22905,
+   "reach": 14475,
+   "impressions": 23013,
    "frequency": 1.59,
-   "clicks": 630,
+   "clicks": 634,
    "ctr": 2.75,
    "daily": [
     {
      "date": "2026-12-21",
      "reach": 321,
      "impressions": 342,
+     "clicks": 15,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-22",
      "reach": 2049,
      "impressions": 2273,
+     "clicks": 48,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-23",
      "reach": 2626,
      "impressions": 2944,
+     "clicks": 74,
+     "leads": 0,
      "results": 74
     },
     {
      "date": "2026-12-24",
      "reach": 4112,
      "impressions": 4532,
+     "clicks": 122,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-25",
      "reach": 3882,
      "impressions": 4329,
+     "clicks": 108,
+     "leads": 0,
      "results": 108
     },
     {
      "date": "2026-12-26",
      "reach": 4201,
      "impressions": 4629,
+     "clicks": 139,
+     "leads": 0,
      "results": 139
     },
     {
      "date": "2026-12-27",
      "reach": 2830,
      "impressions": 3130,
+     "clicks": 100,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-28",
-     "reach": 683,
-     "impressions": 726,
-     "results": 24
+     "reach": 800,
+     "impressions": 834,
+     "clicks": 28,
+     "leads": 0,
+     "results": 28
     }
    ],
    "ads": [
     {
      "name": "검단 엘리프 포레듀 유영대 팀장 2",
      "results": 5,
-     "reach": 14392,
-     "impressions": 22905,
-     "clicks": 630,
+     "reach": 14475,
+     "impressions": 23013,
+     "clicks": 634,
      "ctr": 2.75
     }
    ]
@@ -4454,63 +5398,77 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 8,
-   "reach": 12194,
-   "impressions": 18192,
+   "reach": 12278,
+   "impressions": 18352,
    "frequency": 1.49,
-   "clicks": 631,
-   "ctr": 3.47,
+   "clicks": 633,
+   "ctr": 3.45,
    "daily": [
     {
      "date": "2026-12-22",
      "reach": 1096,
      "impressions": 1183,
+     "clicks": 38,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-23",
      "reach": 2087,
      "impressions": 2201,
+     "clicks": 76,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-24",
      "reach": 3031,
      "impressions": 3161,
+     "clicks": 99,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-25",
      "reach": 3779,
      "impressions": 3925,
+     "clicks": 146,
+     "leads": 0,
      "results": 146
     },
     {
      "date": "2026-12-26",
      "reach": 3731,
      "impressions": 3908,
+     "clicks": 154,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-27",
      "reach": 2902,
      "impressions": 2983,
+     "clicks": 91,
+     "leads": 0,
      "results": 91
     },
     {
      "date": "2026-12-28",
-     "reach": 831,
-     "impressions": 831,
-     "results": 27
+     "reach": 991,
+     "impressions": 991,
+     "clicks": 29,
+     "leads": 0,
+     "results": 29
     }
    ],
    "ads": [
     {
      "name": "송도대광로제비앙모아엘가 김현건 2",
      "results": 8,
-     "reach": 12194,
-     "impressions": 18192,
-     "clicks": 631,
-     "ctr": 3.47
+     "reach": 12278,
+     "impressions": 18352,
+     "clicks": 633,
+     "ctr": 3.45
     }
    ]
   },
@@ -4525,62 +5483,76 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 3,
-   "reach": 5367,
-   "impressions": 7917,
-   "frequency": 1.48,
-   "clicks": 87,
+   "reach": 5402,
+   "impressions": 7967,
+   "frequency": 1.47,
+   "clicks": 88,
    "ctr": 1.1,
    "daily": [
     {
      "date": "2026-12-22",
      "reach": 624,
      "impressions": 714,
+     "clicks": 4,
+     "leads": 0,
      "results": 4
     },
     {
      "date": "2026-12-23",
      "reach": 875,
      "impressions": 1100,
+     "clicks": 11,
+     "leads": 0,
      "results": 11
     },
     {
      "date": "2026-12-24",
      "reach": 1218,
      "impressions": 1381,
+     "clicks": 10,
+     "leads": 0,
      "results": 10
     },
     {
      "date": "2026-12-25",
      "reach": 1337,
      "impressions": 1554,
+     "clicks": 18,
+     "leads": 0,
      "results": 18
     },
     {
      "date": "2026-12-26",
      "reach": 1271,
      "impressions": 1509,
+     "clicks": 26,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-27",
      "reach": 1079,
      "impressions": 1308,
+     "clicks": 16,
+     "leads": 0,
      "results": 16
     },
     {
      "date": "2026-12-28",
-     "reach": 309,
-     "impressions": 351,
-     "results": 2
+     "reach": 362,
+     "impressions": 401,
+     "clicks": 3,
+     "leads": 0,
+     "results": 3
     }
    ],
    "ads": [
     {
      "name": "김별과장 챔피언스-최권호 대표",
      "results": 3,
-     "reach": 5367,
-     "impressions": 7921,
-     "clicks": 87,
+     "reach": 5402,
+     "impressions": 7967,
+     "clicks": 88,
      "ctr": 1.1
     }
    ]
@@ -4596,63 +5568,77 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 3,
-   "reach": 12050,
-   "impressions": 17884,
-   "frequency": 1.48,
-   "clicks": 636,
-   "ctr": 3.56,
+   "reach": 12088,
+   "impressions": 17995,
+   "frequency": 1.49,
+   "clicks": 637,
+   "ctr": 3.54,
    "daily": [
     {
      "date": "2026-12-22",
      "reach": 634,
      "impressions": 698,
+     "clicks": 19,
+     "leads": 0,
      "results": 19
     },
     {
      "date": "2026-12-23",
      "reach": 1909,
      "impressions": 2013,
+     "clicks": 51,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-24",
      "reach": 2920,
      "impressions": 3121,
+     "clicks": 104,
+     "leads": 0,
      "results": 104
     },
     {
      "date": "2026-12-25",
      "reach": 3498,
      "impressions": 3638,
+     "clicks": 136,
+     "leads": 0,
      "results": 136
     },
     {
      "date": "2026-12-26",
      "reach": 3793,
      "impressions": 4082,
+     "clicks": 163,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-27",
      "reach": 3259,
      "impressions": 3383,
+     "clicks": 131,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-28",
-     "reach": 923,
-     "impressions": 949,
-     "results": 32
+     "reach": 1033,
+     "impressions": 1060,
+     "clicks": 33,
+     "leads": 0,
+     "results": 33
     }
    ],
    "ads": [
     {
      "name": "송도 대광로제비앙 김현건 기존영상 2",
      "results": 3,
-     "reach": 12050,
-     "impressions": 17886,
-     "clicks": 636,
-     "ctr": 3.56
+     "reach": 12088,
+     "impressions": 17995,
+     "clicks": 637,
+     "ctr": 3.54
     }
    ]
   },
@@ -4667,46 +5653,58 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 18,
-   "reach": 3342,
-   "impressions": 4306,
+   "reach": 3362,
+   "impressions": 4346,
    "frequency": 1.29,
    "clicks": 89,
-   "ctr": 2.07,
+   "ctr": 2.05,
    "daily": [
     {
      "date": "2026-12-23",
      "reach": 275,
      "impressions": 296,
+     "clicks": 4,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-24",
      "reach": 710,
      "impressions": 810,
+     "clicks": 14,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-25",
      "reach": 738,
      "impressions": 862,
+     "clicks": 11,
+     "leads": 0,
      "results": 11
     },
     {
      "date": "2026-12-26",
      "reach": 731,
      "impressions": 767,
+     "clicks": 19,
+     "leads": 5,
      "results": 5
     },
     {
      "date": "2026-12-27",
      "reach": 1074,
      "impressions": 1152,
+     "clicks": 33,
+     "leads": 6,
      "results": 6
     },
     {
      "date": "2026-12-28",
-     "reach": 409,
-     "impressions": 419,
+     "reach": 433,
+     "impressions": 459,
+     "clicks": 8,
+     "leads": 1,
      "results": 1
     }
    ],
@@ -4714,10 +5712,10 @@
     {
      "name": "동탄 아크메르",
      "results": 18,
-     "reach": 3342,
-     "impressions": 4309,
+     "reach": 3362,
+     "impressions": 4346,
      "clicks": 89,
-     "ctr": 2.07
+     "ctr": 2.05
     }
    ]
   },
@@ -4732,40 +5730,50 @@
    "last_day": "2026-12-28",
    "result_label": "잠재고객",
    "results": 9,
-   "reach": 4737,
-   "impressions": 6690,
-   "frequency": 1.41,
+   "reach": 4774,
+   "impressions": 6764,
+   "frequency": 1.42,
    "clicks": 158,
-   "ctr": 2.36,
+   "ctr": 2.34,
    "daily": [
     {
      "date": "2026-12-24",
      "reach": 757,
      "impressions": 877,
+     "clicks": 17,
+     "leads": 0,
      "results": 17
     },
     {
      "date": "2026-12-25",
      "reach": 1410,
      "impressions": 1645,
+     "clicks": 46,
+     "leads": 5,
      "results": 5
     },
     {
      "date": "2026-12-26",
      "reach": 1991,
      "impressions": 2269,
+     "clicks": 45,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-27",
      "reach": 1349,
      "impressions": 1516,
+     "clicks": 42,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-28",
-     "reach": 365,
-     "impressions": 383,
+     "reach": 428,
+     "impressions": 457,
+     "clicks": 8,
+     "leads": 0,
      "results": 8
     }
    ],
@@ -4773,10 +5781,10 @@
     {
      "name": "경산 펜타힐즈 하은수 2",
      "results": 9,
-     "reach": 4737,
-     "impressions": 6690,
+     "reach": 4774,
+     "impressions": 6764,
      "clicks": 158,
-     "ctr": 2.36
+     "ctr": 2.34
     }
    ]
   },
@@ -5977,36 +6985,48 @@
      "date": "2026-11-28",
      "reach": 1679,
      "impressions": 1813,
+     "clicks": 66,
+     "leads": 6,
      "results": 6
     },
     {
      "date": "2026-11-29",
      "reach": 1141,
      "impressions": 1285,
+     "clicks": 48,
+     "leads": 9,
      "results": 9
     },
     {
      "date": "2026-11-30",
      "reach": 1382,
      "impressions": 1516,
+     "clicks": 71,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-01",
      "reach": 1533,
      "impressions": 1671,
+     "clicks": 60,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-02",
      "reach": 1725,
      "impressions": 1798,
+     "clicks": 65,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-03",
      "reach": 640,
      "impressions": 688,
+     "clicks": 21,
+     "leads": 2,
      "results": 2
     }
    ],
@@ -6042,36 +7062,48 @@
      "date": "2026-12-14",
      "reach": 1034,
      "impressions": 1141,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     },
     {
      "date": "2026-12-15",
      "reach": 2060,
      "impressions": 2258,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     },
     {
      "date": "2026-12-16",
      "reach": 2345,
      "impressions": 2538,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     },
     {
      "date": "2026-12-17",
      "reach": 1503,
      "impressions": 1671,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     },
     {
      "date": "2026-12-18",
      "reach": 1698,
      "impressions": 1844,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     },
     {
      "date": "2026-12-19",
      "reach": 664,
      "impressions": 685,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     }
    ],
@@ -6107,30 +7139,40 @@
      "date": "2026-11-28",
      "reach": 381,
      "impressions": 401,
+     "clicks": 13,
+     "leads": 0,
      "results": 13
     },
     {
      "date": "2026-11-29",
      "reach": 403,
      "impressions": 432,
+     "clicks": 13,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-11-30",
      "reach": 261,
      "impressions": 290,
+     "clicks": 7,
+     "leads": 0,
      "results": 7
     },
     {
      "date": "2026-12-01",
      "reach": 178,
      "impressions": 194,
+     "clicks": 2,
+     "leads": 0,
      "results": 2
     },
     {
      "date": "2026-12-02",
      "reach": 31,
      "impressions": 34,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     }
    ],
@@ -6166,36 +7208,48 @@
      "date": "2026-11-28",
      "reach": 948,
      "impressions": 1125,
+     "clicks": 22,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-11-29",
      "reach": 875,
      "impressions": 1031,
+     "clicks": 19,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-11-30",
      "reach": 646,
      "impressions": 770,
+     "clicks": 7,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-01",
      "reach": 550,
      "impressions": 679,
+     "clicks": 17,
+     "leads": 0,
      "results": 17
     },
     {
      "date": "2026-12-02",
      "reach": 529,
      "impressions": 637,
+     "clicks": 10,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-03",
      "reach": 298,
      "impressions": 354,
+     "clicks": 6,
+     "leads": 1,
      "results": 1
     }
    ],
@@ -6231,54 +7285,72 @@
      "date": "2026-11-28",
      "reach": 1507,
      "impressions": 1697,
+     "clicks": 46,
+     "leads": 0,
      "results": 46
     },
     {
      "date": "2026-11-29",
      "reach": 906,
      "impressions": 1000,
+     "clicks": 19,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-11-30",
      "reach": 887,
      "impressions": 962,
+     "clicks": 32,
+     "leads": 0,
      "results": 32
     },
     {
      "date": "2026-12-01",
      "reach": 1177,
      "impressions": 1328,
+     "clicks": 27,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-02",
      "reach": 1168,
      "impressions": 1339,
+     "clicks": 39,
+     "leads": 0,
      "results": 39
     },
     {
      "date": "2026-12-03",
      "reach": 1980,
      "impressions": 2237,
+     "clicks": 47,
+     "leads": 0,
      "results": 47
     },
     {
      "date": "2026-12-04",
      "reach": 1980,
      "impressions": 2319,
+     "clicks": 63,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-05",
      "reach": 2157,
      "impressions": 2499,
+     "clicks": 67,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-06",
      "reach": 136,
      "impressions": 145,
+     "clicks": 4,
+     "leads": 0,
      "results": 4
     }
    ],
@@ -6314,12 +7386,16 @@
      "date": "2026-12-02",
      "reach": 550,
      "impressions": 606,
+     "clicks": 4,
+     "leads": 0,
      "results": 4
     },
     {
      "date": "2026-12-03",
      "reach": 721,
      "impressions": 800,
+     "clicks": 11,
+     "leads": 4,
      "results": 4
     }
    ],
@@ -6355,54 +7431,72 @@
      "date": "2026-12-04",
      "reach": 294,
      "impressions": 343,
+     "clicks": 5,
+     "leads": 0,
      "results": 5
     },
     {
      "date": "2026-12-05",
      "reach": 662,
      "impressions": 713,
+     "clicks": 17,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-06",
      "reach": 1053,
      "impressions": 1217,
+     "clicks": 35,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-07",
      "reach": 579,
      "impressions": 637,
+     "clicks": 20,
+     "leads": 0,
      "results": 20
     },
     {
      "date": "2026-12-08",
      "reach": 485,
      "impressions": 532,
+     "clicks": 15,
+     "leads": 0,
      "results": 15
     },
     {
      "date": "2026-12-09",
      "reach": 575,
      "impressions": 635,
+     "clicks": 7,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-10",
      "reach": 434,
      "impressions": 472,
+     "clicks": 11,
+     "leads": 0,
      "results": 11
     },
     {
      "date": "2026-12-11",
      "reach": 555,
      "impressions": 612,
+     "clicks": 25,
+     "leads": 0,
      "results": 25
     },
     {
      "date": "2026-12-12",
      "reach": 221,
      "impressions": 236,
+     "clicks": 14,
+     "leads": 0,
      "results": 14
     }
    ],
@@ -6438,90 +7532,120 @@
      "date": "2026-12-06",
      "reach": 8030,
      "impressions": 9474,
+     "clicks": 404,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-07",
      "reach": 8500,
      "impressions": 9472,
+     "clicks": 391,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-08",
      "reach": 7132,
      "impressions": 8621,
+     "clicks": 330,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-09",
      "reach": 6903,
      "impressions": 8340,
+     "clicks": 321,
+     "leads": 4,
      "results": 4
     },
     {
      "date": "2026-12-10",
      "reach": 7237,
      "impressions": 8771,
+     "clicks": 362,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-11",
      "reach": 8179,
      "impressions": 9770,
+     "clicks": 365,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-12",
      "reach": 10354,
      "impressions": 12134,
+     "clicks": 436,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-13",
      "reach": 476,
      "impressions": 605,
+     "clicks": 12,
+     "leads": 0,
      "results": 12
     },
     {
      "date": "2026-12-14",
      "reach": 445,
      "impressions": 555,
+     "clicks": 9,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-15",
      "reach": 533,
      "impressions": 722,
+     "clicks": 16,
+     "leads": 0,
      "results": 16
     },
     {
      "date": "2026-12-16",
      "reach": 264,
      "impressions": 434,
+     "clicks": 15,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-17",
      "reach": 181,
      "impressions": 261,
+     "clicks": 5,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-18",
      "reach": 127,
      "impressions": 172,
+     "clicks": 3,
+     "leads": 0,
      "results": 3
     },
     {
      "date": "2026-12-19",
      "reach": 241,
      "impressions": 304,
+     "clicks": 6,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-20",
      "reach": 214,
      "impressions": 245,
+     "clicks": 7,
+     "leads": 0,
      "results": 7
     }
    ],
@@ -6573,60 +7697,80 @@
      "date": "2026-12-08",
      "reach": 328,
      "impressions": 342,
+     "clicks": 9,
+     "leads": 0,
      "results": 9
     },
     {
      "date": "2026-12-09",
      "reach": 1096,
      "impressions": 1166,
+     "clicks": 41,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-10",
      "reach": 1410,
      "impressions": 1500,
+     "clicks": 49,
+     "leads": 0,
      "results": 49
     },
     {
      "date": "2026-12-11",
      "reach": 883,
      "impressions": 938,
+     "clicks": 29,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-12",
      "reach": 678,
      "impressions": 751,
+     "clicks": 16,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-13",
      "reach": 609,
      "impressions": 675,
+     "clicks": 15,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-14",
      "reach": 526,
      "impressions": 580,
+     "clicks": 12,
+     "leads": 0,
      "results": 12
     },
     {
      "date": "2026-12-15",
      "reach": 915,
      "impressions": 1013,
+     "clicks": 29,
+     "leads": 0,
      "results": 29
     },
     {
      "date": "2026-12-16",
      "reach": 1424,
      "impressions": 1519,
+     "clicks": 34,
+     "leads": 0,
      "results": 34
     },
     {
      "date": "2026-12-17",
      "reach": 788,
      "impressions": 861,
+     "clicks": 24,
+     "leads": 0,
      "results": 24
     }
    ],
@@ -6662,72 +7806,96 @@
      "date": "2026-12-08",
      "reach": 193,
      "impressions": 212,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     },
     {
      "date": "2026-12-09",
      "reach": 419,
      "impressions": 489,
+     "clicks": 5,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-10",
      "reach": 493,
      "impressions": 546,
+     "clicks": 10,
+     "leads": 0,
      "results": 10
     },
     {
      "date": "2026-12-11",
      "reach": 465,
      "impressions": 495,
+     "clicks": 4,
+     "leads": 0,
      "results": 4
     },
     {
      "date": "2026-12-12",
      "reach": 516,
      "impressions": 564,
+     "clicks": 12,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-13",
      "reach": 443,
      "impressions": 484,
+     "clicks": 6,
+     "leads": 0,
      "results": 6
     },
     {
      "date": "2026-12-14",
      "reach": 300,
      "impressions": 325,
+     "clicks": 6,
+     "leads": 0,
      "results": 6
     },
     {
      "date": "2026-12-15",
      "reach": 301,
      "impressions": 340,
+     "clicks": 4,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-16",
      "reach": 409,
      "impressions": 460,
+     "clicks": 7,
+     "leads": 0,
      "results": 7
     },
     {
      "date": "2026-12-17",
      "reach": 372,
      "impressions": 402,
+     "clicks": 12,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-18",
      "reach": 409,
      "impressions": 470,
+     "clicks": 9,
+     "leads": 0,
      "results": 9
     },
     {
      "date": "2026-12-19",
      "reach": 144,
      "impressions": 149,
+     "clicks": 2,
+     "leads": 0,
      "results": 2
     }
    ],
@@ -6763,42 +7931,56 @@
      "date": "2026-12-08",
      "reach": 336,
      "impressions": 364,
+     "clicks": 5,
+     "leads": 0,
      "results": 5
     },
     {
      "date": "2026-12-09",
      "reach": 681,
      "impressions": 829,
+     "clicks": 14,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-10",
      "reach": 1054,
      "impressions": 1245,
+     "clicks": 23,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-11",
      "reach": 746,
      "impressions": 850,
+     "clicks": 13,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-12",
      "reach": 572,
      "impressions": 683,
+     "clicks": 10,
+     "leads": 0,
      "results": 10
     },
     {
      "date": "2026-12-13",
      "reach": 513,
      "impressions": 628,
+     "clicks": 12,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-14",
      "reach": 171,
      "impressions": 198,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     }
    ],
@@ -6834,72 +8016,96 @@
      "date": "2026-12-11",
      "reach": 292,
      "impressions": 319,
+     "clicks": 5,
+     "leads": 0,
      "results": 5
     },
     {
      "date": "2026-12-12",
      "reach": 898,
      "impressions": 1105,
+     "clicks": 28,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-13",
      "reach": 1023,
      "impressions": 1246,
+     "clicks": 16,
+     "leads": 0,
      "results": 16
     },
     {
      "date": "2026-12-14",
      "reach": 710,
      "impressions": 867,
+     "clicks": 7,
+     "leads": 0,
      "results": 7
     },
     {
      "date": "2026-12-15",
      "reach": 636,
      "impressions": 751,
+     "clicks": 6,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-16",
      "reach": 492,
      "impressions": 550,
+     "clicks": 11,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-17",
      "reach": 396,
      "impressions": 448,
+     "clicks": 8,
+     "leads": 0,
      "results": 8
     },
     {
      "date": "2026-12-18",
      "reach": 268,
      "impressions": 285,
+     "clicks": 4,
+     "leads": 0,
      "results": 4
     },
     {
      "date": "2026-12-19",
      "reach": 285,
      "impressions": 307,
+     "clicks": 8,
+     "leads": 0,
      "results": 8
     },
     {
      "date": "2026-12-20",
      "reach": 286,
      "impressions": 309,
+     "clicks": 8,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-21",
      "reach": 275,
      "impressions": 312,
+     "clicks": 7,
+     "leads": 0,
      "results": 7
     },
     {
      "date": "2026-12-22",
      "reach": 78,
      "impressions": 85,
+     "clicks": 2,
+     "leads": 0,
      "results": 2
     }
    ],
@@ -6935,72 +8141,96 @@
      "date": "2026-12-11",
      "reach": 425,
      "impressions": 451,
+     "clicks": 8,
+     "leads": 0,
      "results": 8
     },
     {
      "date": "2026-12-12",
      "reach": 727,
      "impressions": 858,
+     "clicks": 12,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-13",
      "reach": 671,
      "impressions": 791,
+     "clicks": 12,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-14",
      "reach": 525,
      "impressions": 611,
+     "clicks": 8,
+     "leads": 0,
      "results": 8
     },
     {
      "date": "2026-12-15",
      "reach": 460,
      "impressions": 563,
+     "clicks": 11,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-16",
      "reach": 470,
      "impressions": 602,
+     "clicks": 10,
+     "leads": 3,
      "results": 3
     },
     {
      "date": "2026-12-17",
      "reach": 468,
      "impressions": 534,
+     "clicks": 14,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-18",
      "reach": 403,
      "impressions": 447,
+     "clicks": 12,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-19",
      "reach": 338,
      "impressions": 370,
+     "clicks": 7,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-20",
      "reach": 408,
      "impressions": 458,
+     "clicks": 7,
+     "leads": 0,
      "results": 7
     },
     {
      "date": "2026-12-21",
      "reach": 328,
      "impressions": 365,
+     "clicks": 9,
+     "leads": 0,
      "results": 9
     },
     {
      "date": "2026-12-22",
      "reach": 135,
      "impressions": 139,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     }
    ],
@@ -7036,18 +8266,24 @@
      "date": "2026-12-12",
      "reach": 128,
      "impressions": 142,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     },
     {
      "date": "2026-12-13",
      "reach": 263,
      "impressions": 303,
+     "clicks": 1,
+     "leads": 0,
      "results": 1
     },
     {
      "date": "2026-12-14",
      "reach": 51,
      "impressions": 53,
+     "clicks": 0,
+     "leads": 0,
      "results": 0
     }
    ],
@@ -7083,24 +8319,32 @@
      "date": "2026-12-19",
      "reach": 124,
      "impressions": 154,
+     "clicks": 6,
+     "leads": 2,
      "results": 2
     },
     {
      "date": "2026-12-20",
      "reach": 146,
      "impressions": 181,
+     "clicks": 11,
+     "leads": 0,
      "results": 11
     },
     {
      "date": "2026-12-21",
      "reach": 112,
      "impressions": 118,
+     "clicks": 9,
+     "leads": 0,
      "results": 9
     },
     {
      "date": "2026-12-22",
      "reach": 68,
      "impressions": 71,
+     "clicks": 12,
+     "leads": 1,
      "results": 1
     }
    ],
@@ -7136,24 +8380,32 @@
      "date": "2026-12-19",
      "reach": 355,
      "impressions": 385,
+     "clicks": 10,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-20",
      "reach": 993,
      "impressions": 1116,
+     "clicks": 25,
+     "leads": 0,
      "results": 25
     },
     {
      "date": "2026-12-21",
      "reach": 2088,
      "impressions": 2401,
+     "clicks": 74,
+     "leads": 0,
      "results": 74
     },
     {
      "date": "2026-12-22",
      "reach": 1069,
      "impressions": 1137,
+     "clicks": 32,
+     "leads": 0,
      "results": 32
     }
    ],
@@ -7189,18 +8441,24 @@
      "date": "2026-12-22",
      "reach": 443,
      "impressions": 506,
+     "clicks": 4,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-23",
      "reach": 414,
      "impressions": 488,
+     "clicks": 6,
+     "leads": 0,
      "results": 6
     },
     {
      "date": "2026-12-24",
      "reach": 162,
      "impressions": 169,
+     "clicks": 7,
+     "leads": 1,
      "results": 1
     }
    ],
@@ -7236,24 +8494,32 @@
      "date": "2026-12-22",
      "reach": 103,
      "impressions": 111,
+     "clicks": 3,
+     "leads": 0,
      "results": 3
     },
     {
      "date": "2026-12-23",
      "reach": 159,
      "impressions": 210,
+     "clicks": 16,
+     "leads": 1,
      "results": 1
     },
     {
      "date": "2026-12-24",
      "reach": 177,
      "impressions": 222,
+     "clicks": 13,
+     "leads": 0,
      "results": 13
     },
     {
      "date": "2026-12-25",
      "reach": 92,
      "impressions": 106,
+     "clicks": 10,
+     "leads": 0,
      "results": 10
     }
    ],
