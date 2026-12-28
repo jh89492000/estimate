@@ -232,7 +232,7 @@ export default {
     const isMention = ev.type === "app_mention";
     const txt = clean(ev.text);
     const fileShare = ev.type === "message" && ev.subtype === "file_share" && !ev.bot_id;
-    const auto = /^[📊📄🔔📅💰⏳📌📝⚠️]/u.test(txt.trim());
+    const auto = /^(?:[📊📄🔔📅💰⏳📌📝📘⚠️✅🖼️🚨]|:(?:pushpin|memo|blue_book|bar_chart|page_facing_up|bell|date|moneybag|hourglass_flowing_sand|hourglass|warning|white_check_mark|frame_with_picture|rotating_light|calendar):)/u.test(txt.trim());
     const top = !ev.thread_ts || ev.thread_ts === ev.ts;
     if (!auto && (isMsg || fileShare) && top && ev.channel === CH_EST && MEDIA.test(txt) && /\d|서비스/.test(txt))
       ctx.waitUntil(dispatch(env, "estimate", ev));
