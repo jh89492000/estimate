@@ -92,18 +92,25 @@ def main():
                 c = {"name": f"{i.get('site','')} {i.get('media','')}".strip(), "manager": O.plain_name(i.get("manager", "")), "id": str(i.get("id"))}
                 alerts.append((f"end:item:{i.get('id')}:{d3}", c, f"⏰ *3일 뒤 종료* ({md(d3)})\n*{c['name']}*\n연장 여부를 광고주와 미리 확인해 주세요."))
 
-    sent = 0
+    # 받는 사람별로 한 메시지에 묶어서 보냄
+    groups = {}
     for key, c, text in alerts:
         if key in state:
             continue
-        uid = O.slack_id(c.get("manager", ""))
-        if uid:
-            r = S.api("chat.postMessage", {"channel": uid, "text": text + f"\n<{CAL}|📆 캘린더>", "unfurl_links": False})
+        uid = O.slack_id(c.get("manager", "")) or STATUS_CH
+        groups.setdefault(uid, []).append((key, c, text))
+    sent = 0
+    for uid, lst in groups.items():
+        body = "\n\n".join(t for _, _, t in lst)
+        if uid == STATUS_CH:
+            body = f"🔔 *담당 미지정 캠페인 알림 {len(lst)}건*\n\n" + body + "\n\n_`담당 이름: 캠페인명`으로 지정하면 다음부터 담당자 DM으로 가요._"
         else:
-            r = S.api("chat.postMessage", {"channel": STATUS_CH, "text": text + f"\n_담당 미지정 — 이 채널에 `담당 이름: {c['name']}`로 지정하면 다음부터 담당자에게 바로 가요._", "unfurl_links": False})
+            body = f"🔔 *내 캠페인 알림 {len(lst)}건*\n\n" + body
+        r = S.api("chat.postMessage", {"channel": uid, "text": (body + f"\n<{CAL}|📆 캘린더>")[:3900], "unfurl_links": False})
         if r.get("ok"):
-            state[key] = today
-            sent += 1
+            for key, _, _ in lst:
+                state[key] = today
+            sent += len(lst)
     O.save("ops/alerts_state.json", state)
     print("알림", sent, "건 / 후보", len(alerts))
 
