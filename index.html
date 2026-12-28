@@ -294,7 +294,7 @@ function parseItem(s,yr){let it=null;for(const[re,k]of ALIAS)if(re.test(s)){it=b
  const bm=!am&&r.match(/(?:^|[^\d.,])(\d{1,4}(?:\.\d+)?)(?![\d,.]|\s*(?:주|일|건|개월|달|회|편|%))/);
  if(/서비스|무상|무료/.test(r))it.amt="서비스";else if(bm)it.amt=won(Math.round(+bm[1]*1e4));else if(am){const v=am[1]?Math.round(+am[1]*1e8+(+(am[2]||0))*1e4):am[3]?Math.round(+am[3]*1e4):+am[4].replace(/,/g,"");it.amt=won(v)}
  if(it.media==="유튜브 쇼츠"&&!it.amt)it.amt="서비스";return it}
-const SEEDC={"강혜지":{tel:"010-5299-4827",mail:"rma5170@naver.com"},"장정훈":{tel:"010-9444-4827",mail:"jh342527@naver.com"},"김태영":{tel:"",mail:"coolps0000@naver.com"},"김영권":{tel:"",mail:"dksk2468@gmail.com"},"최권호":{tel:"",mail:"hhco0306@naver.com"}};
+const SEEDC={"강혜지":{tel:"010-5299-4827",mail:"rma5170@naver.com"},"장정훈":{tel:"010-9444-4827",mail:"jh342527@naver.com"},"김태영":{tel:"010-2774-1969",mail:"coolps0000@naver.com"},"김영권":{tel:"010-7421-1969",mail:"dksk2468@gmail.com"},"최권호":{tel:"010-5664-1969",mail:"hhco0306@naver.com"}};
 const ckey=s=>(String(s||"").replace(/\s/g,"").match(/^[가-힣]{2,4}?(?=(부장|팀장|본부장|대리|과장|차장|실장|이사|대표|소장|상무|전무|님)?$)/)||[""])[0];
 function contacts(){try{return{...SEEDC,...JSON.parse(localStorage.getItem("ontid-contacts")||"{}")}}catch(e){return{...SEEDC}}}
 function getContact(m){return contacts()[ckey(m)]||null}
