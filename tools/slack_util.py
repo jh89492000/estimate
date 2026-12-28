@@ -20,7 +20,8 @@ def upload(channel, thread_ts, paths, comment=None):
         urllib.request.urlopen(req,timeout=120).read()
         files.append({"id":d["file_id"],"title":name})
     if files:
-        body={"files":files,"channel_id":channel,"thread_ts":thread_ts}
+        body={"files":files,"channel_id":channel}
+        if thread_ts: body["thread_ts"]=thread_ts
         if comment: body["initial_comment"]=comment
         return api("files.completeUploadExternal",body)
 def download(url, path):

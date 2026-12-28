@@ -1,0 +1,34 @@
+name: 월요일 주간 성과 DM
+on:
+  schedule:
+    - cron: "12 0 * * 1"   # 월요일 09:12 KST
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "이 담당자에게만 보내기(테스트, 비우면 전체)"
+        required: false
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+      - name: 준비
+        run: |
+          sudo apt-get install -y -qq fonts-noto-cjk >/dev/null
+          pip install -q -r tools/requirements.txt
+          python -m playwright install chromium --with-deps >/dev/null
+      - name: 담당자별 주간 성과 보내기
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          META_AD_ACCOUNTS: ${{ vars.META_AD_ACCOUNTS }}
+          WEEKLY_ONLY: ${{ github.event.inputs.only }}
+        run: python tools/weekly_dm.py

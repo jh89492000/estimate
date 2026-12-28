@@ -21,6 +21,11 @@ def get(path,**q):
         url=d.get("paging",{}).get("next")
     return out
 LEAD=["onsite_conversion.lead_grouped","lead","leadgen_grouped","offsite_conversion.fb_pixel_lead"]
+def leads(row):
+    acts={a["action_type"]:float(a.get("value",0)) for a in row.get("actions",[]) or []}
+    for k in LEAD:
+        if acts.get(k): return int(acts[k])
+    return 0
 def results(row,objective):
     acts={a["action_type"]:float(a.get("value",0)) for a in row.get("actions",[]) or []}
     for k in LEAD:
@@ -40,7 +45,7 @@ for act in accts:
           filtering=json.dumps([{"field":"effective_status","operator":"IN","value":["ACTIVE","PAUSED","CAMPAIGN_PAUSED","ADSET_PAUSED","IN_PROCESS","WITH_ISSUES","COMPLETED"]}]))}
     life={r["campaign_id"]:r for r in get(f"{act}/insights",level="campaign",fields=F,time_range=json.dumps({"since":since,"until":until}),limit=500)}
     daily={}
-    for r in get(f"{act}/insights",level="campaign",fields="campaign_id,impressions,reach,actions,date_start",time_range=json.dumps({"since":d30,"until":until}),time_increment=1,limit=500):
+    for r in get(f"{act}/insights",level="campaign",fields="campaign_id,impressions,reach,inline_link_clicks,actions,date_start",time_range=json.dumps({"since":d30,"until":until}),time_increment=1,limit=500):
         daily.setdefault(r["campaign_id"],[]).append(r)
     ads={}
     for r in get(f"{act}/insights",level="ad",fields="campaign_id,ad_name,impressions,reach,inline_link_clicks,inline_link_click_ctr,actions",time_range=json.dumps({"since":since,"until":until}),limit=500):
@@ -53,7 +58,7 @@ for act in accts:
           "first_day":r["date_start"],"last_day":r["date_stop"],"result_label":lab,"results":res,
           "reach":int(r.get("reach",0)),"impressions":int(r.get("impressions",0)),"frequency":round(float(r.get("frequency",0)),2),
           "clicks":int(r.get("inline_link_clicks",0) or 0),"ctr":round(float(r.get("inline_link_click_ctr",0) or 0),2),
-          "daily":sorted([{"date":x["date_start"],"reach":int(x.get("reach",0)),"impressions":int(x.get("impressions",0)),"results":results(x,obj)[0]} for x in daily.get(cid,[])],key=lambda x:x["date"]),
+          "daily":sorted([{"date":x["date_start"],"reach":int(x.get("reach",0)),"impressions":int(x.get("impressions",0)),"clicks":int(x.get("inline_link_clicks",0) or 0),"leads":leads(x),"results":results(x,obj)[0]} for x in daily.get(cid,[])],key=lambda x:x["date"]),
           "ads":sorted([{"name":a.get("ad_name"),"results":results(a,obj)[0],"reach":int(a.get("reach",0)),"impressions":int(a.get("impressions",0)),
                  "clicks":int(a.get("inline_link_clicks",0) or 0),"ctr":round(float(a.get("inline_link_click_ctr",0) or 0),2)} for a in ads.get(cid,[])],key=lambda a:-a["results"])})
 order={"active":0}

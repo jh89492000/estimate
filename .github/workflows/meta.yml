@@ -18,11 +18,17 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           META_AD_ACCOUNTS: ${{ vars.META_AD_ACCOUNTS }}
         run: python3 tools/meta_fetch.py
+      - name: 성과 이상·종료 임박 알림
+        continue-on-error: true
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+        run: python3 tools/alerts.py
       - name: 바뀐 내용 저장
         run: |
-          if git diff --quiet -- meta/data.json && git ls-files --error-unmatch meta/data.json >/dev/null 2>&1; then echo "변경 없음"; exit 0; fi
+          if git diff --quiet -- meta/data.json ops/alerts_state.json && git ls-files --error-unmatch meta/data.json >/dev/null 2>&1; then echo "변경 없음"; exit 0; fi
           git config user.name "ontid-bot"
           git config user.email "ontid-bot@users.noreply.github.com"
-          git add meta/data.json
+          git add meta/data.json; [ -f ops/alerts_state.json ] && git add ops/alerts_state.json
           git commit -m "메타 성과 업데이트 ($(TZ=Asia/Seoul date '+%m-%d %H:%M') KST)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

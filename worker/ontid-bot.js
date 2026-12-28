@@ -157,6 +157,59 @@ async function handle(env, ev, ctx2) {
     await slack(env, "chat.postMessage", { ...where, text: `📊 메타 성과를 가져오지 못했어요 — ${String(e.message).slice(0, 120)}\n(토큰이 만료됐다면 관리자에게 알려주세요)` });
   }
 }
+// ── #광고현황: "담당 이름: 캠페인, 캠페인" → calendar/assign.json 즉시 반영
+const CH_STATUS = "C0CTE6MGG86";
+const TITLE_RE = /\s*(팀장님|팀장|실장님|실장|본부장님|본부장|부장님|부장|이사님|이사|대표님|대표|과장|차장|상무|대리|사원|주임|님)$/;
+const b64e = s => { const b = new TextEncoder().encode(s); let x = ""; for (let i = 0; i < b.length; i += 0x8000) x += String.fromCharCode(...b.subarray(i, i + 0x8000)); return btoa(x); };
+const b64d = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, "")), c => c.charCodeAt(0)));
+async function gh(env, path, init = {}) {
+  const r = await fetch(`https://api.github.com/repos/jh89492000/estimate/contents/${path}`, { ...init,
+    headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github+json", "user-agent": "ontid-bot", "content-type": "application/json" } });
+  return r.json();
+}
+async function assignCmd(env, ev) {
+  const t = clean(ev.text).replace(/<[^>]+>/g, " ").trim();
+  const m = t.match(/^담당\s*(해제|[^:：\n]{1,20}?)\s*[:：]\s*([\s\S]+)$/);
+  if (!m) return false;
+  const where = { channel: ev.channel, thread_ts: ev.ts, unfurl_links: false };
+  const release = m[1].trim() === "해제";
+  const mgr = release ? "" : m[1].trim().replace(TITLE_RE, "");
+  const wants = m[2].split(/[,，\n]/).map(x => x.trim()).filter(Boolean);
+  try {
+    const camps = [];
+    for (const act of await accounts(env)) camps.push(...await meta(env, `${act}/campaigns`, { fields: "id,name,effective_status", limit: 300 }));
+    const file = await gh(env, "calendar/assign.json");
+    const data = JSON.parse(b64d(file.content || "") || "{}");
+    data.campaigns = data.campaigns || {};
+    const done = [], miss = [];
+    for (const w0 of wants) {
+      const parts = w0.split("/").map(x => x.trim());
+      const w = norm(parts[0]);
+      const site = (parts.find(x => /^현장\s/.test(x)) || "").replace(/^현장\s*/, "");
+      const client = (parts.find(x => /^광고주\s/.test(x)) || "").replace(/^광고주\s*/, "");
+      let hit = camps.filter(c => norm(c.name) === w);
+      if (!hit.length) hit = camps.filter(c => norm(c.name).includes(w));
+      if (!w || !hit.length) { miss.push(parts[0]); continue; }
+      for (const c of hit) {
+        if (release) delete data.campaigns[c.id];
+        else data.campaigns[c.id] = { ...(data.campaigns[c.id] || {}), manager: mgr, name: c.name, ...(site ? { site } : {}), ...(client ? { client } : {}) };
+        done.push(c.name);
+      }
+    }
+    if (done.length) {
+      data.updated_at = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16);
+      const r = await gh(env, "calendar/assign.json", { method: "PUT", body: JSON.stringify({ message: `담당 ${release ? "해제" : "지정"}: ${mgr} (${done.length}개)`, content: b64e(JSON.stringify(data, null, 1) + "\n"), sha: file.sha }) });
+      if (!r.content) throw new Error(r.message || "저장 실패");
+    }
+    const uniq = [...new Set(done)];
+    let msg = uniq.length ? `✅ ${release ? "담당 해제" : `담당 *${mgr}*`} — ${uniq.length}개 캠페인\n${uniq.map(x => `• ${x}`).join("\n")}\n_캘린더·알림에 1~2분 안에 반영돼요_` : "";
+    if (miss.length) msg += `${msg ? "\n\n" : ""}⚠️ 못 찾은 캠페인: ${miss.join(", ")}\n캠페인 이름의 일부로 다시 써 주세요.`;
+    await slack(env, "chat.postMessage", { ...where, text: msg });
+  } catch (e) {
+    await slack(env, "chat.postMessage", { ...where, text: `⚠️ 담당 지정을 저장하지 못했어요 — ${String(e.message).slice(0, 120)}` });
+  }
+  return true;
+}
 const CH_EST = "C0CT0PR6NH5", CH_REP = "C0CT0PR7R8F", CH_RES = "C0CVCQ2P6QH"; // #견적서, #광고리포트, #광고성과
 const MEDIA = /(아나운서|meta|메타|페이스북|인스타|sns|유튜브|youtube|쇼츠|gfa|파워\s*링크|gdn|디[맨멘]드\s*젠|카카오|모먼트|lms|문자|숏폼|영상\s*제작|홈페이지|랜딩)/i;
 async function dispatch(env, type, ev, extra = {}, label0 = "") {
@@ -185,6 +238,8 @@ export default {
       ctx.waitUntil(dispatch(env, "estimate", ev));
     else if (!auto && (isMsg || fileShare) && top && ev.channel === CH_REP && /리포트|보고서/.test(txt))
       ctx.waitUntil(dispatch(env, "report", ev, { files: (ev.files || []).map(f => ({ url: f.url_private_download || f.url_private, name: f.name, mimetype: f.mimetype })) }));
+    else if (isMsg && ev.channel === CH_STATUS && !auto && /^담당/.test(txt))
+      ctx.waitUntil(assignCmd(env, ev));
     else if ((isMsg || isMention) && ev.channel === CH_RES && top && !auto)
       ctx.waitUntil(handle(env, ev, ctx));
     return new Response("ok");

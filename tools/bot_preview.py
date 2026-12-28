@@ -177,15 +177,8 @@ def compose(tiles, title, path):
     return path
 
 
-async def main():
-    if not (CH and TS and Q):
-        print("missing payload"); return
-    try:
-        ads = pick_ads()
-    except Exception as e:
-        S.post(CH, TS, f"⚠️ 게재 지면 미리보기를 만들지 못했어요 — {str(e)[:120]}"); return
-    if not ads:
-        S.post(CH, TS, f"🖼️ '{Q}' 캠페인에서 미리보기할 광고를 못 찾았어요."); return
+async def render(ads):
+    """ads: [{camp, ad:{id,name}, on}] → 광고별 게재 지면 합성 이미지 경로 목록"""
     from playwright.async_api import async_playwright
     async with async_playwright() as pw:
         try:  # 영상(H.264) 재생을 위해 크롬 우선
@@ -214,9 +207,23 @@ async def main():
         name = f"{x['camp']} · {x['ad'].get('name', '광고')}{'' if x['on'] else ' (꺼짐)'}"
         safe = re.sub(r"[^\w가-힣 .-]", "", name).strip()[:80] or f"ad{i}"
         files.append(compose(by_ad[i], name, OUT / f"{safe} 게재지면.jpg"))
+    return files
+
+
+async def main():
+    if not (CH and TS and Q):
+        print("missing payload"); return
+    try:
+        ads = pick_ads()
+    except Exception as e:
+        S.post(CH, TS, f"⚠️ 게재 지면 미리보기를 만들지 못했어요 — {str(e)[:120]}"); return
+    if not ads:
+        S.post(CH, TS, f"🖼️ '{Q}' 캠페인에서 미리보기할 광고를 못 찾았어요."); return
+    files = await render(ads)
     if not files:
         S.post(CH, TS, "⚠️ 게재 지면 미리보기를 불러오지 못했어요. 잠시 뒤 다시 요청해 주세요."); return
     S.upload(CH, TS, [str(f) for f in files], comment=f"🖼️ 게재 지면 미리보기 — 광고 {len(files)}개 (눌러서 크게 보기·다운로드)")
 
 
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())
