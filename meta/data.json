@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T03:37",
+ "updated_at": "2026-12-29T04:40",
  "note": "금액 항목은 수집하지 않음",
  "campaigns": [
   {
@@ -623,7 +623,7 @@
    "result_label": "잠재고객",
    "results": 181,
    "reach": 20901,
-   "impressions": 48453,
+   "impressions": 48455,
    "frequency": 2.32,
    "clicks": 1747,
    "ctr": 3.61,
@@ -782,8 +782,8 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 34,
-     "impressions": 36,
+     "reach": 37,
+     "impressions": 38,
      "clicks": 0,
      "leads": 0,
      "results": 0
@@ -794,7 +794,7 @@
      "name": "하남 베라시떼 김한나팀장",
      "results": 181,
      "reach": 20901,
-     "impressions": 48453,
+     "impressions": 48455,
      "clicks": 1747,
      "ctr": 3.61
     }
@@ -1384,9 +1384,9 @@
    "last_day": "2026-12-29",
    "result_label": "잠재고객",
    "results": 61,
-   "reach": 33421,
-   "impressions": 53651,
-   "frequency": 1.61,
+   "reach": 33444,
+   "impressions": 53654,
+   "frequency": 1.6,
    "clicks": 1556,
    "ctr": 2.9,
    "daily": [
@@ -1536,8 +1536,8 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 25,
-     "impressions": 28,
+     "reach": 31,
+     "impressions": 31,
      "clicks": 0,
      "leads": 0,
      "results": 0
@@ -1547,8 +1547,8 @@
     {
      "name": "부천 두산위브 더 제니스",
      "results": 61,
-     "reach": 33421,
-     "impressions": 53651,
+     "reach": 33444,
+     "impressions": 53654,
      "clicks": 1556,
      "ctr": 2.9
     }
@@ -1566,7 +1566,7 @@
    "result_label": "잠재고객",
    "results": 58,
    "reach": 16712,
-   "impressions": 27038,
+   "impressions": 27047,
    "frequency": 1.62,
    "clicks": 656,
    "ctr": 2.43,
@@ -1725,8 +1725,8 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 58,
-     "impressions": 63,
+     "reach": 66,
+     "impressions": 72,
      "clicks": 1,
      "leads": 0,
      "results": 1
@@ -1737,7 +1737,7 @@
      "name": "산곡역 자이 힐스테이트 _ 온티드",
      "results": 58,
      "reach": 16712,
-     "impressions": 27038,
+     "impressions": 27047,
      "clicks": 656,
      "ctr": 2.43
     }
@@ -2016,8 +2016,8 @@
    "result_label": "잠재고객",
    "results": 34,
    "reach": 5045,
-   "impressions": 10164,
-   "frequency": 2.01,
+   "impressions": 10168,
+   "frequency": 2.02,
    "clicks": 210,
    "ctr": 2.07,
    "daily": [
@@ -2263,8 +2263,8 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 2,
-     "impressions": 3,
+     "reach": 7,
+     "impressions": 7,
      "clicks": 0,
      "leads": 0,
      "results": 0
@@ -2275,7 +2275,7 @@
      "name": "음성자이센트럴시티 박종숙",
      "results": 34,
      "reach": 5045,
-     "impressions": 10164,
+     "impressions": 10168,
      "clicks": 210,
      "ctr": 2.07
     }
@@ -2293,7 +2293,7 @@
    "result_label": "잠재고객",
    "results": 15,
    "reach": 25432,
-   "impressions": 38091,
+   "impressions": 38095,
    "frequency": 1.5,
    "clicks": 1284,
    "ctr": 3.37,
@@ -2540,8 +2540,8 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 41,
-     "impressions": 43,
+     "reach": 43,
+     "impressions": 47,
      "clicks": 1,
      "leads": 0,
      "results": 1
@@ -2552,7 +2552,7 @@
      "name": "음성자이센트럴시티 박영숙",
      "results": 15,
      "reach": 25432,
-     "impressions": 38091,
+     "impressions": 38095,
      "clicks": 1284,
      "ctr": 3.37
     }
@@ -2570,7 +2570,7 @@
    "result_label": "잠재고객",
    "results": 14,
    "reach": 16444,
-   "impressions": 28783,
+   "impressions": 28784,
    "frequency": 1.75,
    "clicks": 895,
    "ctr": 3.11,
@@ -2810,7 +2810,7 @@
     {
      "date": "2026-12-28",
      "reach": 456,
-     "impressions": 514,
+     "impressions": 515,
      "clicks": 10,
      "leads": 0,
      "results": 10
@@ -2829,7 +2829,7 @@
      "name": "음성자이센트럴시티 최효원",
      "results": 14,
      "reach": 16444,
-     "impressions": 28783,
+     "impressions": 28784,
      "clicks": 895,
      "ctr": 3.11
     }
@@ -3951,8 +3951,8 @@
    "last_day": "2026-12-29",
    "result_label": "잠재고객",
    "results": 23,
-   "reach": 4727,
-   "impressions": 9046,
+   "reach": 4735,
+   "impressions": 9047,
    "frequency": 1.91,
    "clicks": 184,
    "ctr": 2.03,
@@ -4111,8 +4111,8 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 54,
-     "impressions": 57,
+     "reach": 55,
+     "impressions": 58,
      "clicks": 1,
      "leads": 0,
      "results": 1
@@ -4123,7 +4123,7 @@
      "name": "새 잠재 고객 광고",
      "results": 23,
      "reach": 4727,
-     "impressions": 9046,
+     "impressions": 9047,
      "clicks": 184,
      "ctr": 2.03
     }
@@ -4141,7 +4141,7 @@
    "result_label": "잠재고객",
    "results": 18,
    "reach": 21397,
-   "impressions": 31835,
+   "impressions": 31847,
    "frequency": 1.49,
    "clicks": 993,
    "ctr": 3.12,
@@ -4292,8 +4292,8 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 111,
-     "impressions": 120,
+     "reach": 118,
+     "impressions": 132,
      "clicks": 6,
      "leads": 0,
      "results": 6
@@ -4304,7 +4304,7 @@
      "name": "마석역더리브센트럴 오승현",
      "results": 18,
      "reach": 21397,
-     "impressions": 31835,
+     "impressions": 31847,
      "clicks": 993,
      "ctr": 3.12
     }
@@ -4478,8 +4478,8 @@
    "last_day": "2026-12-29",
    "result_label": "잠재고객",
    "results": 7,
-   "reach": 9774,
-   "impressions": 14271,
+   "reach": 9780,
+   "impressions": 14284,
    "frequency": 1.46,
    "clicks": 249,
    "ctr": 1.74,
@@ -4598,8 +4598,8 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 61,
-     "impressions": 67,
+     "reach": 77,
+     "impressions": 80,
      "clicks": 1,
      "leads": 0,
      "results": 1
@@ -4609,8 +4609,8 @@
     {
      "name": "경기광주 제일풍경채 조미순",
      "results": 7,
-     "reach": 9774,
-     "impressions": 14271,
+     "reach": 9780,
+     "impressions": 14284,
      "clicks": 249,
      "ctr": 1.74
     }
@@ -4886,7 +4886,7 @@
    "result_label": "잠재고객",
    "results": 1,
    "reach": 3889,
-   "impressions": 5204,
+   "impressions": 5206,
    "frequency": 1.34,
    "clicks": 110,
    "ctr": 2.11,
@@ -4997,8 +4997,8 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 21,
-     "impressions": 21,
+     "reach": 22,
+     "impressions": 23,
      "clicks": 1,
      "leads": 0,
      "results": 1
@@ -5009,7 +5009,7 @@
      "name": "첨단3지구 제일풍경채 사이드 김태영",
      "results": 1,
      "reach": 3889,
-     "impressions": 5204,
+     "impressions": 5206,
      "clicks": 110,
      "ctr": 2.11
     }
@@ -5026,10 +5026,10 @@
    "last_day": "2026-12-29",
    "result_label": "잠재고객",
    "results": 6,
-   "reach": 13231,
-   "impressions": 23902,
+   "reach": 13242,
+   "impressions": 23930,
    "frequency": 1.81,
-   "clicks": 779,
+   "clicks": 780,
    "ctr": 3.26,
    "daily": [
     {
@@ -5114,20 +5114,20 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 234,
-     "impressions": 245,
-     "clicks": 11,
+     "reach": 257,
+     "impressions": 273,
+     "clicks": 12,
      "leads": 0,
-     "results": 11
+     "results": 12
     }
    ],
    "ads": [
     {
      "name": "펜타힐즈 하은수실장",
      "results": 6,
-     "reach": 13231,
-     "impressions": 23902,
-     "clicks": 779,
+     "reach": 13242,
+     "impressions": 23930,
+     "clicks": 780,
      "ctr": 3.26
     }
    ]
@@ -5144,7 +5144,7 @@
    "result_label": "잠재고객",
    "results": 5,
    "reach": 2995,
-   "impressions": 4273,
+   "impressions": 4277,
    "frequency": 1.43,
    "clicks": 67,
    "ctr": 1.57,
@@ -5223,8 +5223,8 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 43,
-     "impressions": 44,
+     "reach": 45,
+     "impressions": 48,
      "clicks": 2,
      "leads": 1,
      "results": 1
@@ -5234,8 +5234,8 @@
     {
      "name": "청라아크원 임수정 2",
      "results": 5,
-     "reach": 2993,
-     "impressions": 4273,
+     "reach": 2995,
+     "impressions": 4277,
      "clicks": 67,
      "ctr": 1.57
     }
@@ -5253,7 +5253,7 @@
    "result_label": "잠재고객",
    "results": 6,
    "reach": 2600,
-   "impressions": 4054,
+   "impressions": 4056,
    "frequency": 1.56,
    "clicks": 77,
    "ctr": 1.9,
@@ -5324,8 +5324,8 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 44,
-     "impressions": 46,
+     "reach": 47,
+     "impressions": 48,
      "clicks": 0,
      "leads": 0,
      "results": 0
@@ -5336,7 +5336,7 @@
      "name": "가야역 롯데캐슬 스카이엘 임정서 부장",
      "results": 6,
      "reach": 2600,
-     "impressions": 4054,
+     "impressions": 4056,
      "clicks": 77,
      "ctr": 1.9
     }
@@ -5353,10 +5353,10 @@
    "last_day": "2026-12-29",
    "result_label": "잠재고객",
    "results": 7,
-   "reach": 16233,
-   "impressions": 25900,
-   "frequency": 1.6,
-   "clicks": 730,
+   "reach": 16298,
+   "impressions": 25949,
+   "frequency": 1.59,
+   "clicks": 731,
    "ctr": 2.82,
    "daily": [
     {
@@ -5425,9 +5425,9 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 334,
-     "impressions": 348,
-     "clicks": 13,
+     "reach": 374,
+     "impressions": 397,
+     "clicks": 14,
      "leads": 1,
      "results": 1
     }
@@ -5436,9 +5436,9 @@
     {
      "name": "검단 엘리프 포레듀 유영대 팀장 2",
      "results": 7,
-     "reach": 16233,
-     "impressions": 25900,
-     "clicks": 730,
+     "reach": 16298,
+     "impressions": 25949,
+     "clicks": 731,
      "ctr": 2.82
     }
    ]
@@ -5454,11 +5454,11 @@
    "last_day": "2026-12-29",
    "result_label": "잠재고객",
    "results": 9,
-   "reach": 13374,
-   "impressions": 20653,
+   "reach": 13404,
+   "impressions": 20679,
    "frequency": 1.54,
-   "clicks": 717,
-   "ctr": 3.47,
+   "clicks": 719,
+   "ctr": 3.48,
    "daily": [
     {
      "date": "2026-12-22",
@@ -5518,21 +5518,21 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 291,
-     "impressions": 302,
-     "clicks": 10,
+     "reach": 322,
+     "impressions": 328,
+     "clicks": 12,
      "leads": 0,
-     "results": 10
+     "results": 12
     }
    ],
    "ads": [
     {
      "name": "송도대광로제비앙모아엘가 김현건 2",
      "results": 9,
-     "reach": 13374,
-     "impressions": 20653,
-     "clicks": 717,
-     "ctr": 3.47
+     "reach": 13404,
+     "impressions": 20679,
+     "clicks": 719,
+     "ctr": 3.48
     }
    ]
   },
@@ -5547,10 +5547,10 @@
    "last_day": "2026-12-29",
    "result_label": "잠재고객",
    "results": 3,
-   "reach": 13052,
-   "impressions": 20518,
+   "reach": 13116,
+   "impressions": 20572,
    "frequency": 1.57,
-   "clicks": 727,
+   "clicks": 728,
    "ctr": 3.54,
    "daily": [
     {
@@ -5611,20 +5611,20 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 369,
-     "impressions": 391,
-     "clicks": 14,
+     "reach": 428,
+     "impressions": 445,
+     "clicks": 15,
      "leads": 0,
-     "results": 14
+     "results": 15
     }
    ],
    "ads": [
     {
      "name": "송도 대광로제비앙 김현건 기존영상 2",
      "results": 3,
-     "reach": 13052,
-     "impressions": 20518,
-     "clicks": 727,
+     "reach": 13116,
+     "impressions": 20572,
+     "clicks": 728,
      "ctr": 3.54
     }
    ]
@@ -5640,11 +5640,11 @@
    "last_day": "2026-12-29",
    "result_label": "잠재고객",
    "results": 20,
-   "reach": 3918,
-   "impressions": 5079,
+   "reach": 3922,
+   "impressions": 5100,
    "frequency": 1.3,
-   "clicks": 104,
-   "ctr": 2.05,
+   "clicks": 105,
+   "ctr": 2.06,
    "daily": [
     {
      "date": "2026-12-23",
@@ -5696,9 +5696,9 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 68,
-     "impressions": 73,
-     "clicks": 3,
+     "reach": 85,
+     "impressions": 94,
+     "clicks": 4,
      "leads": 1,
      "results": 1
     }
@@ -5707,10 +5707,10 @@
     {
      "name": "동탄 아크메르",
      "results": 20,
-     "reach": 3918,
-     "impressions": 5079,
-     "clicks": 104,
-     "ctr": 2.05
+     "reach": 3922,
+     "impressions": 5100,
+     "clicks": 105,
+     "ctr": 2.06
     }
    ]
   },
@@ -5725,11 +5725,11 @@
    "last_day": "2026-12-29",
    "result_label": "잠재고객",
    "results": 9,
-   "reach": 5518,
-   "impressions": 7949,
+   "reach": 5536,
+   "impressions": 7960,
    "frequency": 1.44,
-   "clicks": 183,
-   "ctr": 2.3,
+   "clicks": 184,
+   "ctr": 2.31,
    "daily": [
     {
      "date": "2026-12-24",
@@ -5773,21 +5773,21 @@
     },
     {
      "date": "2026-12-29",
-     "reach": 154,
-     "impressions": 164,
-     "clicks": 1,
+     "reach": 168,
+     "impressions": 175,
+     "clicks": 2,
      "leads": 0,
-     "results": 1
+     "results": 2
     }
    ],
    "ads": [
     {
      "name": "경산 펜타힐즈 하은수 2",
      "results": 9,
-     "reach": 5518,
-     "impressions": 7949,
-     "clicks": 183,
-     "ctr": 2.3
+     "reach": 5536,
+     "impressions": 7960,
+     "clicks": 184,
+     "ctr": 2.31
     }
    ]
   },
